@@ -2405,7 +2405,7 @@
 "themen": [],
 "quelle": "FAZ",
 "gewicht": 1,
-"frei": null
+"frei": true
 },
 "98492a8098d7": {
 "id": "98492a8098d7",
@@ -5290,6 +5290,18 @@
 "rubrik": "hannover",
 "themen": [],
 "quelle": "NDR Niedersachsen",
+"gewicht": 1,
+"frei": true
+},
+"4002bb2ebb8c": {
+"id": "4002bb2ebb8c",
+"titel": "Kobalt aus Kuba: Das blaue Wunder",
+"teaser": "Kobalt steckt in Smartphones und in E-Autos, ist schwer zu gewinnen und zu raffinieren. Das Metall liegt auch im Boden von Kuba und Kongo – und Amerika weiß, was es will.",
+"url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
+"zeit": "2026-12-29T19:53+00:00",
+"rubrik": "wirtschaft",
+"themen": [],
+"quelle": "FAZ",
 "gewicht": 1,
 "frei": true
 }

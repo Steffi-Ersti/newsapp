@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T20:01+00:00",
+ "stand": "2026-12-29T20:04+00:00",
  "tag": {
   "versicherung": [
    {
@@ -849,16 +849,16 @@
     ]
    },
    {
-    "id": "ef429d5fbddf",
-    "titel": "Kuba: US-Angriff wirbelt Reiseverkehr in der Karibik durcheinander",
-    "teaser": "Der Reiseverkehr nach Kuba kommt zum Erliegen. Für deutsche Urlauber sind die Folgen dennoch gering.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
-    "zeit": "2026-12-29T13:51+00:00",
+    "id": "4002bb2ebb8c",
+    "titel": "Kobalt aus Kuba: Das blaue Wunder",
+    "teaser": "Kobalt steckt in Smartphones und in E-Autos, ist schwer zu gewinnen und zu raffinieren. Das Metall liegt auch im Boden von Kuba und Kongo – und Amerika weiß, was es will.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
+    "zeit": "2026-12-29T19:53+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html"
      }
     ]
    },
@@ -881,6 +881,20 @@
     ]
    },
    {
+    "id": "f3ce8b13994e",
+    "titel": "Angriff auf Havanna: Der Niedergang der kubanischen Wirtschaft",
+    "teaser": "Mit dem Angriff auf Kuba treffen die Vereinigten Staaten ein Land, das ohnehin schon am Boden liegt. Trumps Sanktionen sind dafür mitverantwortlich.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html",
+    "zeit": "2026-12-28T17:29+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html"
+     }
+    ]
+   },
+   {
     "id": "75a6b32f8c66",
     "titel": "Immobilienmarkt: Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
     "teaser": "Auch wenn die Finanzierung teurer wird, werden Immobilienkäufe erschwinglicher. Zu dem Schluss kommt eine Studie. Das gilt aber nicht überall.",
@@ -891,24 +905,6 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/wirtschaft/wohnen-immobilien-kaufen-eigentum-finanzierung-zinsen-kosten-li.3602390"
-     }
-    ]
-   },
-   {
-    "id": "552b45afad5f",
-    "titel": "KI-Boom treibt US-Konzerne voran: Europa verliert den Anschluss",
-    "teaser": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert.",
-    "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-    "zeit": "2026-12-29T12:22+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/boersenwert-sap-siemens-apple-dax-2026-li.3602414"
      }
     ]
    }
