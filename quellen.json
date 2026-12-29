@@ -22,14 +22,11 @@
     {"name": "VHV Gruppe", "rubrik": "versicherung", "art": "vhv", "gewicht": 4, "feeds": ["https://www.vhv-gruppe.de/en/newsroom/press-releases-news"]},
     {"name": "Versicherungsbote", "rubrik": "versicherung", "gewicht": 2, "feeds": ["https://www.versicherungsbote.de/feed/"], "seite": "https://www.versicherungsbote.de/"},
     {"name": "Versicherungswirtschaft heute", "rubrik": "versicherung", "gewicht": 2, "feeds": ["https://versicherungswirtschaft-heute.de/feed/"], "seite": "https://versicherungswirtschaft-heute.de/"},
-    {"name": "VersicherungsJournal", "rubrik": "versicherung", "gewicht": 2, "feeds": ["https://www.versicherungsjournal.de/rss.php", "https://www.versicherungsjournal.de/rss.xml"], "seite": "https://www.versicherungsjournal.de/"},
     {"name": "procontra", "rubrik": "versicherung", "gewicht": 2, "feeds": ["https://www.procontra-online.de/rss.xml", "https://www.procontra-online.de/feed", "https://www.procontra-online.de/rss"], "seite": "https://www.procontra-online.de/"},
     {"name": "Pfefferminzia", "rubrik": "versicherung", "gewicht": 1, "feeds": ["https://www.pfefferminzia.de/feed/"], "seite": "https://www.pfefferminzia.de/"},
-    {"name": "AssCompact", "rubrik": "versicherung", "gewicht": 1, "feeds": ["https://www.asscompact.de/rss", "https://www.asscompact.de/feed", "https://www.asscompact.de/nachrichten/rss.xml"], "seite": "https://www.asscompact.de/"},
     {"name": "Cash.", "rubrik": "versicherung", "nur_treffer": true, "gewicht": 1, "feeds": ["https://www.cash-online.de/feed/"], "seite": "https://www.cash-online.de/"},
     {"name": "IT Finanzmagazin", "rubrik": "versicherung", "nur_treffer": true, "gewicht": 1, "feeds": ["https://www.it-finanzmagazin.de/feed/"], "seite": "https://www.it-finanzmagazin.de/"},
     {"name": "GDV", "rubrik": "versicherung", "gewicht": 2, "feeds": [], "seite": "https://www.gdv.de/gdv"},
-    {"name": "BaFin", "rubrik": "versicherung", "nur_treffer": true, "gewicht": 2, "feeds": ["https://www.bafin.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/RSSNewsfeed.xml", "https://www.bafin.de/DE/Service/RSS/_function/RSSnewsfeed.xml"], "seite": "https://www.bafin.de/DE/Startseite/startseite_node.html"},
     {"name": "EIOPA (englisch)", "rubrik": "versicherung", "gewicht": 1, "feeds": ["https://www.eiopa.europa.eu/node/4816/rss_en"]}
   ]
 }
