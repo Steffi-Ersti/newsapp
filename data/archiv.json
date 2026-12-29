@@ -5268,5 +5268,29 @@
 "quelle": "EIOPA (englisch)",
 "gewicht": 1,
 "frei": null
+},
+"036d3f37e5a6": {
+"id": "036d3f37e5a6",
+"titel": "Hunderte Sammelkarten-Fans treffen sich in Hannover",
+"teaser": "Sie alle verbindet die Leidenschaft für Pokémon, One Piece und Co. Manche Karten sind sogar kleine Vermögen wert.",
+"url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html",
+"zeit": "2026-12-29T19:45+00:00",
+"rubrik": "hannover",
+"themen": [],
+"quelle": "NDR Niedersachsen",
+"gewicht": 1,
+"frei": true
+},
+"62f7aa41b04b": {
+"id": "62f7aa41b04b",
+"titel": "Silvestertraining für Hunde in Hannover",
+"teaser": "Für viele Hunde ist die Böllerei purer Stress. Hundetrainer Dennis Dikic bietet ein spezielles Training für sie und ihre Halter an.",
+"url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/silvestertraining-fuer-hunde-in-hannover,hallonds-12636.html",
+"zeit": "2026-12-29T19:39+00:00",
+"rubrik": "hannover",
+"themen": [],
+"quelle": "NDR Niedersachsen",
+"gewicht": 1,
+"frei": true
 }
 }

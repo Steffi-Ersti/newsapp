@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T19:58+00:00",
+ "stand": "2026-12-29T20:01+00:00",
  "tag": {
   "versicherung": [
    {
@@ -293,16 +293,16 @@
     ]
    },
    {
-    "id": "5cad77714a0d",
-    "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
-    "teaser": "Früher ein Schulhof-Spiel, heute begeistern Trading Cards generationsübergreifend. Teils sind die Karten ein Vermögen wert.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html",
-    "zeit": "2026-12-29T19:44+00:00",
+    "id": "036d3f37e5a6",
+    "titel": "Hunderte Sammelkarten-Fans treffen sich in Hannover",
+    "teaser": "Sie alle verbindet die Leidenschaft für Pokémon, One Piece und Co. Manche Karten sind sogar kleine Vermögen wert.",
+    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html",
+    "zeit": "2026-12-29T19:45+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html"
+      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html"
      }
     ]
    }
@@ -963,6 +963,20 @@
     ]
    },
    {
+    "id": "036d3f37e5a6",
+    "titel": "Hunderte Sammelkarten-Fans treffen sich in Hannover",
+    "teaser": "Sie alle verbindet die Leidenschaft für Pokémon, One Piece und Co. Manche Karten sind sogar kleine Vermögen wert.",
+    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html",
+    "zeit": "2026-12-29T19:45+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html"
+     }
+    ]
+   },
+   {
     "id": "5cad77714a0d",
     "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
     "teaser": "Früher ein Schulhof-Spiel, heute begeistern Trading Cards generationsübergreifend. Teils sind die Karten ein Vermögen wert.",
@@ -977,30 +991,16 @@
     ]
    },
    {
-    "id": "88bbfa12b9a2",
-    "titel": "\"Würge-Challenge\": Schüler in Hannover von Unterricht ausgeschlossen",
-    "teaser": "Den Eilantrag der Eltern hat das Verwaltungsgericht Hannover abgewiesen. Ihr Sohn soll einen Mitschüler stark gewürgt haben.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen,unterrichtsausschluss-100.html",
-    "zeit": "2026-12-29T16:17+00:00",
+    "id": "62f7aa41b04b",
+    "titel": "Silvestertraining für Hunde in Hannover",
+    "teaser": "Für viele Hunde ist die Böllerei purer Stress. Hundetrainer Dennis Dikic bietet ein spezielles Training für sie und ihre Halter an.",
+    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/silvestertraining-fuer-hunde-in-hannover,hallonds-12636.html",
+    "zeit": "2026-12-29T19:39+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen,unterrichtsausschluss-100.html"
-     }
-    ]
-   },
-   {
-    "id": "25d2988805a3",
-    "titel": "Sammelkarten für teils 10.000 Euro: Pokémon als Hobby und Wertanlage",
-    "teaser": "Trading Cards vereinen Generationen in Hannover. Teilweise sind sie sogar echte Vermögen wert.",
-    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/sammelkarten-fuer-teils-10000-euro-pokemon-als-hobby-und-wertanlage,sammelkarten-126.html",
-    "zeit": "2026-12-29T13:00+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/sammelkarten-fuer-teils-10000-euro-pokemon-als-hobby-und-wertanlage,sammelkarten-126.html"
+      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/silvestertraining-fuer-hunde-in-hannover,hallonds-12636.html"
      }
     ]
    }
@@ -1097,21 +1097,6 @@
   ]
  },
  "quellen": [
-  {
-   "name": "AssCompact",
-   "ok": false,
-   "fehler": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "name": "BaFin",
-   "ok": false,
-   "fehler": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "name": "VersicherungsJournal",
-   "ok": false,
-   "fehler": "HTTPError: HTTP Error 404: Not Found"
-  },
   {
    "name": "Cash.",
    "ok": true,
