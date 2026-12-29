@@ -24,15 +24,16 @@ VERS = re.compile(r"versicher|assekuran|insur|\bGDV\b|\bEIOPA\b|\bPKV\b|Solvency
 # Sozialversicherung ist kein Branchenthema
 KEINE = re.compile(r"(?:arbeitslosen|sozial|renten|pflege|kranken)versicher(?!\w*(?:er\b|ern\b|ungskonzern))|versichert(?:e|en)? (?:er|sie|dass)|eidesstattlich", I)
 AMT = re.compile(r"vorst[aä]nd|aufsichtsr[aä]t|\b(?:CEO|CFO|CIO|COO|CTO|CRO|CDO)\b|vorstandschef|geschäftsführ|board of (?:directors|supervisors)|chairperson", I)
-WECHSEL = re.compile(r"\bwird\b|\bwerden\b|verl[aä]ss|beruf|bestell|ernenn|ernannt|nachfolg|folgt auf|übernimmt|wechsel|scheid|ausgeschieden|tritt|rückt|neue[rnsm]?\b|abschied|geht\b|appoint|elect|zieht .* ein|verstärkt|verlängert", I)
+WECHSEL = re.compile(r"\bwird\b|verl[aä]ss|\bberuf(?:t|en)\b|bestell|ernenn|ernannt|nachfolg|folgt auf|übernimmt|wechsel|scheid|ausgeschieden|tritt|rückt|neue[rnsm]?\b (?:\S+ )?(?:vorst|aufsichts|geschäftsf|c[efiotrd]o\b|chef)|abschied|\bgeht\b|appoint|elect|zieht .* ein|verstärkt|verlängert", I)
+PERSONALIE = re.compile(r"führungswechsel|vorstandswechsel|chefwechsel|personalie|neue[rs]? (?:\S+[- ])?(?:chef|vorstand|vorständin|ceo)|(?:vorstands|aufsichtsrats)(?:vorsitz|chef).{0,60}(?:nachfolg|wechsel|abschied)", I)
 THEMEN = {
   "Leben & Vorsorge": re.compile(r"lebensversicher|altersvorsorge|riester|rürup|überschussbeteiligung|laufende verzinsung|deklaration|garantiezins|höchstrechnungszins|frühstart-?rente|altersvorsorgedepot|berufsunfähig|risikoleben|\bbAV\b|betriebliche altersv|rentenversicherung", I),
   "IT & KI": re.compile(r"\bKI\b|künstliche intelligenz|\bAI\b|\bSaaS\b|cloud|digitalis|insurtech|software|kernsystem|bestandssystem|bestandsführung|\bDORA\b|cyber|\bIT\b|plattform|msg life|Guidewire|Faktor Zehn|adesso", 0),
   "Regulierung": re.compile(r"bafin|eiopa|solvency|solvabilit|regulier|aufsicht(?!sr)|\bIDD\b|\bVAG\b|\bBGH\b|gesetz|provisionsverbot|stresstest", I),
-  "Markt & Zahlen": re.compile(r"fusion|übernahme|übernimmt|zusammenschluss|verschmelz|halbjahr|quartal|geschäftsjahr|bilanz|beitragseinnahmen|gewinn|rating|schaden-kosten|combined ratio|bestandsübertrag|marktanteil", I),
+  "Markt & Zahlen": re.compile(r"fusion|übernahme|zusammenschluss|verschmelz|halbjahr|quartal|geschäftsjahr|bilanz|beitragseinnahmen|gewinn(?:sprung|einbruch|rückgang|prognose|ziel)|jahresüberschuss|\brating|schaden-kosten|combined ratio|bestandsübertrag|marktanteil", I),
 }
 BEZAHLT = re.compile(r"^\s*\(?(?:S\+|Z\+|F\+|SZ Plus|Abo|H\+|Plus)\)?[\s:|]|\((?:S\+|Z\+|F\+|Abo|Plus)\)|SPIEGEL\+|/plus/|[?&]premium", I)
-UNWICHTIG = re.compile(r"liveblog|livestream|podcast|quiz|horoskop|gewinnspiel|\bvideo:|tagesschau in 100|wettervorhersage|lottozahlen|sendung vom|^anzeige\b|advertorial", I)
+UNWICHTIG = re.compile(r"liveblog|livestream|podcast|quiz|horoskop|gewinnspiel|\bvideo:|tagesschau in 100|wettervorhersage|lottozahlen|sendung vom|bilder des tages|das war in der region|\bund tipps\b|: tipps|, wie man|rezept|^anzeige\b|advertorial", I)
 # Warnungen: nur, was Privatleute betrifft. Lücken und Störungen zählen nur bei verbreiteten Produkten.
 ALLTAG = re.compile(r"whatsapp|signal\b|telegram|instagram|facebook|tiktok|iphone|ipad|\bios\b|macos|\bapple\b|android|samsung|pixel|windows|microsoft|outlook|office|chrome|firefox|\bedge\b|google|gmail|gmx|web\.de|paypal|klarna|amazon|ebay|fritz.?box|telekom|vodafone|\bo2\b|router|bluetooth|onlinebanking|sparkasse|postbank|\bdhl\b|deutsche bahn|passwort|zoom\b|teams\b|chatgpt|github|npm\b", I)
 WARNUNG = [
@@ -45,7 +46,7 @@ GESUND = re.compile(r"grippe|corona|infektion|impf|krankenkasse|arznei|medikamen
 TECHNIK = re.compile(r"\bKI\b|künstliche intelligenz|chatgpt|störung|totalausfall", I)
 # Bewusst nicht in der App: Sport, Kultur, Promis, Börsenkurse, Wetter, Verkehr
 RAUS_URL = re.compile(r"sportschau|/sport/|/kultur/|/unterhaltung/|/panorama/leute|/leute/|/boerse/|marktbericht|/wetter/|/verkehr/", I)
-RAUS = re.compile(r"bundesliga|champions league|\bDFB\b|hannover 96|torjäger|weltcup|olympi|\bDAX\b|börsentag|wall street|unwetterwarn|wetterdienst|glatteis|straßenglätte|\bstaus?\b|vollsperrung|zugausfäll|bahnstreik|warnstreik im nahverkehr", I)
+RAUS = re.compile(r"bundesliga|champions league|\bDFB\b|hannover 96|torjäger|weltcup|olympi|\bDAX\b|börsentag|wall street|unwetterwarn|wetterdienst|glatteis|straßenglätte|\bstaus?\b|vollsperrung|zugausfäll|bahnstreik|warnstreik im nahverkehr|\bwetter\b|wind und regen|schneefall", I)
 STOPP = set("der die das den dem des ein eine einer eines einem einen und oder in im an am auf aus bei mit nach von vom vor zu zum zur für über unter gegen ohne ist sind war wird werden hat haben will soll sollen kann nicht noch nur auch als wie was wer sich so es er sie mehr neue neuer neues neuen durch um bis dass".split())
 
 
@@ -195,7 +196,7 @@ def einordnen(q, titel, teaser, url=""):
     if rub == "allgemein": themen = [n for n, r in (("Gesundheit", GESUND), ("Technik & KI", TECHNIK)) if r.search(titel)]
     if rub == "versicherung":
         if vhv: themen.append("VHV")
-        if (AMT.search(titel) and WECHSEL.search(text)) or (AMT.search(teaser) and WECHSEL.search(titel)): themen.append("Vorstand")
+        if PERSONALIE.search(titel) or (AMT.search(titel) and WECHSEL.search(titel) and not re.search(r"[:?] ?[„\"»]", titel)): themen.append("Vorstand")
         themen += [n for n, r in THEMEN.items() if r.search(text)]
     return rub, themen
 
@@ -212,6 +213,33 @@ def punkte(m, jetzt, halbwert):
     t = m["themen"]
     p += 100 * ("VHV" in t) + 5 * ("Vorstand" in t) + 4 * ("Datenleck" in t) + 1.5 * min(2, len([x for x in t if x not in ("VHV", "Vorstand")]))
     return p - alter / halbwert
+
+ALLERWELT = set("Deutschland Deutsche Deutscher Berlin Jahr Jahre Jahren Menschen Prozent Euro Millionen Milliarden Bund Land Länder Regierung Bundesregierung Polizei Politik Wirtschaft Statistik Politiker Präsident Minister Zukunft Bericht Studie Kritik Ende Start Beginn Erneut Experte Wegen Nach Neue Neuer Mehr Diese Dieser Keine Viele Heute Silvester Weihnachten Winter Unternehmen Verkauf".split())
+def stichwoerter(t):
+    return {w for w in re.findall(r"[A-ZÄÖÜ][A-Za-zäöüßÄÖÜ]{3,}", t.replace("-", " ")) if w not in ALLERWELT}
+
+def gewichtige_themen(ms, jetzt):
+    """Wie oft kommt ein Stichwort in den letzten 36 Stunden in den allgemeinen Nachrichten vor?"""
+    z = {}
+    for m in ms:
+        if m["rubrik"] in ("politik", "wirtschaft", "allgemein") and jetzt - datum(m["zeit"]) < timedelta(hours=36):
+            for w in stichwoerter(m["titel"]): z[w] = z.get(w, 0) + 1
+    return z
+
+def reihen(k, rub, jetzt, halbwert, themen):
+    """Beste zuerst. Ein großes Thema zählt mehr, füllt aber nicht die ganze Rubrik."""
+    rest, oft, quellen = list(k), {}, {}
+    def wert(g):
+        p = punkte(g, jetzt, halbwert)
+        if rub in ("politik", "wirtschaft", "allgemein"):
+            w = stichwoerter(g["titel"]); p += min(5, .7 * max([themen.get(x, 1) - 1 for x in w] or [0]))
+            p -= 4 * max([oft.get(x, 0) for x in w] or [0])
+        if rub == "hannover": p += 2 * bool(re.search(r"\bHannover", g["titel"] + g["teaser"]))
+        return p - (.8 * quellen.get(g["quelle"], 0) if rub == "versicherung" else 0)
+    while rest:
+        g = max(rest, key=wert); rest.remove(g); yield g
+        quellen[g["quelle"]] = quellen.get(g["quelle"], 0) + 1
+        for x in stichwoerter(g["titel"]): oft[x] = oft.get(x, 0) + 1
 
 def buendeln(ms):
     """Gleiche Geschichte aus mehreren Quellen wird eine Meldung."""
@@ -236,11 +264,11 @@ def frei(url):
     except Exception: return True
 
 def auswahl(gruppen, jetzt, grenzen, fenster, halbwert, pruefen, archiv):
-    aus = {}
+    aus, themen = {}, gewichtige_themen(archiv.values(), jetzt)
     for r in RUBRIKEN:
         k = [g for g in gruppen if g["rubrik"] == r and jetzt - datum(g["zeit"]) <= timedelta(hours=fenster(r))]
-        k.sort(key=lambda g: -punkte(g, jetzt, halbwert)); liste = []
-        for g in k:
+        liste = []
+        for g in reihen(k, r, jetzt, halbwert, themen):
             if len(liste) >= grenzen[r] and "VHV" not in g["themen"]: break
             offen = []
             for q in g["quellen"]:                       # nur frei lesbare Fassungen behalten
@@ -268,6 +296,8 @@ def verarbeiten(gelesen, archiv, jetzt, pruefen=frei):
             i = kennung(url)
             alt = archiv.get(i, {})
             if alt and RUBRIKEN.index(alt["rubrik"]) < RUBRIKEN.index(o[0]): continue
+            if alt: zeit = min(zeit, datum(alt["zeit"]))   # manche Feeds setzen die Uhrzeit bei jedem Abruf neu
+            titel = re.sub(r"^([^:–]{3,45}) - (?=\S)", r"\1: ", titel)
             archiv[i] = {"id": i, "titel": titel, "teaser": kuerzen(teaser), "url": url, "zeit": min(zeit, jetzt).isoformat(timespec="minutes"),
                          "rubrik": o[0], "themen": o[1], "quelle": q["name"], "gewicht": q["gewicht"], "frei": alt.get("frei")}
     for i, m in list(archiv.items()):

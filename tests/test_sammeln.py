@@ -12,6 +12,10 @@ test("Hannoversche Fach", "VHV" in o(fach, "Hannoversche senkt Beiträge")[1], T
 test("HAZ ist nicht VHV", "VHV" in o(fach, "Hannoversche Allgemeine Zeitung berichtet")[1], False)
 test("Hannover Rück ist nicht VHV", "VHV" in o(fach, "Hannover Rück hebt Prognose")[1], False)
 test("Vorstand", "Vorstand" in o(fach, "Beispiel AG: Meier wird neuer Vorstand")[1], True)
+test("Interview", "Vorstand" in o(fach, "Beispiel-Geschäftsführer: „Die Branche wird sich ändern“")[1], False)
+test("GmbH-Urteil", "Vorstand" in o(fach, "BGH entscheidet über entgangenen Gewinn einer GmbH", "Der neue Geschäftsführer klagte")[1], False)
+test("Führungswechsel", "Vorstand" in o(fach, "Beispielversicherung vor Führungswechsel zum Jahresende")[1], True)
+test("Füllstoff", bool(s.UNWICHTIG.search("Die Bilder des Tages aus Niedersachsen")), True)
 test("Vorstand nur erwähnt", "Vorstand" in o(fach, "Kfz-Tarife im Vergleich", "Das sagt der Vorstand")[1], False)
 test("Aufsichtsrat keine Regulierung", "Regulierung" in o(fach, "Neuer Aufsichtsrat")[1], False)
 test("Sozialversicherung bleibt Politik", o(pol, "Koalition streitet über Krankenversicherung")[0], "politik")
@@ -54,4 +58,7 @@ test("Archiv wird geleert", len(arch), 0)
 gel = [(pol, [("Kanzler reist nach Paris Gipfel", "https://p.de/bezahlt", "", h(5))], ""), (Q("Z", "politik"), [("Kanzler reist zum Gipfel nach Paris", "https://z.de/9", "", h(3))], "")]
 d3 = s.verarbeiten(gel, {}, J, lambda u: "bezahlt" not in u)["tag"]["politik"]
 test("Freie Quelle statt Bezahlartikel", [(m["url"], len(m["quellen"])) for m in d3], [("https://z.de/9", 1)])
+gel = [(pol, [(t, f"https://p.de/k{i}", "", h(i + 1)) for i, t in enumerate(["Lage in Musterland spitzt sich zu", "Musterland schließt Grenzen", "Gipfel zu Musterland geplant", "Reaktionen auf Musterland", "Partei wählt Spitze"])], "")]
+d4 = [m["titel"] for m in s.verarbeiten(gel, {}, J, lambda u: True)["tag"]["politik"]]
+test("Großes Thema oben, aber nicht nur", ("Musterland" in d4[0], "Partei wählt Spitze" in d4), (True, True))
 print("Alle Tests bestanden")

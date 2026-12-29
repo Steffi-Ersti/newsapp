@@ -34,9 +34,9 @@ jobs:
         run: |
           curl -sf https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/scripts/warten.py -o /tmp/warten.py
           python3 /tmp/warten.py 07:15
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: {ref: main}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - name: Tests
         run: |
@@ -56,7 +56,7 @@ jobs:
           mkdir -p _site/data
           cp index.html sw.js manifest.webmanifest figtree.woff2 figtree-LICENSE.txt *.png _site/
           cp data/news.json _site/data/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
       - id: pages
         uses: actions/deploy-pages@v4
       - name: Bis 7:30 Uhr warten
