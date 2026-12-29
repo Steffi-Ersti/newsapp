@@ -1,0 +1,72 @@
+name: News aktualisieren
+on:
+  schedule:            # Zeiten in UTC
+    # Startet früh und wartet dann bis 7:15 bzw. 7:30 deutscher Zeit (Sommer wie Winter)
+    - cron: "37 3 * * *"
+    - cron: "43 14 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Test-Benachrichtigung ans Handy schicken"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: news
+  cancel-in-progress: false
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    env:
+      MORGENS: ${{ github.event.schedule == '37 3 * * *' }}
+    steps:
+      - name: Bis 7:15 Uhr warten
+        if: env.MORGENS == 'true'
+        run: |
+          curl -sf https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/scripts/warten.py -o /tmp/warten.py
+          python3 /tmp/warten.py 07:15
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Tests
+        run: |
+          pip install -q pywebpush==2.5.0
+          python tests/test_sammeln.py
+          python tests/test_push.py
+      - name: Meldungen sammeln
+        run: python scripts/sammeln.py
+      - name: Stand speichern
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -qm "News aktualisiert" && git pull -q --rebase && git push -q)
+      - name: Seite zusammenstellen
+        run: |
+          mkdir -p _site/data
+          cp index.html sw.js manifest.webmanifest figtree.woff2 figtree-LICENSE.txt *.png _site/
+          cp data/news.json _site/data/
+      - uses: actions/upload-pages-artifact@v3
+      - id: pages
+        uses: actions/deploy-pages@v4
+      - name: Bis 7:30 Uhr warten
+        if: env.MORGENS == 'true'
+        run: python scripts/warten.py 07:30
+      - name: Morgen-Benachrichtigung
+        if: env.MORGENS == 'true'
+        env: {PUSH_CODE: "${{ secrets.PUSH_CODE }}"}
+        run: python scripts/benachrichtigen.py
+      - name: Test-Benachrichtigung
+        if: github.event_name == 'workflow_dispatch' && inputs.test
+        env: {PUSH_CODE: "${{ secrets.PUSH_CODE }}"}
+        run: python scripts/benachrichtigen.py --test

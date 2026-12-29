@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Kurz informiert</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#f5f8fa" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0f1a24" media="(prefers-color-scheme:dark)">
+<style>
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#f5f8fa;--ink:#14283a;--mut:#53687a;--line:#d5dfe6;--akz:#0b5c8a;--vhv:#123f63;--vhvink:#fff;--vhvmut:#bcd3e4;--tag:#e2ecf3}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a24;--ink:#e6edf3;--mut:#9cb0c1;--line:#26394a;--akz:#7cc0ea;--vhv:#1b4a70;--vhvmut:#c0d6e6;--tag:#1d3040}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main,header,footer{max-width:42rem;margin:0 auto;padding:0 max(1.125rem,env(safe-area-inset-left))}
+header{padding-top:calc(1.25rem + env(safe-area-inset-top))}
+h1{font-size:1.75rem;line-height:1.15;font-weight:750;letter-spacing:-.02em;margin:0;text-wrap:balance}
+#stand{color:var(--mut);margin:.25rem 0 1rem}
+#stand.alt{color:var(--ink);font-weight:650}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--akz);outline-offset:2px;border-radius:4px}
+.um{display:grid;grid-template-columns:1fr 1fr;background:var(--tag);border-radius:10px;padding:3px;margin-bottom:1.25rem}
+.um button{min-height:44px;border-radius:8px;font-weight:600;color:var(--mut)}
+.um [aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.vhv{background:var(--vhv);color:var(--vhvink);border-radius:14px;padding:1rem 1.125rem .375rem;margin-bottom:1.75rem;--mut:var(--vhvmut);--line:#ffffff2e;--akz:#fff;--tag:#ffffff24;--ink:#fff}
+section{margin-bottom:2rem}
+h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;margin:0 0 .25rem}
+ul{list-style:none;margin:0;padding:0}
+li{border-top:1px solid var(--line)}
+.vhv li:first-child,section>h2+ul>li:first-child{border-top:0}
+li a{display:block;padding:.75rem 0;color:inherit;text-decoration:none}
+li h3{font-size:1.0625rem;line-height:1.35;font-weight:650;margin:0;overflow-wrap:anywhere;hyphens:auto}
+li a:hover h3{text-decoration:underline;text-underline-offset:3px}
+li p{margin:.25rem 0 0;color:var(--mut);font-size:.9375rem;overflow-wrap:anywhere}
+.meta{font-size:.875rem;color:var(--mut);margin-top:.375rem;display:flex;flex-wrap:wrap;gap:.25rem .5rem;align-items:center}
+.meta b{font-weight:600;color:var(--ink);background:var(--tag);border-radius:5px;padding:.05rem .4rem}
+li.gelesen h3{font-weight:450;color:var(--mut)}
+.filter{display:flex;gap:.5rem;overflow-x:auto;margin:.5rem -1.125rem .25rem;padding:3px 1.125rem;scrollbar-width:none}
+.filter button{flex:none;min-height:44px;padding:0 .875rem;border:1px solid var(--line);border-radius:10px;font-size:.9375rem}
+.filter [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.leer{color:var(--mut);margin:.5rem 0}
+.ende{border-top:2px solid var(--ink);padding-top:1rem;font-weight:650}
+footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom));color:var(--mut);font-size:.9375rem}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+footer li{padding:.5rem 0;overflow-wrap:anywhere}
+#push p,#push ol{margin:.25rem 0 .75rem}#push ol{padding-left:1.25rem}#push li{padding:.25rem 0;border:0}#push li a{display:inline;padding:0;color:var(--akz);text-decoration:underline}
+.haupt{min-height:48px;padding:0 1.125rem;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:650;margin-bottom:1rem}
+#push code{font:600 1rem ui-monospace,monospace;color:var(--ink)}
+</style>
+</head>
+<body>
+<header><h1 id="titel">Kurz informiert</h1><p id="stand" role="status">Lädt …</p>
+<div class="um" role="group" aria-label="Zeitraum"><button data-z="tag" aria-pressed="true">Heute</button><button data-z="woche" aria-pressed="false">Wochenrückblick</button></div></header>
+<main id="inhalt"></main>
+<footer><details id="push"><summary id="ps">Benachrichtigung um 7:30 Uhr</summary><div id="pushinhalt"></div></details><details><summary id="qs">Quellen</summary><ul id="quellen"></ul></details></footer>
+<script>
+const NAMEN={versicherung:"Versicherung",warnung:"Warnungen",politik:"Politik",wirtschaft:"Wirtschaft",hannover:"Hannover",allgemein:"Allgemein"};
+const THEMEN=["Vorstand","Leben & Vorsorge","IT & KI","Regulierung","Markt & Zahlen"];
+const $=i=>document.getElementById(i);
+let D=null,zeitraum="tag",thema=null,gelesen={};
+try{gelesen=JSON.parse(localStorage.getItem("ki-gelesen")||"{}")}catch{}
+function el(t,k,x){const e=document.createElement(t);if(k)e.className=k;if(x!=null)e.textContent=x;return e}
+function wann(iso){const d=new Date(iso),m=(Date.now()-d)/6e4;
+  if(d.toDateString()===new Date().toDateString())return m<60?"vor "+Math.max(1,Math.round(m))+" Min.":d.toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})+" Uhr";
+  return d.toLocaleDateString("de-DE",{weekday:"short",day:"numeric",month:"short"})}
+function meldung(m,ohneVhv){
+  const li=el("li",gelesen[m.id]?"gelesen":""),a=el("a");
+  if(/^https?:\/\//.test(m.url))a.href=m.url;a.target="_blank";a.rel="noopener noreferrer";
+  a.append(el("h3","",m.titel));if(m.teaser)a.append(el("p","",m.teaser));
+  const z=el("div","meta");m.themen.filter(t=>t!=="VHV"||!ohneVhv).slice(0,3).forEach(t=>z.append(el("b","",t)));
+  const q=m.quellen.map(x=>x.name);z.append(el("span","",q.slice(0,2).join(", ")+(q.length>2?" und "+(q.length-2)+" weitere":"")+", "+wann(m.zeit)));a.append(z);
+  a.addEventListener("click",()=>{gelesen[m.id]=Date.now();li.className="gelesen";
+    const e=Object.entries(gelesen).sort((x,y)=>y[1]-x[1]).slice(0,400);try{localStorage.setItem("ki-gelesen",JSON.stringify(Object.fromEntries(e)))}catch{}});
+  li.append(a);return li}
+function liste(ms,o){const u=el("ul");ms.forEach(m=>u.append(meldung(m,o)));return u}
+function zeichnen(){
+  const w=$("inhalt");w.replaceChildren();if(!D)return;
+  const daten=D[zeitraum],vers=daten.versicherung||[],vhv=vers.filter(m=>m.themen.includes("VHV")),rest=vers.filter(m=>!m.themen.includes("VHV"));
+  if(vhv.length){const b=el("section","vhv");b.append(el("h2","","VHV Gruppe"),liste(vhv,true));w.append(b)}
+  for(const r of Object.keys(NAMEN)){
+    const s=el("section");s.append(el("h2","",NAMEN[r]));let ms=r==="versicherung"?rest:daten[r]||[];
+    if(r==="warnung"&&!ms.length)continue;
+    if(r==="versicherung"&&zeitraum==="woche"){
+      const da=THEMEN.filter(t=>rest.some(m=>m.themen.includes(t)));
+      if(da.length>1){const f=el("div","filter");f.setAttribute("role","group");f.setAttribute("aria-label","Thema");
+        [null,...da].forEach(t=>{const k=el("button","",t||"Alle");k.setAttribute("aria-pressed",thema===t);k.onclick=()=>{const x=f.scrollLeft;thema=t;zeichnen();const n=document.querySelector(".filter");n.scrollLeft=x;n.querySelector("[aria-pressed=true]").focus({preventScroll:true})};f.append(k)});s.append(f)}
+      if(thema)ms=ms.filter(m=>m.themen.includes(thema))}
+    s.append(ms.length?liste(ms):el("p","leer","Keine wichtigen Meldungen."));w.append(s)}
+  w.append(el("p","ende",zeitraum==="tag"?"Das war alles für heute.":"Das war die Woche."));
+}
+function kopf(offline){
+  const d=new Date(D.stand),h=(Date.now()-d)/36e5,s=$("stand");
+  $("titel").textContent=new Date().toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
+  s.className=h>30?"alt":"";s.textContent=(h>30?"Achtung, nicht aktuell. ":"")+"Stand: "+d.toLocaleDateString("de-DE",{day:"numeric",month:"short"})+", "+d.toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})+" Uhr"+(offline?" (offline)":"");
+  const aus=D.quellen.filter(q=>!q.ok).length;$("qs").textContent=aus?`Quellen (${aus} von ${D.quellen.length} gerade nicht erreichbar)`:`Quellen (${D.quellen.length})`;
+  $("quellen").replaceChildren(...D.quellen.map(q=>el("li","",q.name+(q.ok?"":": nicht erreichbar. "+q.fehler))))}
+async function laden(){
+  try{const r=await fetch("data/news.json",{cache:"no-cache"});if(!r.ok)throw 0;D=await r.json();kopf(r.headers.get("x-offline")==="1");zeichnen()}
+  catch{if(!D){$("stand").textContent="Noch keine Meldungen. Entweder fehlt die Verbindung oder der erste Abruf steht noch aus."}}}
+document.querySelectorAll(".um button").forEach(b=>b.onclick=()=>{zeitraum=b.dataset.z;thema=null;document.querySelectorAll(".um button").forEach(x=>x.setAttribute("aria-pressed",x===b));zeichnen()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)laden()});
+// Benachrichtigung: Schlüssel und Geräteadresse entstehen hier auf dem Gerät und gehen nur in das GitHub-Secret PUSH_CODE
+const REPO="https://github.com/Steffi-Ersti/newsapp",b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+let pushcode="";
+function link(t,h){const a=el("a","",t);a.href=h;a.target="_blank";a.rel="noopener";return a}
+function knopf(t,f){const k=el("button","haupt",t);k.onclick=f;return k}
+async function pushzeigen(hinweis){
+  const p=$("pushinhalt"),app=matchMedia("(display-mode:standalone)").matches||navigator.standalone;
+  if(!("serviceWorker"in navigator&&"PushManager"in window&&"Notification"in window)||(/iPhone|iPad/.test(navigator.userAgent)&&!app)){
+    p.replaceChildren(el("p","",app?"Dieses Gerät unterstützt keine Benachrichtigungen aus Web-Apps. Auf dem iPhone braucht es mindestens iOS 16.4.":"Füge die App zuerst über das Browsermenü zum Startbildschirm hinzu und öffne sie von dort."));return}
+  if(hinweis){p.replaceChildren(el("p","",hinweis))}else p.replaceChildren();
+  if(pushcode){
+    const o=el("ol"),l=(...x)=>{const i=el("li");i.append(...x);o.append(i)};
+    l("Code kopieren.");
+    l(link("Diese GitHub-Seite öffnen",REPO+"/settings/secrets/actions/new"),". Bei „Name“ ",el("code","","PUSH_CODE")," eintragen, bei „Secret“ den Code einfügen, dann „Add secret“. Gibt es PUSH_CODE schon, den alten dort bearbeiten.");
+    l(link("Testlauf öffnen",REPO+"/actions/workflows/aktualisieren.yml"),", auf „Run workflow“ tippen und bestätigen. Nach wenigen Minuten kommt eine Testnachricht.");
+    const k=knopf("Code kopieren",async()=>{try{await navigator.clipboard.writeText(pushcode);k.textContent="Kopiert"}catch{const t=el("textarea");t.value=pushcode;t.readOnly=true;t.style.width="100%";k.replaceWith(t);t.select()}});
+    p.append(k,o,el("p","","Den Code nirgendwo sonst einfügen, weder in den Chat noch in eine Datei. Wer ihn hat, kann dir Benachrichtigungen schicken."));return}
+  const reg=await navigator.serviceWorker.getRegistration(),abo=reg&&await reg.pushManager.getSubscription();
+  p.append(el("p","",abo?"Auf diesem Gerät ist ein Code erzeugt. Kommt nichts an, richte es neu ein. Der alte Code gilt dann nicht mehr.":"Du bekommst morgens die wichtigsten Überschriften aufs Handy. Einmal einrichten dauert etwa zwei Minuten."),knopf(abo?"Neu einrichten":"Benachrichtigung einrichten",pushan))}
+async function pushan(){
+  try{
+    if(await Notification.requestPermission()!=="granted"){pushzeigen("Benachrichtigungen sind für diese App blockiert. Erlaube sie in den Einstellungen des Handys und versuche es noch einmal.");return}
+    const reg=await navigator.serviceWorker.ready,alt=await reg.pushManager.getSubscription();if(alt)await alt.unsubscribe();
+    const s=await crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},true,["sign","verify"]);
+    const oeff=await crypto.subtle.exportKey("raw",s.publicKey),priv=(await crypto.subtle.exportKey("jwk",s.privateKey)).d;
+    const abo=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:new Uint8Array(oeff)}),j=abo.toJSON();
+    pushcode=b64(new TextEncoder().encode(JSON.stringify({k:priv,s:{endpoint:j.endpoint,keys:j.keys}})));pushzeigen()
+  }catch(x){pushzeigen("Das hat nicht geklappt ("+x.name+"). Prüfe die Verbindung und versuche es noch einmal.")}}
+$("push").addEventListener("toggle",()=>{if($("push").open)pushzeigen()});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+laden();
+</script>
+</body>
+</html>
