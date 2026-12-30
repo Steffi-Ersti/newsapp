@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T11:13+00:00",
+ "stand": "2026-12-30T23:45+00:00",
  "tag": {
   "versicherung": [
    {
@@ -89,114 +89,114 @@
   ],
   "warnung": [
    {
-    "id": "1e7b08eca37a",
-    "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
-    "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
-    "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
-    "zeit": "2026-12-29T17:00+00:00",
+    "id": "a63b6578f52d",
+    "titel": "KI-gestützte Cyberattacken: Welle von Hackerangriffen in Frankreich und Italien",
+    "teaser": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
+    "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html"
+     }
+    ]
+   },
+   {
+    "id": "5ed7d9b0f391",
+    "titel": "Finanzwirtschaft: KI-gestützte Hackerangriffe: Bundesregierung sieht Banken bei Cybersicherheit in der Pflicht",
+    "teaser": "Ungeachtet der KI-gestützten Hackerangriffe auf Banken sieht die Bundesregierung derzeit keine Notwendigkeit, ihre Sicherheitswarnungen ⁠zu verschärfen.",
+    "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html"
+     }
+    ]
+   },
+   {
+    "id": "458da2bbe13d",
+    "titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+    "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
+    "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+    "zeit": "2026-12-30T13:42+00:00",
     "themen": [
      "Datenleck"
     ],
     "quellen": [
      {
       "name": "heise Security",
-      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"
-     }
-    ]
-   },
-   {
-    "id": "3a523f456229",
-    "titel": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-    "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
-    "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
-    "zeit": "2026-12-28T18:39+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html"
-     }
-    ]
-   },
-   {
-    "id": "84d20fe84fe3",
-    "titel": "Rückruf: Heringsfilet nach Matjesart mit Listerien kontaminiert",
-    "teaser": "Es handelt sich dabei um Produkte der Marke Seko mit dem Mindesthaltbarkeitsdatum 21. Februar 2027 - auch Niedersachsen ist betroffen.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/rueckruf-heringsfilet-nach-matjesart-mit-listerien-kontaminiert,rueckruf-108.html",
-    "zeit": "2026-12-29T19:56+00:00",
-    "themen": [
-     "Rückruf"
-    ],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/rueckruf-heringsfilet-nach-matjesart-mit-listerien-kontaminiert,rueckruf-108.html"
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html"
      }
     ]
    }
   ],
   "politik": [
    {
-    "id": "3048c0c702fc",
-    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-    "zeit": "2026-12-29T12:03+00:00",
+    "id": "2697515e82ec",
+    "titel": "Berlin: Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+    "teaser": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt.",
+    "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-     },
-     {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
+      "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html"
      },
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+      "url": "https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html"
      }
     ]
    },
    {
-    "id": "b8763f6cc073",
-    "titel": "Zwei Verdächtige: Bundesanwaltschaft übernimmt Ermittlungen zu mutmaßlichem Anschlagsplan in Südbaden",
-    "teaser": "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer wegen eines mutmaßlich geplanten Brandanschlags auf ein Unternehmen in Südbaden übernommen.",
-    "url": "https://www.deutschlandfunk.de/bundesanwaltschaft-uebernimmt-ermittlungen-zu-mutmasslichem-anschlagsplan-in-suedbaden-100.html",
-    "zeit": "2026-12-30T11:10+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bundesanwaltschaft-uebernimmt-ermittlungen-zu-mutmasslichem-anschlagsplan-in-suedbaden-100.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894"
-     }
-    ]
-   },
-   {
-    "id": "182058976baf",
-    "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-    "teaser": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-    "zeit": "2026-12-30T03:59+00:00",
+    "id": "d226e2c427a3",
+    "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+    "teaser": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg.",
+    "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+    "zeit": "2026-12-30T11:08+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521"
+      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html"
+     }
+    ]
+   },
+   {
+    "id": "4102622c4317",
+    "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+    "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
+    "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
      }
     ]
    }
@@ -221,35 +221,53 @@
     ]
    },
    {
-    "id": "c783caf195a6",
-    "titel": "Umwelt: Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
-    "teaser": "Stellvertretend für die Energiepolitik der Bundesregierung übergibt der Naturschutzbund Deutschland heute den Negativpreis \"Dinosaurier des Jahres\" an …",
-    "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
-    "zeit": "2026-12-30T11:10+00:00",
+    "id": "b754c2458590",
+    "titel": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
+    "teaser": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem.",
+    "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
+    "zeit": "2026-12-30T17:53+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html"
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html"
      }
     ]
    },
    {
-    "id": "98f7ac584196",
-    "titel": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-    "teaser": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden.",
-    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
-    "zeit": "2026-12-30T07:06+00:00",
+    "id": "3656f3772a16",
+    "titel": "Kuba-Fachmann im Interview: „In den USA gibt es Online-Supermärkte, da kann man Schweinefleisch für Verwandte in Kuba bestellen“",
+    "teaser": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
+    "zeit": "2026-12-30T13:02+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "3fb856e33468",
+    "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
+    "teaser": "Früher ein Schulhof-Spiel, heute begeistern Trading Cards generationsübergreifend. Teils sind die Karten ein Vermögen wert.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-zusammen,sammelkarten-112.html",
+    "zeit": "2026-12-30T09:14+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-zusammen,sammelkarten-112.html"
+     },
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html"
+     }
+    ]
+   },
    {
     "id": "b6a8a64935f0",
     "titel": "Jahrhundertliebe: Die Geschichte von Gisela und Günter Kautz",
@@ -265,80 +283,62 @@
     ]
    },
    {
-    "id": "11046792e523",
-    "titel": "KI \"Muse\": Verbraucherzentrale Niedersachsen mahnt Meta ab",
-    "teaser": "Der KI-Agent kann auf Nachrichten und Kontakte zugreifen. Die Verbraucherzentrale sieht erhebliche Datenschutzprobleme.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/ki-muse-verbraucherzentrale-niedersachsen-mahnt-meta-ab-impressum,muse-114.html",
-    "zeit": "2026-12-29T09:23+00:00",
-    "themen": [
-     "Technik & KI"
-    ],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/ki-muse-verbraucherzentrale-niedersachsen-mahnt-meta-ab-impressum,muse-114.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-106.html"
-     }
-    ]
-   },
-   {
-    "id": "0ef1f5df604c",
-    "titel": "Langenhagen: Feuerwerkskörper lösten Brand in Mehrfamilienhaus aus",
-    "teaser": "Ein 15-Jähriger kam mit schweren Verletzungen in ein Krankenhaus. Das Gebäude ist nach dem Feuer vorerst unbewohnbar.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/langenhagen-feuerwerkskoerper-loesten-brand-in-mehrfamilienhaus-aus,langenhagen-140.html",
-    "zeit": "2026-12-30T11:04+00:00",
+    "id": "ed40eaea8c72",
+    "titel": "Halbe Stelle, volle Bezahlung: CDU will Antworten von Ministerium",
+    "teaser": "Im Sozialministerium wurde eine SPD-Ratsfrau aus Hannover zwei Jahre freigestellt. Die CDU sieht eine Verschwendung von Steuergeld.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html",
+    "zeit": "2026-12-30T15:36+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/langenhagen-feuerwerkskoerper-loesten-brand-in-mehrfamilienhaus-aus,langenhagen-140.html"
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html"
      }
     ]
    }
   ],
   "allgemein": [
    {
-    "id": "1a7338aa6d7f",
-    "titel": "Nach US-Angriff auf Ziele in Kuba: EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
-    "teaser": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen.",
-    "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
+    "id": "66c9234235d5",
+    "titel": "USA: Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
+    "teaser": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
+    "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [
+     "Technik & KI"
+    ],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html"
+      "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html"
      }
     ]
    },
    {
-    "id": "6e8d7decdd23",
-    "titel": "Taipeh: Taiwan weist Äußerungen Trumps über Zugehörigkeit zu China zurück",
-    "teaser": "Taiwan hat Äußerungen von US-Präsident Trump zurückgewiesen, wonach die Insel zu China gehört.",
-    "url": "https://www.deutschlandfunk.de/taiwan-weist-aeusserungen-trumps-ueber-zugehoerigkeit-zu-china-zurueck-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
+    "id": "7e4fd97087ff",
+    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
+    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/taiwan-weist-aeusserungen-trumps-ueber-zugehoerigkeit-zu-china-zurueck-100.html"
+      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
      }
     ]
    },
    {
-    "id": "e59e0037ba8c",
-    "titel": "Wirtschaft: Ifo-Chef Fuest dringt auf Umsetzung der Rentenreform",
-    "teaser": "Ifo-Präsident ​Fuest mahnt zur Umsetzung der Rentenreform.",
-    "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html",
-    "zeit": "2026-12-30T11:10+00:00",
+    "id": "9a76f45cf7f5",
+    "titel": "Interview der Woche: Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
+    "teaser": "Der Völkerrechtler Claus Kreß bewertet den Angriff der Vereinigten Staaten auf Kuba als eindeutigen Verstoß gegen das Völkerrecht.",
+    "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html"
+      "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html"
      }
     ]
    }
@@ -384,22 +384,6 @@
      {
       "name": "Cash.",
       "url": "https://www.cash-online.de/a/gdv-naturgefahrenbilanz-2026-schaeden-verdoppeln-sich-auf-42-milliarden-euro-734413/"
-     }
-    ]
-   },
-   {
-    "id": "6dd8d448c254",
-    "titel": "Deutsche Familienversicherung vor Führungswechsel zum Jahresende",
-    "teaser": "Die Deutsche Familienversicherung bekommt einen neuen Vorstandschef. Gründer Stefan M. Knoll scheidet Ende 2026 aus dem Vorstand aus.",
-    "url": "https://www.versicherungsbote.de/id/4955506/Deutsche-Familienversicherung-vor-Fuehrungswechsel-zum-Jahresende/",
-    "zeit": "2026-12-23T19:19+00:00",
-    "themen": [
-     "Vorstand"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungsbote",
-      "url": "https://www.versicherungsbote.de/id/4955506/Deutsche-Familienversicherung-vor-Fuehrungswechsel-zum-Jahresende/"
      }
     ]
    },
@@ -506,6 +490,22 @@
     ]
    },
    {
+    "id": "5bcb565198e3",
+    "titel": "Ammerländer-Vorstand: „KI soll nicht beeindrucken, sondern entlasten“",
+    "teaser": "Christian Buschkotte ist Vorstand der Ammerländer Versicherung.",
+    "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/",
+    "zeit": "2026-12-30T07:29+00:00",
+    "themen": [
+     "IT & KI"
+    ],
+    "quellen": [
+     {
+      "name": "Versicherungsbote",
+      "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/"
+     }
+    ]
+   },
+   {
     "id": "1caa28313b65",
     "titel": "Rückversicherungsdaten: Studie: Schäden von über 136 Milliarden US-Dollar durch zehn teuerste klimabedingte Katastrophen - Schäden in Deutschland werden sich erhöhen",
     "teaser": "Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht.",
@@ -554,6 +554,54 @@
   ],
   "warnung": [
    {
+    "id": "a63b6578f52d",
+    "titel": "KI-gestützte Cyberattacken: Welle von Hackerangriffen in Frankreich und Italien",
+    "teaser": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
+    "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html"
+     }
+    ]
+   },
+   {
+    "id": "5ed7d9b0f391",
+    "titel": "Finanzwirtschaft: KI-gestützte Hackerangriffe: Bundesregierung sieht Banken bei Cybersicherheit in der Pflicht",
+    "teaser": "Ungeachtet der KI-gestützten Hackerangriffe auf Banken sieht die Bundesregierung derzeit keine Notwendigkeit, ihre Sicherheitswarnungen ⁠zu verschärfen.",
+    "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html"
+     }
+    ]
+   },
+   {
+    "id": "458da2bbe13d",
+    "titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+    "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
+    "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
+    "zeit": "2026-12-30T13:42+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "heise Security",
+      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html"
+     }
+    ]
+   },
+   {
     "id": "1e7b08eca37a",
     "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
     "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
@@ -586,66 +634,18 @@
     ]
    },
    {
-    "id": "ec6aa625517c",
-    "titel": "Cyberangriff auf Adesso: Kundendaten betroffen",
-    "teaser": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
-    "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
-    "zeit": "2026-12-27T16:50+00:00",
+    "id": "c8e4adcc38df",
+    "titel": "\"Beispiellose Angriffswelle\": Cyberattacke legt Frankreichs Parlamentswebsite lahm",
+    "teaser": "Vermehrt fallen Frankreichs Behörden Cyberkriminellen zum Opfer. Diesmal trifft es die Website der Nationalversammlung.",
+    "url": "https://www.n-tv.de/politik/Cyberattacke-legt-Frankreichs-Parlamentswebsite-lahm-id31690617.html",
+    "zeit": "2026-12-30T17:57+00:00",
     "themen": [
      "Datenleck"
     ],
     "quellen": [
      {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html"
-     }
-    ]
-   },
-   {
-    "id": "163a71251214",
-    "titel": "Kryptobörse Coinbase erleidet Cyberangriff",
-    "teaser": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
-    "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html",
-    "zeit": "2026-12-27T15:49+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html"
-     }
-    ]
-   },
-   {
-    "id": "e108446ccc1e",
-    "titel": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
-    "teaser": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.",
-    "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html",
-    "zeit": "2026-12-25T16:06+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html"
-     }
-    ]
-   },
-   {
-    "id": "6bb164521e5e",
-    "titel": "IT-Sicherheit: Zahl der Cyberangriffe steigt in vielen Ländern Europas rasant",
-    "teaser": "In Spanien, Frankreich und Deutschland häufen sich Hackerangriffe. Behörden machen dafür neue KI-Werkzeuge verantwortlich.",
-    "url": "https://www.sueddeutsche.de/wirtschaft/cyberangriffe-europa-ki-hacker-datenschutz-li.3601865",
-    "zeit": "2026-12-28T13:55+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/cyberangriffe-europa-ki-hacker-datenschutz-li.3601865"
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Cyberattacke-legt-Frankreichs-Parlamentswebsite-lahm-id31690617.html"
      }
     ]
    }
@@ -678,32 +678,6 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/projekte/artikel/politik/kuba-trump-drohnen-e067019/"
-     }
-    ]
-   },
-   {
-    "id": "632b984a2c04",
-    "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-    "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-    "zeit": "2026-12-29T07:58+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bsw-schlaegt-frueheren-generalinspekteur-kujat-fuer-bundespraesidentenamt-vor-102.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/BSW-nominiert-frueheren-Bundeswehr-General-Harald-Kujat-als-Bundespraesident-id31686031.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
      }
     ]
    },
@@ -760,40 +734,72 @@
     ]
    },
    {
-    "id": "182058976baf",
-    "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-    "teaser": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-    "zeit": "2026-12-30T03:59+00:00",
+    "id": "632b984a2c04",
+    "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+    "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
+    "zeit": "2026-12-29T07:58+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/bsw-schlaegt-frueheren-generalinspekteur-kujat-fuer-bundespraesidentenamt-vor-102.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/BSW-nominiert-frueheren-Bundeswehr-General-Harald-Kujat-als-Bundespraesident-id31686031.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521"
+      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
      }
     ]
    },
    {
-    "id": "aa553b26bc0f",
-    "titel": "US-Kongress: Anhörung mit Chefs von KI-Unternehmen im Februar",
-    "teaser": "Im US-Repräsentantenhaus ‌soll es am 9. Februar eine Anhörung mit den Chefs führender Unternehmen im Bereich der Künstlichen Intelligenz geben.",
-    "url": "https://www.deutschlandfunk.de/anhoerung-mit-chefs-von-ki-unternehmen-im-februar-100.html",
-    "zeit": "2026-12-30T11:10+00:00",
-    "themen": [
-     "Technik & KI"
-    ],
+    "id": "d226e2c427a3",
+    "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+    "teaser": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg.",
+    "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+    "zeit": "2026-12-30T11:08+00:00",
+    "themen": [],
     "quellen": [
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/anhoerung-mit-chefs-von-ki-unternehmen-im-februar-100.html"
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/newsblog-ki-us-kongress-ki-chefs-befragung-li.3593860"
+      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html"
+     }
+    ]
+   },
+   {
+    "id": "4102622c4317",
+    "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+    "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
+    "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
      }
     ]
    }
@@ -836,26 +842,6 @@
     ]
    },
    {
-    "id": "2be8a4fe9140",
-    "titel": "Gesundheitsreform: Kassenärzte erwarten Verknappung bei Terminangebot",
-    "teaser": "Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.",
-    "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [
-     "Gesundheit"
-    ],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kassenaerzte-erwarten-verknappung-bei-einigen-terminen-accg-201811701.html"
-     }
-    ]
-   },
-   {
     "id": "c5a47f9e0090",
     "titel": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
     "teaser": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen.",
@@ -874,35 +860,67 @@
     ]
    },
    {
-    "id": "75a6b32f8c66",
-    "titel": "Immobilienmarkt: Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
-    "teaser": "Auch wenn die Finanzierung teurer wird, werden Immobilienkäufe erschwinglicher. Zu dem Schluss kommt eine Studie. Das gilt aber nicht überall.",
-    "url": "https://www.sueddeutsche.de/wirtschaft/wohnen-immobilien-kaufen-eigentum-finanzierung-zinsen-kosten-li.3602390",
-    "zeit": "2026-12-29T07:24+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/wohnen-immobilien-kaufen-eigentum-finanzierung-zinsen-kosten-li.3602390"
-     }
-    ]
-   },
-   {
-    "id": "ef429d5fbddf",
-    "titel": "Kuba: US-Angriff wirbelt Reiseverkehr in der Karibik durcheinander",
-    "teaser": "Der Reiseverkehr nach Kuba kommt zum Erliegen. Für deutsche Urlauber sind die Folgen dennoch gering.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
-    "zeit": "2026-12-29T13:51+00:00",
+    "id": "3656f3772a16",
+    "titel": "Kuba-Fachmann im Interview: „In den USA gibt es Online-Supermärkte, da kann man Schweinefleisch für Verwandte in Kuba bestellen“",
+    "teaser": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
+    "zeit": "2026-12-30T13:02+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html"
+     }
+    ]
+   },
+   {
+    "id": "ced8e21e4f5d",
+    "titel": "Ordnung der Wirtschaft: Die Risiken der Künstlichen Intelligenz einfangen",
+    "teaser": "Wie lässt sich Künstliche Intelligenz kontrollieren? Ein Jurist, ein Informatiker und ein Ökonom prüfen die Optionen.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/fuehrende-fachleute-ueber-ki-gefahren-was-haftung-technik-und-europa-leisten-koennen-201659898.html",
+    "zeit": "2026-12-29T14:12+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/fuehrende-fachleute-ueber-ki-gefahren-was-haftung-technik-und-europa-leisten-koennen-201659898.html"
+     }
+    ]
+   },
+   {
+    "id": "b754c2458590",
+    "titel": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
+    "teaser": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem.",
+    "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
+    "zeit": "2026-12-30T17:53+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "3fb856e33468",
+    "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
+    "teaser": "Früher ein Schulhof-Spiel, heute begeistern Trading Cards generationsübergreifend. Teils sind die Karten ein Vermögen wert.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-zusammen,sammelkarten-112.html",
+    "zeit": "2026-12-30T09:14+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-zusammen,sammelkarten-112.html"
+     },
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html"
+     }
+    ]
+   },
    {
     "id": "11046792e523",
     "titel": "KI \"Muse\": Verbraucherzentrale Niedersachsen mahnt Meta ab",
@@ -966,120 +984,108 @@
     ]
    },
    {
-    "id": "1c66836017d0",
-    "titel": "Trotz teurem Kerosin: Flughafen Hannover verzeichnet mehr Passagiere",
-    "teaser": "Mit rund 5,4 Millionen Fluggästen legte Niedersachsens größter Airport 2026 leicht zu. Flughäfen im Norden beklagen hohe Kosten.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/trotz-teurem-kerosin-flughafen-hannover-verzeichnet-mehr-passagiere,flughafenbilanz-104.html",
-    "zeit": "2026-12-29T19:48+00:00",
+    "id": "ed40eaea8c72",
+    "titel": "Halbe Stelle, volle Bezahlung: CDU will Antworten von Ministerium",
+    "teaser": "Im Sozialministerium wurde eine SPD-Ratsfrau aus Hannover zwei Jahre freigestellt. Die CDU sieht eine Verschwendung von Steuergeld.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html",
+    "zeit": "2026-12-30T15:36+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/trotz-teurem-kerosin-flughafen-hannover-verzeichnet-mehr-passagiere,flughafenbilanz-104.html"
-     }
-    ]
-   },
-   {
-    "id": "036d3f37e5a6",
-    "titel": "Hunderte Sammelkarten-Fans treffen sich in Hannover",
-    "teaser": "Sie alle verbindet die Leidenschaft für Pokémon, One Piece und Co. Manche Karten sind sogar kleine Vermögen wert.",
-    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html",
-    "zeit": "2026-12-29T19:45+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html"
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html"
      }
     ]
    }
   ],
   "allgemein": [
    {
-    "id": "1a7338aa6d7f",
-    "titel": "Nach US-Angriff auf Ziele in Kuba: EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
-    "teaser": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen.",
-    "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
+    "id": "66c9234235d5",
+    "titel": "USA: Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
+    "teaser": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
+    "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [
+     "Technik & KI"
+    ],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html"
+      "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html"
      }
     ]
    },
    {
-    "id": "6e8d7decdd23",
-    "titel": "Taipeh: Taiwan weist Äußerungen Trumps über Zugehörigkeit zu China zurück",
-    "teaser": "Taiwan hat Äußerungen von US-Präsident Trump zurückgewiesen, wonach die Insel zu China gehört.",
-    "url": "https://www.deutschlandfunk.de/taiwan-weist-aeusserungen-trumps-ueber-zugehoerigkeit-zu-china-zurueck-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
+    "id": "7e4fd97087ff",
+    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
+    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/taiwan-weist-aeusserungen-trumps-ueber-zugehoerigkeit-zu-china-zurueck-100.html"
+      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
      }
     ]
    },
    {
-    "id": "b7edca5ea2e2",
-    "titel": "Statistik: Sophia und Noah bleiben beliebteste Vornamen - Ida, Mathilda und Henry neu in den Top 10",
-    "teaser": "Sophia und Noah sind auch in diesem Jahr die beliebtesten Vornamen für neugeborene Kinder gewesen.",
-    "url": "https://www.deutschlandfunk.de/sophia-und-noah-bleiben-beliebteste-vornamen-ida-mathilda-und-henry-neu-in-den-top-104.html",
+    "id": "9a76f45cf7f5",
+    "titel": "Interview der Woche: Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
+    "teaser": "Der Völkerrechtler Claus Kreß bewertet den Angriff der Vereinigten Staaten auf Kuba als eindeutigen Verstoß gegen das Völkerrecht.",
+    "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html"
+     }
+    ]
+   },
+   {
+    "id": "42b181aa867d",
+    "titel": "Hauseinsturz in Leverkusen: Viertes Todesopfer gefunden und Ermittlungen gegen 56-Jährigen",
+    "teaser": "Nach vielen Stunden erfolgloser Suche haben Rettungskräfte in Leverkusen ein viertes Todesopfer aus den Trümmern des eingestürzten Mehrfamilienhauses geborgen.",
+    "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html",
     "zeit": "2026-12-29T19:52+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/sophia-und-noah-bleiben-beliebteste-vornamen-ida-mathilda-und-henry-neu-in-den-top-104.html"
+      "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html"
      },
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
      }
     ]
    },
    {
-    "id": "e59e0037ba8c",
-    "titel": "Wirtschaft: Ifo-Chef Fuest dringt auf Umsetzung der Rentenreform",
-    "teaser": "Ifo-Präsident ​Fuest mahnt zur Umsetzung der Rentenreform.",
-    "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html",
-    "zeit": "2026-12-30T11:10+00:00",
+    "id": "8915ced6db2e",
+    "titel": "Neujahrsansprache: Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
+    "teaser": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt.",
+    "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
+    "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html"
+      "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html"
      }
     ]
    },
    {
-    "id": "4c0fd8954c72",
-    "titel": "Hohe Mietpreise: Hamburg will Kurzzeit-Wohnungen stärker regulieren",
-    "teaser": "Hamburgs rot-grüne Regierung will die Kurzzeitvermietung von Wohnungen stärker regulieren.",
-    "url": "https://www.deutschlandfunk.de/hamburg-will-kurzzeit-wohnungen-staerker-regulieren-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
+    "id": "1b899d6ce4e0",
+    "titel": "Wettbewerb: VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen",
+    "teaser": "China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.",
+    "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html",
+    "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/hamburg-will-kurzzeit-wohnungen-staerker-regulieren-100.html"
-     }
-    ]
-   },
-   {
-    "id": "269f927968b3",
-    "titel": "USA: Mindestens drei Tote bei schweren Unwettern",
-    "teaser": "Bei Unwettern im Osten der USA sind mindestens drei Menschen ums Leben gekommen.",
-    "url": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html"
+      "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html"
      }
     ]
    }
