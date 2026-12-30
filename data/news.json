@@ -1,20 +1,36 @@
 {
- "stand": "2026-12-29T20:04+00:00",
+ "stand": "2026-12-30T11:13+00:00",
  "tag": {
   "versicherung": [
    {
-    "id": "2b6b0fa41acc",
-    "titel": "10 Millionen Euro, 20 iPhones, 50 Euro Bonus: Die teure Werbung für ein Produkt, das es noch nicht gibt",
-    "teaser": "Das Altersvorsorgedepot startet am 1. Januar 2027. Geworben wird seit Monaten, mit Gewinnspielen, Boni und sehr viel Geld.",
-    "url": "https://www.versicherungsbote.de/id/4955607/10-Millionen-Euro-20-iPhones-50-Euro-Bonus-Die-teure-Werbung-fuer-ein-Produkt-das-es-noch-nicht-gibt/",
-    "zeit": "2026-12-29T14:49+00:00",
+    "id": "406773b8f53a",
+    "titel": "„War vielleicht ein Fehler“: Allianz-Chef Oliver Bäte spricht über verpasste Tech-Chancen, Nvidia-Turbulenzen und KI",
+    "teaser": "Wer in das Anlageportfolio der Allianz blickt, sucht nach den großen Überfliegern der Technologiebranche meist vergeblich.",
+    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/",
+    "zeit": "2026-12-30T10:42+00:00",
     "themen": [
-     "Leben & Vorsorge"
+     "IT & KI"
+    ],
+    "quellen": [
+     {
+      "name": "Versicherungswirtschaft heute",
+      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/"
+     }
+    ]
+   },
+   {
+    "id": "5bcb565198e3",
+    "titel": "Ammerländer-Vorstand: „KI soll nicht beeindrucken, sondern entlasten“",
+    "teaser": "Christian Buschkotte ist Vorstand der Ammerländer Versicherung.",
+    "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/",
+    "zeit": "2026-12-30T07:29+00:00",
+    "themen": [
+     "IT & KI"
     ],
     "quellen": [
      {
       "name": "Versicherungsbote",
-      "url": "https://www.versicherungsbote.de/id/4955607/10-Millionen-Euro-20-iPhones-50-Euro-Bonus-Die-teure-Werbung-fuer-ein-Produkt-das-es-noch-nicht-gibt/"
+      "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/"
      }
     ]
    },
@@ -31,52 +47,42 @@
      {
       "name": "GDV",
       "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978"
-     }
-    ]
-   },
-   {
-    "id": "1caa28313b65",
-    "titel": "Rückversicherungsdaten: Studie: Schäden von über 136 Milliarden US-Dollar durch zehn teuerste klimabedingte Katastrophen - Schäden in Deutschland werden sich erhöhen",
-    "teaser": "Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht.",
-    "url": "https://www.deutschlandfunk.de/studie-schaeden-von-ueber-136-milliarden-us-dollar-durch-zehn-teuerste-klimabedingte-katastrophen-sc-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
-    "quellen": [
+     },
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/studie-schaeden-von-ueber-136-milliarden-us-dollar-durch-zehn-teuerste-klimabedingte-katastrophen-sc-100.html"
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/gdv-naturgefahrenbilanz-2026-schaeden-verdoppeln-sich-auf-42-milliarden-euro-734413/"
      }
     ]
    },
    {
-    "id": "352bfb733f95",
-    "titel": "SV-Sachsen-Vorstand: „Gute Vorsorge muss auch mit überschaubaren Beiträgen funktionieren“",
-    "teaser": "Josef Kreiterling ist Vorstandsmitglied der Sparkassen-Versicherung Sachsen.",
-    "url": "https://www.versicherungsbote.de/id/4953756/SV-Sachsen-Vorstand-Gute-Vorsorge-muss-auch-mit-ueberschaubaren-Beitraegen-funktionieren/",
-    "zeit": "2026-12-29T11:59+00:00",
-    "themen": [
-     "Leben & Vorsorge"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungsbote",
-      "url": "https://www.versicherungsbote.de/id/4953756/SV-Sachsen-Vorstand-Gute-Vorsorge-muss-auch-mit-ueberschaubaren-Beitraegen-funktionieren/"
-     }
-    ]
-   },
-   {
-    "id": "6fcebcc8c072",
-    "titel": "Altersvorsorgedepot: Für wen es sich lohnt und wann Alternativen besser passen",
-    "teaser": "Bis zu 540 Euro Zulage im Jahr, dazu 300 Euro pro Kind: Das Altersvorsorgedepot startet 2027 mit kräftiger Förderung.",
-    "url": "https://www.cash-online.de/a/altersvorsorgedepot-fuer-wen-es-sich-lohnt-und-wann-alternativen-besser-passen-734387/",
-    "zeit": "2026-12-29T06:41+00:00",
+    "id": "291d9e54a4f5",
+    "titel": "Altersvorsorgedepot-Rechner: So hoch ist die Förderung ab 2027",
+    "teaser": "Ab Januar 2027 fördert der Staat das neue Altersvorsorgedepot für Aktienfonds, ETFs und Anleihen mit bis zu 540 Euro pro Jahr.",
+    "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/",
+    "zeit": "2026-12-30T08:08+00:00",
     "themen": [
      "Leben & Vorsorge"
     ],
     "quellen": [
      {
       "name": "Cash.",
-      "url": "https://www.cash-online.de/a/altersvorsorgedepot-fuer-wen-es-sich-lohnt-und-wann-alternativen-besser-passen-734387/"
+      "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/"
+     }
+    ]
+   },
+   {
+    "id": "bf7c5069306a",
+    "titel": "HanseMerkur erhöht die Gesamtverzinsung",
+    "teaser": "Die HanseMerkur hebt die Gesamtverzinsung ihrer Rentenversicherungen für 2027 von 2,1 auf 3,1 Prozent an.",
+    "url": "https://www.versicherungsbote.de/id/4955450/HanseMerkur-erhoeht-die-Gesamtverzinsung/",
+    "zeit": "2026-12-30T06:11+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "Versicherungsbote",
+      "url": "https://www.versicherungsbote.de/id/4955450/HanseMerkur-erhoeht-die-Gesamtverzinsung/"
      }
     ]
    }
@@ -159,105 +165,105 @@
     ]
    },
    {
-    "id": "632b984a2c04",
-    "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-    "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-    "zeit": "2026-12-29T07:58+00:00",
+    "id": "b8763f6cc073",
+    "titel": "Zwei Verdächtige: Bundesanwaltschaft übernimmt Ermittlungen zu mutmaßlichem Anschlagsplan in Südbaden",
+    "teaser": "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer wegen eines mutmaßlich geplanten Brandanschlags auf ein Unternehmen in Südbaden übernommen.",
+    "url": "https://www.deutschlandfunk.de/bundesanwaltschaft-uebernimmt-ermittlungen-zu-mutmasslichem-anschlagsplan-in-suedbaden-100.html",
+    "zeit": "2026-12-30T11:10+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
-     },
-     {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bsw-schlaegt-frueheren-generalinspekteur-kujat-fuer-bundespraesidentenamt-vor-102.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/BSW-nominiert-frueheren-Bundeswehr-General-Harald-Kujat-als-Bundespraesident-id31686031.html"
+      "url": "https://www.deutschlandfunk.de/bundesanwaltschaft-uebernimmt-ermittlungen-zu-mutmasslichem-anschlagsplan-in-suedbaden-100.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
+      "url": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894"
      }
     ]
    },
    {
-    "id": "0d107a9cd575",
-    "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-    "teaser": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung?",
-    "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-    "zeit": "2026-12-29T14:47+00:00",
+    "id": "182058976baf",
+    "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+    "teaser": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen.",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+    "zeit": "2026-12-30T03:59+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521"
      }
     ]
    }
   ],
   "wirtschaft": [
    {
-    "id": "0655701445c5",
-    "titel": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
-    "teaser": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen.",
-    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
-    "zeit": "2026-12-29T15:01+00:00",
+    "id": "beec857cbb81",
+    "titel": "Kraftstoffe: Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
+    "teaser": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht. Diesel und Benzin könnten ab dem 1.",
+    "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+    "zeit": "2026-12-30T11:10+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-li.3602819"
+     }
+    ]
+   },
+   {
+    "id": "c783caf195a6",
+    "titel": "Umwelt: Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
+    "teaser": "Stellvertretend für die Energiepolitik der Bundesregierung übergibt der Naturschutzbund Deutschland heute den Negativpreis \"Dinosaurier des Jahres\" an …",
+    "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
+    "zeit": "2026-12-30T11:10+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html"
+     }
+    ]
+   },
+   {
+    "id": "98f7ac584196",
+    "titel": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+    "teaser": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden.",
+    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+    "zeit": "2026-12-30T07:06+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/galeria-insolvenzverfahren-soll-zum-1-januar-starten-100.html"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/galeria-insolvenz-startet-zum-1-januar-accg-201813132.html"
-     }
-    ]
-   },
-   {
-    "id": "2be8a4fe9140",
-    "titel": "Gesundheitsreform: Kassenärzte erwarten Verknappung bei Terminangebot",
-    "teaser": "Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.",
-    "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [
-     "Gesundheit"
-    ],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kassenaerzte-erwarten-verknappung-bei-einigen-terminen-accg-201811701.html"
-     }
-    ]
-   },
-   {
-    "id": "491026de38f6",
-    "titel": "\"Importflut aus Volksrepublik\": Deutschland hat \"gewaltiges\" Handelsdefizit mit China",
-    "teaser": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro.",
-    "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
-    "zeit": "2026-12-29T09:12+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html"
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "b6a8a64935f0",
+    "titel": "Jahrhundertliebe: Die Geschichte von Gisela und Günter Kautz",
+    "teaser": "Das Paar aus Wennigsen bei Hannover ist seit 1949 zusammen. Schon der erste Kuss besiegelt ihre Liebe, die bis heute anhält.",
+    "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html",
+    "zeit": "2026-12-30T09:00+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html"
+     }
+    ]
+   },
    {
     "id": "11046792e523",
     "titel": "KI \"Muse\": Verbraucherzentrale Niedersachsen mahnt Meta ab",
@@ -279,30 +285,16 @@
     ]
    },
    {
-    "id": "1c66836017d0",
-    "titel": "Trotz teurem Kerosin: Flughafen Hannover verzeichnet mehr Passagiere",
-    "teaser": "Mit rund 5,4 Millionen Fluggästen legte Niedersachsens größter Airport 2026 leicht zu. Flughäfen im Norden beklagen hohe Kosten.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/trotz-teurem-kerosin-flughafen-hannover-verzeichnet-mehr-passagiere,flughafenbilanz-104.html",
-    "zeit": "2026-12-29T19:48+00:00",
+    "id": "0ef1f5df604c",
+    "titel": "Langenhagen: Feuerwerkskörper lösten Brand in Mehrfamilienhaus aus",
+    "teaser": "Ein 15-Jähriger kam mit schweren Verletzungen in ein Krankenhaus. Das Gebäude ist nach dem Feuer vorerst unbewohnbar.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/langenhagen-feuerwerkskoerper-loesten-brand-in-mehrfamilienhaus-aus,langenhagen-140.html",
+    "zeit": "2026-12-30T11:04+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/trotz-teurem-kerosin-flughafen-hannover-verzeichnet-mehr-passagiere,flughafenbilanz-104.html"
-     }
-    ]
-   },
-   {
-    "id": "036d3f37e5a6",
-    "titel": "Hunderte Sammelkarten-Fans treffen sich in Hannover",
-    "teaser": "Sie alle verbindet die Leidenschaft für Pokémon, One Piece und Co. Manche Karten sind sogar kleine Vermögen wert.",
-    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html",
-    "zeit": "2026-12-29T19:45+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html"
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/langenhagen-feuerwerkskoerper-loesten-brand-in-mehrfamilienhaus-aus,langenhagen-140.html"
      }
     ]
    }
@@ -337,20 +329,16 @@
     ]
    },
    {
-    "id": "b7edca5ea2e2",
-    "titel": "Statistik: Sophia und Noah bleiben beliebteste Vornamen - Ida, Mathilda und Henry neu in den Top 10",
-    "teaser": "Sophia und Noah sind auch in diesem Jahr die beliebtesten Vornamen für neugeborene Kinder gewesen.",
-    "url": "https://www.deutschlandfunk.de/sophia-und-noah-bleiben-beliebteste-vornamen-ida-mathilda-und-henry-neu-in-den-top-104.html",
-    "zeit": "2026-12-29T19:52+00:00",
+    "id": "e59e0037ba8c",
+    "titel": "Wirtschaft: Ifo-Chef Fuest dringt auf Umsetzung der Rentenreform",
+    "teaser": "Ifo-Präsident ​Fuest mahnt zur Umsetzung der Rentenreform.",
+    "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html",
+    "zeit": "2026-12-30T11:10+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/sophia-und-noah-bleiben-beliebteste-vornamen-ida-mathilda-und-henry-neu-in-den-top-104.html"
-     },
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
+      "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html"
      }
     ]
    }
@@ -380,22 +368,22 @@
     ]
    },
    {
-    "id": "84a153554439",
-    "titel": "Altersvorsorgedepot: Wer einzahlen würde, hält meist höchstens 100 Euro für realistisch",
-    "teaser": "Beim neuen Altersvorsorgedepot geht es für viele Menschen um überschaubare Monatsbeiträge. Das zeigt eine repräsentative Befragung.",
-    "url": "https://www.gdv.de/gdv/medien/medieninformationen/jeder-vierte-deutsche-will-mehr-geld-fuers-alter-zuruecklegen-222868",
-    "zeit": "2026-12-28T07:56+00:00",
+    "id": "447b7ec08ef6",
+    "titel": "Naturgefahrenbilanz 2026: Versicherer erwarten Schäden von rund 4,2 Milliarden Euro",
+    "teaser": "Die versicherten Schäden durch Naturgefahren in Deutschland haben sich 2026 auf über vier Milliarden Euro verdoppelt. Das ergibt eine Schätzung des GDV.",
+    "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978",
+    "zeit": "2026-12-29T08:04+00:00",
     "themen": [
-     "Leben & Vorsorge"
+     "Markt & Zahlen"
     ],
     "quellen": [
      {
       "name": "GDV",
-      "url": "https://www.gdv.de/gdv/medien/medieninformationen/jeder-vierte-deutsche-will-mehr-geld-fuers-alter-zuruecklegen-222868"
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978"
      },
      {
       "name": "Cash.",
-      "url": "https://www.cash-online.de/a/altersvorsorgedepot-2027-sparwillige-planen-meist-hoechstens-100-euro-im-monat-734355/"
+      "url": "https://www.cash-online.de/a/gdv-naturgefahrenbilanz-2026-schaeden-verdoppeln-sich-auf-42-milliarden-euro-734413/"
      }
     ]
    },
@@ -412,6 +400,26 @@
      {
       "name": "Versicherungsbote",
       "url": "https://www.versicherungsbote.de/id/4955506/Deutsche-Familienversicherung-vor-Fuehrungswechsel-zum-Jahresende/"
+     }
+    ]
+   },
+   {
+    "id": "84a153554439",
+    "titel": "Altersvorsorgedepot: Wer einzahlen würde, hält meist höchstens 100 Euro für realistisch",
+    "teaser": "Beim neuen Altersvorsorgedepot geht es für viele Menschen um überschaubare Monatsbeiträge. Das zeigt eine repräsentative Befragung.",
+    "url": "https://www.gdv.de/gdv/medien/medieninformationen/jeder-vierte-deutsche-will-mehr-geld-fuers-alter-zuruecklegen-222868",
+    "zeit": "2026-12-28T07:56+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "GDV",
+      "url": "https://www.gdv.de/gdv/medien/medieninformationen/jeder-vierte-deutsche-will-mehr-geld-fuers-alter-zuruecklegen-222868"
+     },
+     {
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/altersvorsorgedepot-2027-sparwillige-planen-meist-hoechstens-100-euro-im-monat-734355/"
      }
     ]
    },
@@ -433,50 +441,67 @@
     ]
    },
    {
-    "id": "baa11ddfc11d",
-    "titel": "US-Schläge gegen Kuba: Versicherungsrisiken steigen, Bonität der Branche kaum gefährdet",
-    "teaser": "Die Militärschläge der USA gegen Kuba verschärfen die geopolitische Nervosität in der Karibik.",
-    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-28/us-schlaege-gegen-kuba-versicherungsrisiken-steigen-bonitaet-der-branche-kaum-gefaehrdet/",
-    "zeit": "2026-12-28T20:00+00:00",
+    "id": "406773b8f53a",
+    "titel": "„War vielleicht ein Fehler“: Allianz-Chef Oliver Bäte spricht über verpasste Tech-Chancen, Nvidia-Turbulenzen und KI",
+    "teaser": "Wer in das Anlageportfolio der Allianz blickt, sucht nach den großen Überfliegern der Technologiebranche meist vergeblich.",
+    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/",
+    "zeit": "2026-12-30T10:42+00:00",
     "themen": [
-     "Markt & Zahlen"
+     "IT & KI"
     ],
     "quellen": [
      {
       "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-28/us-schlaege-gegen-kuba-versicherungsrisiken-steigen-bonitaet-der-branche-kaum-gefaehrdet/"
+      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/"
      }
     ]
    },
    {
-    "id": "447b7ec08ef6",
-    "titel": "Naturgefahrenbilanz 2026: Versicherer erwarten Schäden von rund 4,2 Milliarden Euro",
-    "teaser": "Die versicherten Schäden durch Naturgefahren in Deutschland haben sich 2026 auf über vier Milliarden Euro verdoppelt. Das ergibt eine Schätzung des GDV.",
-    "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978",
-    "zeit": "2026-12-29T08:04+00:00",
+    "id": "3e3f93286c13",
+    "titel": "Risikolebensversicherung: Diese zehn Versicherer gewinnen die meisten Verträge hinzu",
+    "teaser": "Während das Neugeschäft mit Risikolebensversicherungen erheblich eingebrochen ist, gelingt es nur wenigen Gesellschaften, ihre Vertragsbestände auszubauen.",
+    "url": "https://www.versicherungsbote.de/id/4955482/Risikolebensversicherung-Diese-zehn-Versicherer-gewinnen-die-meisten-Vertraege-hinzu/",
+    "zeit": "2026-12-28T06:14+00:00",
     "themen": [
-     "Markt & Zahlen"
+     "Leben & Vorsorge",
+     "Regulierung"
     ],
     "quellen": [
      {
-      "name": "GDV",
-      "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978"
+      "name": "Versicherungsbote",
+      "url": "https://www.versicherungsbote.de/id/4955482/Risikolebensversicherung-Diese-zehn-Versicherer-gewinnen-die-meisten-Vertraege-hinzu/"
      }
     ]
    },
    {
-    "id": "6fcebcc8c072",
-    "titel": "Altersvorsorgedepot: Für wen es sich lohnt und wann Alternativen besser passen",
-    "teaser": "Bis zu 540 Euro Zulage im Jahr, dazu 300 Euro pro Kind: Das Altersvorsorgedepot startet 2027 mit kräftiger Förderung.",
-    "url": "https://www.cash-online.de/a/altersvorsorgedepot-fuer-wen-es-sich-lohnt-und-wann-alternativen-besser-passen-734387/",
-    "zeit": "2026-12-29T06:41+00:00",
+    "id": "7ab471513110",
+    "titel": "Allianz erhält Lizenz für Schaden- und Unfallversicherer in Indien",
+    "teaser": "Die indische Versicherungsaufsicht IRDAI (Insurance Regulatory and Development Authority of India) hat dem Joint Venture Jio Allianz General Insurance Limited die …",
+    "url": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-30/allianz-erhaelt-lizenz-fuer-schaden-und-unfallversicherer-in-indien/",
+    "zeit": "2026-12-29T23:35+00:00",
+    "themen": [
+     "Regulierung"
+    ],
+    "quellen": [
+     {
+      "name": "Versicherungswirtschaft heute",
+      "url": "https://versicherungswirtschaft-heute.de/politik-und-regulierung/2026-12-30/allianz-erhaelt-lizenz-fuer-schaden-und-unfallversicherer-in-indien/"
+     }
+    ]
+   },
+   {
+    "id": "291d9e54a4f5",
+    "titel": "Altersvorsorgedepot-Rechner: So hoch ist die Förderung ab 2027",
+    "teaser": "Ab Januar 2027 fördert der Staat das neue Altersvorsorgedepot für Aktienfonds, ETFs und Anleihen mit bis zu 540 Euro pro Jahr.",
+    "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/",
+    "zeit": "2026-12-30T08:08+00:00",
     "themen": [
      "Leben & Vorsorge"
     ],
     "quellen": [
      {
       "name": "Cash.",
-      "url": "https://www.cash-online.de/a/altersvorsorgedepot-fuer-wen-es-sich-lohnt-und-wann-alternativen-besser-passen-734387/"
+      "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/"
      }
     ]
    },
@@ -495,68 +520,34 @@
     ]
    },
    {
-    "id": "81fd6de8a479",
-    "titel": "Klickhits 2026: Krisen, Kürzungen und KI-Keule",
-    "teaser": "Erst 800 Stellen streichen, dann 650 Millionen für ein Stadion – und dazwischen KI-Debatten, Personalbeben und Konzern-Deals: Zum Start in die Weihnachtsferien blickt …",
-    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-23/klickhits-2026-krisen-kuerzungen-und-ki-keule/",
-    "zeit": "2026-12-22T23:00+00:00",
+    "id": "a8fc74669738",
+    "titel": "BaFin-Aufsicht über Pensionskassen: Entwurf zu neuen Meldepflichten",
+    "teaser": "Die BaFin hat einen Entwurf zur Anhörung gestellt: Kleine Versicherungsunternehmen und Pensionskassen sollen die quantitativen Teile ihrer Kapitalanlageberichte ab 2027 …",
+    "url": "https://www.cash-online.de/a/bafin-aufsicht-ueber-pensionskassen-entwurf-zu-neuen-meldepflichten-734425/",
+    "zeit": "2026-12-30T06:41+00:00",
     "themen": [
-     "Leben & Vorsorge",
-     "IT & KI"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-23/klickhits-2026-krisen-kuerzungen-und-ki-keule/"
-     }
-    ]
-   },
-   {
-    "id": "2b6b0fa41acc",
-    "titel": "10 Millionen Euro, 20 iPhones, 50 Euro Bonus: Die teure Werbung für ein Produkt, das es noch nicht gibt",
-    "teaser": "Das Altersvorsorgedepot startet am 1. Januar 2027. Geworben wird seit Monaten, mit Gewinnspielen, Boni und sehr viel Geld.",
-    "url": "https://www.versicherungsbote.de/id/4955607/10-Millionen-Euro-20-iPhones-50-Euro-Bonus-Die-teure-Werbung-fuer-ein-Produkt-das-es-noch-nicht-gibt/",
-    "zeit": "2026-12-29T14:49+00:00",
-    "themen": [
-     "Leben & Vorsorge"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungsbote",
-      "url": "https://www.versicherungsbote.de/id/4955607/10-Millionen-Euro-20-iPhones-50-Euro-Bonus-Die-teure-Werbung-fuer-ein-Produkt-das-es-noch-nicht-gibt/"
-     }
-    ]
-   },
-   {
-    "id": "56a4976994cc",
-    "titel": "„Die betriebliche Altersversorgung ist die zweitwichtigste Säule“ - Cash. im Talk mit Robert Dickner, Volkswohl Bund",
-    "teaser": "Mit dem Altersvorsorgedepot stellt sich die Frage nach der künftigen Rolle der betrieblichen Altersversorgung neu. Im Interview mit Cash.",
-    "url": "https://www.cash-online.de/a/die-betriebliche-altersversorgung-ist-die-zweitwichtigste-saeule-cash-im-talk-mit-robert-dickner-volkswohl-bund-733913/",
-    "zeit": "2026-12-29T06:29+00:00",
-    "themen": [
-     "Leben & Vorsorge"
-    ],
-    "quellen": [
-     {
-      "name": "Cash.",
-      "url": "https://www.cash-online.de/a/die-betriebliche-altersversorgung-ist-die-zweitwichtigste-saeule-cash-im-talk-mit-robert-dickner-volkswohl-bund-733913/"
-     }
-    ]
-   },
-   {
-    "id": "78b805b913c4",
-    "titel": "Per-Johan Horgby: „Je autonomer Agentensysteme agieren, desto wichtiger wird ihre Kontrolle“",
-    "teaser": "Viele Versicherer sehen in agentischer KI nur den nächsten Effizienzhebel für bestehende Prozesse.",
-    "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/per-johan-horgby-je-autonomer-agentensysteme-agieren-desto-wichtiger-wird-ihre-kontrolle/",
-    "zeit": "2026-12-22T23:00+00:00",
-    "themen": [
-     "IT & KI",
      "Regulierung"
     ],
     "quellen": [
      {
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/bafin-aufsicht-ueber-pensionskassen-entwurf-zu-neuen-meldepflichten-734425/"
+     }
+    ]
+   },
+   {
+    "id": "baa11ddfc11d",
+    "titel": "US-Schläge gegen Kuba: Versicherungsrisiken steigen, Bonität der Branche kaum gefährdet",
+    "teaser": "Die Militärschläge der USA gegen Kuba verschärfen die geopolitische Nervosität in der Karibik.",
+    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-28/us-schlaege-gegen-kuba-versicherungsrisiken-steigen-bonitaet-der-branche-kaum-gefaehrdet/",
+    "zeit": "2026-12-28T20:00+00:00",
+    "themen": [
+     "Markt & Zahlen"
+    ],
+    "quellen": [
+     {
       "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-23/per-johan-horgby-je-autonomer-agentensysteme-agieren-desto-wichtiger-wird-ihre-kontrolle/"
+      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-28/us-schlaege-gegen-kuba-versicherungsrisiken-steigen-bonitaet-der-branche-kaum-gefaehrdet/"
      }
     ]
    }
@@ -691,32 +682,6 @@
     ]
    },
    {
-    "id": "3048c0c702fc",
-    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-    "zeit": "2026-12-29T12:03+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
-     }
-    ]
-   },
-   {
     "id": "632b984a2c04",
     "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
     "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
@@ -739,6 +704,32 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
+     }
+    ]
+   },
+   {
+    "id": "3048c0c702fc",
+    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+    "zeit": "2026-12-29T12:03+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
      }
     ]
    },
@@ -769,38 +760,40 @@
     ]
    },
    {
-    "id": "bf2a2e3a22fa",
-    "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
-    "teaser": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-    "zeit": "2026-12-27T19:19+00:00",
+    "id": "182058976baf",
+    "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+    "teaser": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen.",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+    "zeit": "2026-12-30T03:59+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
      },
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/weitere-tote-bei-russischen-angriffen-102.html"
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521"
      }
     ]
    },
    {
-    "id": "b483e26d16e5",
-    "titel": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
-    "teaser": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt.",
-    "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
-    "zeit": "2026-12-29T15:38+00:00",
-    "themen": [],
+    "id": "aa553b26bc0f",
+    "titel": "US-Kongress: Anhörung mit Chefs von KI-Unternehmen im Februar",
+    "teaser": "Im US-Repräsentantenhaus ‌soll es am 9. Februar eine Anhörung mit den Chefs führender Unternehmen im Bereich der Künstlichen Intelligenz geben.",
+    "url": "https://www.deutschlandfunk.de/anhoerung-mit-chefs-von-ki-unternehmen-im-februar-100.html",
+    "zeit": "2026-12-30T11:10+00:00",
+    "themen": [
+     "Technik & KI"
+    ],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/anhoerung-mit-chefs-von-ki-unternehmen-im-februar-100.html"
      },
      {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ausland/spanien-koenig-felipe-beauftragt-pp-chef-feijoo-mit-regierungsbildung-accg-201812370.html"
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/newsblog-ki-us-kongress-ki-chefs-befragung-li.3593860"
      }
     ]
    }
@@ -829,6 +822,20 @@
     ]
    },
    {
+    "id": "491026de38f6",
+    "titel": "\"Importflut aus Volksrepublik\": Deutschland hat \"gewaltiges\" Handelsdefizit mit China",
+    "teaser": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro.",
+    "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
+    "zeit": "2026-12-29T09:12+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html"
+     }
+    ]
+   },
+   {
     "id": "2be8a4fe9140",
     "titel": "Gesundheitsreform: Kassenärzte erwarten Verknappung bei Terminangebot",
     "teaser": "Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.",
@@ -845,20 +852,6 @@
      {
       "name": "FAZ",
       "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kassenaerzte-erwarten-verknappung-bei-einigen-terminen-accg-201811701.html"
-     }
-    ]
-   },
-   {
-    "id": "4002bb2ebb8c",
-    "titel": "Kobalt aus Kuba: Das blaue Wunder",
-    "teaser": "Kobalt steckt in Smartphones und in E-Autos, ist schwer zu gewinnen und zu raffinieren. Das Metall liegt auch im Boden von Kuba und Kongo – und Amerika weiß, was es will.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
-    "zeit": "2026-12-29T19:53+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html"
      }
     ]
    },
@@ -881,20 +874,6 @@
     ]
    },
    {
-    "id": "f3ce8b13994e",
-    "titel": "Angriff auf Havanna: Der Niedergang der kubanischen Wirtschaft",
-    "teaser": "Mit dem Angriff auf Kuba treffen die Vereinigten Staaten ein Land, das ohnehin schon am Boden liegt. Trumps Sanktionen sind dafür mitverantwortlich.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html",
-    "zeit": "2026-12-28T17:29+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html"
-     }
-    ]
-   },
-   {
     "id": "75a6b32f8c66",
     "titel": "Immobilienmarkt: Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
     "teaser": "Auch wenn die Finanzierung teurer wird, werden Immobilienkäufe erschwinglicher. Zu dem Schluss kommt eine Studie. Das gilt aber nicht überall.",
@@ -905,6 +884,20 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/wirtschaft/wohnen-immobilien-kaufen-eigentum-finanzierung-zinsen-kosten-li.3602390"
+     }
+    ]
+   },
+   {
+    "id": "ef429d5fbddf",
+    "titel": "Kuba: US-Angriff wirbelt Reiseverkehr in der Karibik durcheinander",
+    "teaser": "Der Reiseverkehr nach Kuba kommt zum Erliegen. Für deutsche Urlauber sind die Folgen dennoch gering.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
+    "zeit": "2026-12-29T13:51+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html"
      }
     ]
    }
@@ -931,6 +924,20 @@
     ]
    },
    {
+    "id": "b6a8a64935f0",
+    "titel": "Jahrhundertliebe: Die Geschichte von Gisela und Günter Kautz",
+    "teaser": "Das Paar aus Wennigsen bei Hannover ist seit 1949 zusammen. Schon der erste Kuss besiegelt ihre Liebe, die bis heute anhält.",
+    "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html",
+    "zeit": "2026-12-30T09:00+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html"
+     }
+    ]
+   },
+   {
     "id": "9882d6a1d529",
     "titel": "Nächster Tunnelabschnitt: Erneute Sperrung am Südschnellweg",
     "teaser": "In Hannover ist ab 4. Januar bis Ende Februar die Verbindung zwischen Hildesheimer Straße und Schützenallee gesperrt.",
@@ -941,6 +948,20 @@
      {
       "name": "NDR",
       "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/naechster-tunnelabschnitt-erneute-sperrung-am-suedschnellweg,aktuellhannover-3986.html"
+     }
+    ]
+   },
+   {
+    "id": "210bc5a17ae5",
+    "titel": "Silvester in und um Hannover: Hier gelten Böllerverbote",
+    "teaser": "Mehrere Kommunen haben aufgerufen, Rücksicht beim Umgang mit Feuerwerk zu nehmen. Darunter Hildesheim und Nienburg.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/silvester-in-und-um-hannover-hier-gelten-boellerverbote,aktuellhannover-3974.html",
+    "zeit": "2026-12-28T08:06+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/silvester-in-und-um-hannover-hier-gelten-boellerverbote,aktuellhannover-3974.html"
      }
     ]
    },
@@ -969,34 +990,6 @@
      {
       "name": "NDR Niedersachsen",
       "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/hunderte-sammelkarten-fans-treffen-sich-in-hannover,hallonds-12642.html"
-     }
-    ]
-   },
-   {
-    "id": "5cad77714a0d",
-    "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
-    "teaser": "Früher ein Schulhof-Spiel, heute begeistern Trading Cards generationsübergreifend. Teils sind die Karten ein Vermögen wert.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html",
-    "zeit": "2026-12-29T19:44+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html"
-     }
-    ]
-   },
-   {
-    "id": "62f7aa41b04b",
-    "titel": "Silvestertraining für Hunde in Hannover",
-    "teaser": "Für viele Hunde ist die Böllerei purer Stress. Hundetrainer Dennis Dikic bietet ein spezielles Training für sie und ihre Halter an.",
-    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/silvestertraining-fuer-hunde-in-hannover,hallonds-12636.html",
-    "zeit": "2026-12-29T19:39+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/silvestertraining-fuer-hunde-in-hannover,hallonds-12636.html"
      }
     ]
    }
@@ -1049,30 +1042,16 @@
     ]
    },
    {
-    "id": "269f927968b3",
-    "titel": "USA: Mindestens drei Tote bei schweren Unwettern",
-    "teaser": "Bei Unwettern im Osten der USA sind mindestens drei Menschen ums Leben gekommen.",
-    "url": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
+    "id": "e59e0037ba8c",
+    "titel": "Wirtschaft: Ifo-Chef Fuest dringt auf Umsetzung der Rentenreform",
+    "teaser": "Ifo-Präsident ​Fuest mahnt zur Umsetzung der Rentenreform.",
+    "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html",
+    "zeit": "2026-12-30T11:10+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html"
-     }
-    ]
-   },
-   {
-    "id": "04dcf2a2048e",
-    "titel": "Nach Abschuss von Marschflugkörper über Finnland - Sicherheitsexperte: Telefonat von Putin mit Stubb zeigt, dass Putin für Gespräche erreichbar ist",
-    "teaser": "Der Sicherheits- und Verteidigungsexperte Thiele glaubt nicht, dass Russland die NATO mit einem Marschflugkörper über Finnland provozieren wollte.",
-    "url": "https://www.deutschlandfunk.de/sicherheitsexperte-telefonat-von-putin-mit-stubb-zeigt-dass-putin-fuer-gespraeche-erreichbar-ist-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/sicherheitsexperte-telefonat-von-putin-mit-stubb-zeigt-dass-putin-fuer-gespraeche-erreichbar-ist-100.html"
+      "url": "https://www.deutschlandfunk.de/ifo-chef-fuest-dringt-auf-umsetzung-der-rentenreform-102.html"
      }
     ]
    },
@@ -1087,6 +1066,20 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/hamburg-will-kurzzeit-wohnungen-staerker-regulieren-100.html"
+     }
+    ]
+   },
+   {
+    "id": "269f927968b3",
+    "titel": "USA: Mindestens drei Tote bei schweren Unwettern",
+    "teaser": "Bei Unwettern im Osten der USA sind mindestens drei Menschen ums Leben gekommen.",
+    "url": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html",
+    "zeit": "2026-12-29T19:52+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html"
      }
     ]
    }
