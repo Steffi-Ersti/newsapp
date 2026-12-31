@@ -1,7 +1,21 @@
 {
- "stand": "2026-12-31T11:30+00:00",
+ "stand": "2026-12-31T21:04+00:00",
  "tag": {
   "versicherung": [
+   {
+    "id": "91f622496c66",
+    "titel": "Mark Klein wechselt die Branche",
+    "teaser": "Nach zehn Jahren bei der Ergo kehrt Mark Klein der Versicherungsbranche zum Jahreswechsel den Rücken.",
+    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-31/mark-klein-wechselt-die-branche/",
+    "zeit": "2026-12-31T11:33+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Versicherungswirtschaft heute",
+      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-31/mark-klein-wechselt-die-branche/"
+     }
+    ]
+   },
    {
     "id": "93d4d56efa82",
     "titel": "Einbruchsserie in Offenbach: Allianz, Debeka und Huk-Coburg zahlen – nur die Ammerländer blockt ab",
@@ -29,22 +43,6 @@
      {
       "name": "Versicherungsbote",
       "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/"
-     }
-    ]
-   },
-   {
-    "id": "406773b8f53a",
-    "titel": "„War vielleicht ein Fehler“: Allianz-Chef Oliver Bäte spricht über verpasste Tech-Chancen, Nvidia-Turbulenzen und KI",
-    "teaser": "Wer in das Anlageportfolio der Allianz blickt, sucht nach den großen Überfliegern der Technologiebranche meist vergeblich.",
-    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/",
-    "zeit": "2026-12-30T10:42+00:00",
-    "themen": [
-     "IT & KI"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/"
      }
     ]
    },
@@ -83,6 +81,22 @@
   ],
   "warnung": [
    {
+    "id": "57905966a721",
+    "titel": "Frankreich: Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
+    "teaser": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
+    "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html"
+     }
+    ]
+   },
+   {
     "id": "a63b6578f52d",
     "titel": "KI-gestützte Cyberattacken: Welle von Hackerangriffen in Frankreich und Italien",
     "teaser": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
@@ -113,29 +127,13 @@
       "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html"
      }
     ]
-   },
-   {
-    "id": "458da2bbe13d",
-    "titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
-    "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
-    "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
-    "zeit": "2026-12-30T13:42+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html"
-     }
-    ]
    }
   ],
   "politik": [
    {
     "id": "70c2fc6a9424",
     "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
-    "teaser": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft.",
+    "teaser": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft.",
     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
     "zeit": "2026-12-31T09:39+00:00",
     "themen": [],
@@ -155,38 +153,42 @@
     ]
    },
    {
-    "id": "2697515e82ec",
-    "titel": "Berlin: Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-    "teaser": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt.",
-    "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
+    "id": "2520bf2aeaba",
+    "titel": "Nach US-Angriff: Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht",
+    "teaser": "Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.",
+    "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html"
+      "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-100.html"
      },
      {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html"
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-faz-19444916.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-cia-grund-angriff-li.3603183"
      }
     ]
    },
    {
-    "id": "5a73780bd19a",
-    "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-    "teaser": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-    "zeit": "2026-12-31T11:11+00:00",
+    "id": "c4b5f3ae2022",
+    "titel": "Ukraine-Krieg: Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
+    "teaser": "Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.",
+    "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-100.html"
      },
      {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Groesster-Gefangenenaustausch-im-Ukraine-Krieg-letzte-Etappe-laeuft-an-id31689855.html"
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521"
      }
     ]
    }
@@ -211,39 +213,53 @@
     ]
    },
    {
-    "id": "973ed3e3aa4f",
-    "titel": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-    "teaser": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen.",
-    "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
-    "zeit": "2026-12-31T10:52+00:00",
+    "id": "08e8f824b2b7",
+    "titel": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
+    "teaser": "Im Oktober verliert die Ukraine plötzlich Zugriff auf Starlink. Das Satelliteninternet von SpaceX ist über das Land im Kampf gegen Russland überlebenswichtig.",
+    "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
+    "zeit": "2026-12-31T18:13+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+      "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html"
      }
     ]
    },
    {
-    "id": "f42a10e9ff7e",
-    "titel": "Elektromobilität: Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
-    "teaser": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
-    "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
-    "zeit": "2026-12-31T10:56+00:00",
+    "id": "819fb428e4df",
+    "titel": "Live-Daten von der Zapfsäule: Das bringt der Jahreswechsel bei Benzin und Diesel",
+    "teaser": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen.",
+    "url": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
+    "zeit": "2026-12-31T12:41+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/zulassung-rekord-elektro-praemie-automarkt-li.3603226"
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "7932416e4970",
+    "titel": "Gesellschaft: Silvester-Proteste von Jugendlichen - Streit unter Initiatoren \"Gen Z regelt\"",
+    "teaser": "Die für mehrere Städte geplanten Jugendproteste am heutigen Silvesterabend sind unterschiedlich stark angelaufen.",
+    "url": "https://www.deutschlandfunk.de/silvester-proteste-von-jugendlichen-streit-unter-initiatoren-gen-z-regelt-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/silvester-proteste-von-jugendlichen-streit-unter-initiatoren-gen-z-regelt-100.html"
+     },
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/gen-z-regelt-demonstriert-zu-silvester-in-hannover,genz-326.html"
+     }
+    ]
+   },
    {
     "id": "9ba9601b5973",
     "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
@@ -279,27 +295,37 @@
       "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html"
      }
     ]
-   },
-   {
-    "id": "e547d3462378",
-    "titel": "\"Würge-Challenge\": Schüler in Hannover von Unterricht ausgeschlossen",
-    "teaser": "Den Eilantrag der Eltern hat das Verwaltungsgericht Hannover abgewiesen. Ihr Sohn soll einen Mitschüler stark gewürgt haben.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html",
-    "zeit": "2026-12-30T09:00+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html"
-     },
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen,unterrichtsausschluss-100.html"
-     }
-    ]
    }
   ],
   "allgemein": [
+   {
+    "id": "ebc0fe931435",
+    "titel": "Ukraine-Krieg: US-Experten: Kaum Geländegewinne für Russland 2026",
+    "teaser": "In seinem Krieg gegen die Ukraine hat Russland laut US-Experten in diesem Jahr nur geringe Geländegewinne erzielt.",
+    "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html"
+     }
+    ]
+   },
+   {
+    "id": "5f544ff32df3",
+    "titel": "Zum Jahreswechsel: Austritt der USA aus Unesco wird wirksam",
+    "teaser": "Mit dem Jahreswechsel wird der Austritt der USA aus der Unesco wirksam.",
+    "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html"
+     }
+    ]
+   },
    {
     "id": "ff169eea1298",
     "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
@@ -311,34 +337,6 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
-     }
-    ]
-   },
-   {
-    "id": "2e780bb452e1",
-    "titel": "Türkei: Mindestens 23 Tote bei Reisebusunglück",
-    "teaser": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
-    "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
-    "zeit": "2026-12-31T10:56+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html"
-     }
-    ]
-   },
-   {
-    "id": "7e4fd97087ff",
-    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
-    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
-    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
      }
     ]
    }
@@ -554,6 +552,22 @@
   ],
   "warnung": [
    {
+    "id": "57905966a721",
+    "titel": "Frankreich: Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
+    "teaser": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
+    "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html"
+     }
+    ]
+   },
+   {
     "id": "a63b6578f52d",
     "titel": "KI-gestützte Cyberattacken: Welle von Hackerangriffen in Frankreich und Italien",
     "teaser": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
@@ -632,22 +646,6 @@
       "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html"
      }
     ]
-   },
-   {
-    "id": "c8e4adcc38df",
-    "titel": "\"Beispiellose Angriffswelle\": Cyberattacke legt Frankreichs Parlamentswebsite lahm",
-    "teaser": "Vermehrt fallen Frankreichs Behörden Cyberkriminellen zum Opfer. Diesmal trifft es die Website der Nationalversammlung.",
-    "url": "https://www.n-tv.de/politik/Cyberattacke-legt-Frankreichs-Parlamentswebsite-lahm-id31690617.html",
-    "zeit": "2026-12-30T17:57+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Cyberattacke-legt-Frankreichs-Parlamentswebsite-lahm-id31690617.html"
-     }
-    ]
    }
   ],
   "politik": [
@@ -708,32 +706,6 @@
     ]
    },
    {
-    "id": "76d681efb2b5",
-    "titel": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-    "teaser": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen.",
-    "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-    "zeit": "2026-12-28T11:53+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-100.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html"
-     }
-    ]
-   },
-   {
     "id": "632b984a2c04",
     "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
     "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
@@ -760,46 +732,72 @@
     ]
    },
    {
-    "id": "3048c0c702fc",
-    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-    "zeit": "2026-12-29T12:03+00:00",
+    "id": "2520bf2aeaba",
+    "titel": "Nach US-Angriff: Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht",
+    "teaser": "Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.",
+    "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-100.html"
      },
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-faz-19444916.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-cia-grund-angriff-li.3603183"
      }
     ]
    },
    {
-    "id": "5a73780bd19a",
-    "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-    "teaser": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen.",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-    "zeit": "2026-12-31T11:11+00:00",
+    "id": "76d681efb2b5",
+    "titel": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+    "teaser": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen.",
+    "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
+    "zeit": "2026-12-28T11:53+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-100.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html"
+     }
+    ]
+   },
+   {
+    "id": "4102622c4317",
+    "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+    "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
+    "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
+     },
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
      },
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Groesster-Gefangenenaustausch-im-Ukraine-Krieg-letzte-Etappe-laeuft-an-id31689855.html"
+      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
      }
     ]
    }
@@ -842,16 +840,20 @@
     ]
    },
    {
-    "id": "491026de38f6",
-    "titel": "\"Importflut aus Volksrepublik\": Deutschland hat \"gewaltiges\" Handelsdefizit mit China",
-    "teaser": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro.",
-    "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
-    "zeit": "2026-12-29T09:12+00:00",
+    "id": "c123e1cc89e2",
+    "titel": "Tankrabatt endet: Ansturm auf Tankstellen vor Neujahr",
+    "teaser": "Zum 1. Januar wird ein Preissprung für Benzin und Diesel erwartet. Im ganzen Land staut es sich nun an den Tankstellen.",
+    "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-tankstelle-li.3602819",
+    "zeit": "2026-12-30T12:22+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html"
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-tankstelle-li.3602819"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html"
      }
     ]
    },
@@ -874,16 +876,16 @@
     ]
    },
    {
-    "id": "973ed3e3aa4f",
-    "titel": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-    "teaser": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen.",
-    "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
-    "zeit": "2026-12-31T10:52+00:00",
+    "id": "08e8f824b2b7",
+    "titel": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
+    "teaser": "Im Oktober verliert die Ukraine plötzlich Zugriff auf Starlink. Das Satelliteninternet von SpaceX ist über das Land im Kampf gegen Russland überlebenswichtig.",
+    "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
+    "zeit": "2026-12-31T18:13+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+      "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html"
      }
     ]
    },
@@ -960,6 +962,24 @@
     ]
    },
    {
+    "id": "7932416e4970",
+    "titel": "Gesellschaft: Silvester-Proteste von Jugendlichen - Streit unter Initiatoren \"Gen Z regelt\"",
+    "teaser": "Die für mehrere Städte geplanten Jugendproteste am heutigen Silvesterabend sind unterschiedlich stark angelaufen.",
+    "url": "https://www.deutschlandfunk.de/silvester-proteste-von-jugendlichen-streit-unter-initiatoren-gen-z-regelt-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/silvester-proteste-von-jugendlichen-streit-unter-initiatoren-gen-z-regelt-100.html"
+     },
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/gen-z-regelt-demonstriert-zu-silvester-in-hannover,genz-326.html"
+     }
+    ]
+   },
+   {
     "id": "9ba9601b5973",
     "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
     "teaser": "Polizei, Feuerwehr und Kliniken steht die einsatzstärkste Nacht des Jahres bevor. Sie müssen sich auch vor Angriffen schützen.",
@@ -990,23 +1010,37 @@
       "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/s-bahn-hannover-streckensperrungen-aufgehoben,sbahn-226.html"
      }
     ]
-   },
-   {
-    "id": "b6a8a64935f0",
-    "titel": "Jahrhundertliebe: Die Geschichte von Gisela und Günter Kautz",
-    "teaser": "Das Paar aus Wennigsen bei Hannover ist seit 1949 zusammen. Schon der erste Kuss besiegelt ihre Liebe, die bis heute anhält.",
-    "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html",
-    "zeit": "2026-12-30T09:00+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html"
-     }
-    ]
    }
   ],
   "allgemein": [
+   {
+    "id": "ebc0fe931435",
+    "titel": "Ukraine-Krieg: US-Experten: Kaum Geländegewinne für Russland 2026",
+    "teaser": "In seinem Krieg gegen die Ukraine hat Russland laut US-Experten in diesem Jahr nur geringe Geländegewinne erzielt.",
+    "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html"
+     }
+    ]
+   },
+   {
+    "id": "5f544ff32df3",
+    "titel": "Zum Jahreswechsel: Austritt der USA aus Unesco wird wirksam",
+    "teaser": "Mit dem Jahreswechsel wird der Austritt der USA aus der Unesco wirksam.",
+    "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html"
+     }
+    ]
+   },
    {
     "id": "ff169eea1298",
     "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
@@ -1018,50 +1052,6 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
-     }
-    ]
-   },
-   {
-    "id": "7e4fd97087ff",
-    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
-    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
-    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
-     }
-    ]
-   },
-   {
-    "id": "66c9234235d5",
-    "titel": "USA: Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
-    "teaser": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
-    "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [
-     "Technik & KI"
-    ],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html"
-     }
-    ]
-   },
-   {
-    "id": "8915ced6db2e",
-    "titel": "Neujahrsansprache: Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
-    "teaser": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt.",
-    "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html"
      }
     ]
    },
@@ -1090,6 +1080,20 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html"
+     }
+    ]
+   },
+   {
+    "id": "8915ced6db2e",
+    "titel": "Neujahrsansprache: Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
+    "teaser": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt.",
+    "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html"
      }
     ]
    }
