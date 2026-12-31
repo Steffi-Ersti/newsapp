@@ -1,20 +1,18 @@
 {
- "stand": "2026-12-30T23:45+00:00",
+ "stand": "2026-12-31T11:30+00:00",
  "tag": {
   "versicherung": [
    {
-    "id": "406773b8f53a",
-    "titel": "„War vielleicht ein Fehler“: Allianz-Chef Oliver Bäte spricht über verpasste Tech-Chancen, Nvidia-Turbulenzen und KI",
-    "teaser": "Wer in das Anlageportfolio der Allianz blickt, sucht nach den großen Überfliegern der Technologiebranche meist vergeblich.",
-    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/",
-    "zeit": "2026-12-30T10:42+00:00",
-    "themen": [
-     "IT & KI"
-    ],
+    "id": "93d4d56efa82",
+    "titel": "Einbruchsserie in Offenbach: Allianz, Debeka und Huk-Coburg zahlen – nur die Ammerländer blockt ab",
+    "teaser": "Nach einer Einbruchsserie in Offenbach, bei der acht Wohnungen ausgeräumt wurden, steht ein Familienvater vor dem finanziellen Ruin.",
+    "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-31/einbruchsserie-in-offenbach-allianz-debeka-und-huk-coburg-zahlen-nur-die-ammerlaender-blockt-ab/",
+    "zeit": "2026-12-31T06:47+00:00",
+    "themen": [],
     "quellen": [
      {
       "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/"
+      "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-31/einbruchsserie-in-offenbach-allianz-debeka-und-huk-coburg-zahlen-nur-die-ammerlaender-blockt-ab/"
      }
     ]
    },
@@ -35,22 +33,18 @@
     ]
    },
    {
-    "id": "447b7ec08ef6",
-    "titel": "Naturgefahrenbilanz 2026: Versicherer erwarten Schäden von rund 4,2 Milliarden Euro",
-    "teaser": "Die versicherten Schäden durch Naturgefahren in Deutschland haben sich 2026 auf über vier Milliarden Euro verdoppelt. Das ergibt eine Schätzung des GDV.",
-    "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978",
-    "zeit": "2026-12-29T08:04+00:00",
+    "id": "406773b8f53a",
+    "titel": "„War vielleicht ein Fehler“: Allianz-Chef Oliver Bäte spricht über verpasste Tech-Chancen, Nvidia-Turbulenzen und KI",
+    "teaser": "Wer in das Anlageportfolio der Allianz blickt, sucht nach den großen Überfliegern der Technologiebranche meist vergeblich.",
+    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/",
+    "zeit": "2026-12-30T10:42+00:00",
     "themen": [
-     "Markt & Zahlen"
+     "IT & KI"
     ],
     "quellen": [
      {
-      "name": "GDV",
-      "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978"
-     },
-     {
-      "name": "Cash.",
-      "url": "https://www.cash-online.de/a/gdv-naturgefahrenbilanz-2026-schaeden-verdoppeln-sich-auf-42-milliarden-euro-734413/"
+      "name": "Versicherungswirtschaft heute",
+      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-30/war-vielleicht-ein-fehler-allianz-chef-oliver-baete-spricht-ueber-verpasste-tech-chancen-nvidia-turbulenzen-und-ki/"
      }
     ]
    },
@@ -139,6 +133,28 @@
   ],
   "politik": [
    {
+    "id": "70c2fc6a9424",
+    "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
+    "teaser": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft.",
+    "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+    "zeit": "2026-12-31T09:39+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html"
+     }
+    ]
+   },
+   {
     "id": "2697515e82ec",
     "titel": "Berlin: Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
     "teaser": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt.",
@@ -157,99 +173,95 @@
     ]
    },
    {
-    "id": "d226e2c427a3",
-    "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-    "teaser": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg.",
-    "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-    "zeit": "2026-12-30T11:08+00:00",
+    "id": "5a73780bd19a",
+    "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+    "teaser": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen.",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+    "zeit": "2026-12-31T11:11+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
      },
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html"
-     }
-    ]
-   },
-   {
-    "id": "4102622c4317",
-    "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-    "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
-    "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
+      "url": "https://www.n-tv.de/politik/Groesster-Gefangenenaustausch-im-Ukraine-Krieg-letzte-Etappe-laeuft-an-id31689855.html"
      }
     ]
    }
   ],
   "wirtschaft": [
    {
-    "id": "beec857cbb81",
-    "titel": "Kraftstoffe: Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
-    "teaser": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht. Diesel und Benzin könnten ab dem 1.",
-    "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
-    "zeit": "2026-12-30T11:10+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-li.3602819"
-     }
-    ]
-   },
-   {
-    "id": "b754c2458590",
-    "titel": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
-    "teaser": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem.",
-    "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
-    "zeit": "2026-12-30T17:53+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html"
-     }
-    ]
-   },
-   {
-    "id": "3656f3772a16",
-    "titel": "Kuba-Fachmann im Interview: „In den USA gibt es Online-Supermärkte, da kann man Schweinefleisch für Verwandte in Kuba bestellen“",
-    "teaser": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
-    "zeit": "2026-12-30T13:02+00:00",
+    "id": "a794c8dd15f5",
+    "titel": "Bis mindestens 2042: USA verbieten offenbar chinesische Autos – übt Peking Vergeltung?",
+    "teaser": "Die Trump-Regierung sperrt chinesische Autos wohl bis mindestens 2042 vom US-Markt aus. Die USA verweisen auf die nationale Sicherheit und Arbeitsplätze.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html",
+    "zeit": "2026-12-31T09:25+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-autos-trump-li.3603183"
+     }
+    ]
+   },
+   {
+    "id": "973ed3e3aa4f",
+    "titel": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+    "teaser": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen.",
+    "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
+    "zeit": "2026-12-31T10:52+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+     }
+    ]
+   },
+   {
+    "id": "f42a10e9ff7e",
+    "titel": "Elektromobilität: Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
+    "teaser": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
+    "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/zulassung-rekord-elektro-praemie-automarkt-li.3603226"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "9ba9601b5973",
+    "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
+    "teaser": "Polizei, Feuerwehr und Kliniken steht die einsatzstärkste Nacht des Jahres bevor. Sie müssen sich auch vor Angriffen schützen.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html",
+    "zeit": "2026-12-31T08:23+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html"
+     },
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+     }
+    ]
+   },
    {
     "id": "3fb856e33468",
     "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
@@ -269,54 +281,56 @@
     ]
    },
    {
-    "id": "b6a8a64935f0",
-    "titel": "Jahrhundertliebe: Die Geschichte von Gisela und Günter Kautz",
-    "teaser": "Das Paar aus Wennigsen bei Hannover ist seit 1949 zusammen. Schon der erste Kuss besiegelt ihre Liebe, die bis heute anhält.",
-    "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html",
+    "id": "e547d3462378",
+    "titel": "\"Würge-Challenge\": Schüler in Hannover von Unterricht ausgeschlossen",
+    "teaser": "Den Eilantrag der Eltern hat das Verwaltungsgericht Hannover abgewiesen. Ihr Sohn soll einen Mitschüler stark gewürgt haben.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html",
     "zeit": "2026-12-30T09:00+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "NDR",
-      "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html"
-     }
-    ]
-   },
-   {
-    "id": "ed40eaea8c72",
-    "titel": "Halbe Stelle, volle Bezahlung: CDU will Antworten von Ministerium",
-    "teaser": "Im Sozialministerium wurde eine SPD-Ratsfrau aus Hannover zwei Jahre freigestellt. Die CDU sieht eine Verschwendung von Steuergeld.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html",
-    "zeit": "2026-12-30T15:36+00:00",
-    "themen": [],
-    "quellen": [
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html"
+     },
      {
       "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html"
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen,unterrichtsausschluss-100.html"
      }
     ]
    }
   ],
   "allgemein": [
    {
-    "id": "66c9234235d5",
-    "titel": "USA: Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
-    "teaser": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
-    "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [
-     "Technik & KI"
-    ],
+    "id": "ff169eea1298",
+    "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
+    "teaser": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
+    "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html"
+      "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
+     }
+    ]
+   },
+   {
+    "id": "2e780bb452e1",
+    "titel": "Türkei: Mindestens 23 Tote bei Reisebusunglück",
+    "teaser": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
+    "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html"
      }
     ]
    },
    {
     "id": "7e4fd97087ff",
-    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
+    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
     "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
     "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
     "zeit": "2026-12-30T22:43+00:00",
@@ -325,20 +339,6 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
-     }
-    ]
-   },
-   {
-    "id": "9a76f45cf7f5",
-    "titel": "Interview der Woche: Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
-    "teaser": "Der Völkerrechtler Claus Kreß bewertet den Angriff der Vereinigten Staaten auf Kuba als eindeutigen Verstoß gegen das Völkerrecht.",
-    "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html"
      }
     ]
    }
@@ -682,28 +682,28 @@
     ]
    },
    {
-    "id": "3048c0c702fc",
-    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-    "zeit": "2026-12-29T12:03+00:00",
+    "id": "d226e2c427a3",
+    "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+    "teaser": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg.",
+    "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+    "zeit": "2026-12-30T11:08+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
+      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
+      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html"
      },
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+      "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html"
      }
     ]
    },
@@ -760,70 +760,84 @@
     ]
    },
    {
-    "id": "d226e2c427a3",
-    "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-    "teaser": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg.",
-    "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-    "zeit": "2026-12-30T11:08+00:00",
+    "id": "3048c0c702fc",
+    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+    "zeit": "2026-12-29T12:03+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
      },
      {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html"
+      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
      },
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html"
+      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
      }
     ]
    },
    {
-    "id": "4102622c4317",
-    "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-    "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
-    "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
-    "zeit": "2026-12-30T22:43+00:00",
+    "id": "5a73780bd19a",
+    "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+    "teaser": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen.",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+    "zeit": "2026-12-31T11:11+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
      },
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
+      "url": "https://www.n-tv.de/politik/Groesster-Gefangenenaustausch-im-Ukraine-Krieg-letzte-Etappe-laeuft-an-id31689855.html"
      }
     ]
    }
   ],
   "wirtschaft": [
    {
-    "id": "0655701445c5",
-    "titel": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
-    "teaser": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen.",
-    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
-    "zeit": "2026-12-29T15:01+00:00",
+    "id": "beec857cbb81",
+    "titel": "Kraftstoffe: Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
+    "teaser": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht. Diesel und Benzin könnten ab dem 1.",
+    "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+    "zeit": "2026-12-30T11:10+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html"
      },
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/galeria-insolvenzverfahren-soll-zum-1-januar-starten-100.html"
-     },
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-li.3602819"
+     }
+    ]
+   },
+   {
+    "id": "a794c8dd15f5",
+    "titel": "Bis mindestens 2042: USA verbieten offenbar chinesische Autos – übt Peking Vergeltung?",
+    "teaser": "Die Trump-Regierung sperrt chinesische Autos wohl bis mindestens 2042 vom US-Markt aus. Die USA verweisen auf die nationale Sicherheit und Arbeitsplätze.",
+    "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html",
+    "zeit": "2026-12-31T09:25+00:00",
+    "themen": [],
+    "quellen": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/galeria-insolvenz-startet-zum-1-januar-accg-201813132.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-autos-trump-li.3603183"
      }
     ]
    },
@@ -842,62 +856,48 @@
     ]
    },
    {
-    "id": "c5a47f9e0090",
-    "titel": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
-    "teaser": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen.",
-    "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
-    "zeit": "2026-12-29T06:31+00:00",
+    "id": "6d1bd0631433",
+    "titel": "Spritpreisdeckel: Reiche dämpft Erwartungen an Preissenkungen",
+    "teaser": "Bundeswirtschaftsministerin Reiche warnt vor falschen Erwartungen an den ab Anfang Januar greifenden Spritpreisdeckel.",
+    "url": "https://www.deutschlandfunk.de/reiche-daempft-erwartungen-an-preissenkungen-100.html",
+    "zeit": "2026-12-30T11:10+00:00",
     "themen": [],
     "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html"
-     },
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/feuerwerk-fuer-silvester-darf-verkauft-werden-102.html"
-     }
-    ]
-   },
-   {
-    "id": "3656f3772a16",
-    "titel": "Kuba-Fachmann im Interview: „In den USA gibt es Online-Supermärkte, da kann man Schweinefleisch für Verwandte in Kuba bestellen“",
-    "teaser": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
-    "zeit": "2026-12-30T13:02+00:00",
-    "themen": [],
-    "quellen": [
+      "url": "https://www.deutschlandfunk.de/reiche-daempft-erwartungen-an-preissenkungen-100.html"
+     },
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html"
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/spritpreisdeckel-katharina-reiche-warnt-vor-zu-grossen-erwartungen-accg-201815725.html"
      }
     ]
    },
    {
-    "id": "ced8e21e4f5d",
-    "titel": "Ordnung der Wirtschaft: Die Risiken der Künstlichen Intelligenz einfangen",
-    "teaser": "Wie lässt sich Künstliche Intelligenz kontrollieren? Ein Jurist, ein Informatiker und ein Ökonom prüfen die Optionen.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/fuehrende-fachleute-ueber-ki-gefahren-was-haftung-technik-und-europa-leisten-koennen-201659898.html",
-    "zeit": "2026-12-29T14:12+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/fuehrende-fachleute-ueber-ki-gefahren-was-haftung-technik-und-europa-leisten-koennen-201659898.html"
-     }
-    ]
-   },
-   {
-    "id": "b754c2458590",
-    "titel": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
-    "teaser": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem.",
-    "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
-    "zeit": "2026-12-30T17:53+00:00",
+    "id": "973ed3e3aa4f",
+    "titel": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+    "teaser": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen.",
+    "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
+    "zeit": "2026-12-31T10:52+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html"
+      "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html"
+     }
+    ]
+   },
+   {
+    "id": "35d40775b976",
+    "titel": "Keine Hinweise auf Diebstahl: Anthropic vereitelt Angriff auf KI-Systeme",
+    "teaser": "Erst Google, jetzt Anthropic: Der KI-Konzern soll Eindringversuche in seine Systeme entdeckt haben, gerade noch rechtzeitig.",
+    "url": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html",
+    "zeit": "2026-12-31T01:21+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html"
      }
     ]
    }
@@ -922,6 +922,24 @@
     ]
    },
    {
+    "id": "e547d3462378",
+    "titel": "\"Würge-Challenge\": Schüler in Hannover von Unterricht ausgeschlossen",
+    "teaser": "Den Eilantrag der Eltern hat das Verwaltungsgericht Hannover abgewiesen. Ihr Sohn soll einen Mitschüler stark gewürgt haben.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html",
+    "zeit": "2026-12-30T09:00+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html"
+     },
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen,unterrichtsausschluss-100.html"
+     }
+    ]
+   },
+   {
     "id": "11046792e523",
     "titel": "KI \"Muse\": Verbraucherzentrale Niedersachsen mahnt Meta ab",
     "teaser": "Der KI-Agent kann auf Nachrichten und Kontakte zugreifen. Die Verbraucherzentrale sieht erhebliche Datenschutzprobleme.",
@@ -942,6 +960,38 @@
     ]
    },
    {
+    "id": "9ba9601b5973",
+    "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
+    "teaser": "Polizei, Feuerwehr und Kliniken steht die einsatzstärkste Nacht des Jahres bevor. Sie müssen sich auch vor Angriffen schützen.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html",
+    "zeit": "2026-12-31T08:23+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html"
+     },
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+     }
+    ]
+   },
+   {
+    "id": "26be28a5d0d1",
+    "titel": "S-Bahn Hannover: Streckensperrungen wieder aufgehoben",
+    "teaser": "Nach mehreren Notarzteinsätzen fahren die Züge wieder auf den regulären Strecken. Die Ersatzbusse werden eingestellt.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/s-bahn-hannover-streckensperrungen-aufgehoben,sbahn-226.html",
+    "zeit": "2026-12-30T15:04+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/s-bahn-hannover-streckensperrungen-aufgehoben,sbahn-226.html"
+     }
+    ]
+   },
+   {
     "id": "b6a8a64935f0",
     "titel": "Jahrhundertliebe: Die Geschichte von Gisela und Günter Kautz",
     "teaser": "Das Paar aus Wennigsen bei Hannover ist seit 1949 zusammen. Schon der erste Kuss besiegelt ihre Liebe, die bis heute anhält.",
@@ -954,51 +1004,37 @@
       "url": "https://www.ndr.de/geschichte/menschen/gisela-und-guenter-kautz-gott-nee-der-kann-ja-kuessen,kautz-100.html"
      }
     ]
-   },
-   {
-    "id": "9882d6a1d529",
-    "titel": "Nächster Tunnelabschnitt: Erneute Sperrung am Südschnellweg",
-    "teaser": "In Hannover ist ab 4. Januar bis Ende Februar die Verbindung zwischen Hildesheimer Straße und Schützenallee gesperrt.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/naechster-tunnelabschnitt-erneute-sperrung-am-suedschnellweg,aktuellhannover-3986.html",
-    "zeit": "2026-12-29T06:46+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/naechster-tunnelabschnitt-erneute-sperrung-am-suedschnellweg,aktuellhannover-3986.html"
-     }
-    ]
-   },
-   {
-    "id": "210bc5a17ae5",
-    "titel": "Silvester in und um Hannover: Hier gelten Böllerverbote",
-    "teaser": "Mehrere Kommunen haben aufgerufen, Rücksicht beim Umgang mit Feuerwerk zu nehmen. Darunter Hildesheim und Nienburg.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/silvester-in-und-um-hannover-hier-gelten-boellerverbote,aktuellhannover-3974.html",
-    "zeit": "2026-12-28T08:06+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/silvester-in-und-um-hannover-hier-gelten-boellerverbote,aktuellhannover-3974.html"
-     }
-    ]
-   },
-   {
-    "id": "ed40eaea8c72",
-    "titel": "Halbe Stelle, volle Bezahlung: CDU will Antworten von Ministerium",
-    "teaser": "Im Sozialministerium wurde eine SPD-Ratsfrau aus Hannover zwei Jahre freigestellt. Die CDU sieht eine Verschwendung von Steuergeld.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html",
-    "zeit": "2026-12-30T15:36+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html"
-     }
-    ]
    }
   ],
   "allgemein": [
+   {
+    "id": "ff169eea1298",
+    "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
+    "teaser": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
+    "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
+     }
+    ]
+   },
+   {
+    "id": "7e4fd97087ff",
+    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
+    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
+     }
+    ]
+   },
    {
     "id": "66c9234235d5",
     "titel": "USA: Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
@@ -1012,52 +1048,6 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html"
-     }
-    ]
-   },
-   {
-    "id": "7e4fd97087ff",
-    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
-    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
-    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
-     }
-    ]
-   },
-   {
-    "id": "9a76f45cf7f5",
-    "titel": "Interview der Woche: Völkerrechtler Kreß wertet US-Angriff auf Kuba als \"eindeutigen Völkerrechtsverstoß\"",
-    "teaser": "Der Völkerrechtler Claus Kreß bewertet den Angriff der Vereinigten Staaten auf Kuba als eindeutigen Verstoß gegen das Völkerrecht.",
-    "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/voelkerrechtler-kress-wertet-us-angriff-auf-kuba-als-eindeutigen-voelkerrechtsverstoss-102.html"
-     }
-    ]
-   },
-   {
-    "id": "42b181aa867d",
-    "titel": "Hauseinsturz in Leverkusen: Viertes Todesopfer gefunden und Ermittlungen gegen 56-Jährigen",
-    "teaser": "Nach vielen Stunden erfolgloser Suche haben Rettungskräfte in Leverkusen ein viertes Todesopfer aus den Trümmern des eingestürzten Mehrfamilienhauses geborgen.",
-    "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/viertes-todesopfer-gefunden-und-ermittlungen-gegen-56-jaehrigen-100.html"
-     },
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
      }
     ]
    },
@@ -1076,16 +1066,30 @@
     ]
    },
    {
-    "id": "1b899d6ce4e0",
-    "titel": "Wettbewerb: VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen",
-    "teaser": "China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.",
-    "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html",
-    "zeit": "2026-12-30T22:43+00:00",
+    "id": "2045fb77d9c5",
+    "titel": "Saudi-Arabien: Huthi-Miliz meldet Angriffe auf Energieanlagen in Saudi-Arabien",
+    "teaser": "Die vom Iran unterstützte Huthi-Miliz im Jemen hat nach eigenen Angaben Energiespeicheranlagen im Nachbarland Saudi-Arabien angegriffen.",
+    "url": "https://www.deutschlandfunk.de/huthi-miliz-meldet-angriffe-auf-energieanlagen-in-saudi-arabien-100.html",
+    "zeit": "2026-12-30T11:10+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html"
+      "url": "https://www.deutschlandfunk.de/huthi-miliz-meldet-angriffe-auf-energieanlagen-in-saudi-arabien-100.html"
+     }
+    ]
+   },
+   {
+    "id": "2e780bb452e1",
+    "titel": "Türkei: Mindestens 23 Tote bei Reisebusunglück",
+    "teaser": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
+    "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html"
      }
     ]
    }
