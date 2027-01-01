@@ -1,7 +1,23 @@
 {
- "stand": "2027-01-01T11:46+00:00",
+ "stand": "2027-01-01T21:29+00:00",
  "tag": {
   "versicherung": [
+   {
+    "id": "74d0a21f0614",
+    "titel": "Ruhestand: Mütterrente III in Kraft, Beginn für Frühstartrente und Altersvorsorgedepot",
+    "teaser": "Zum Jahresbeginn sind gleich mehrere Neuerungen im Rentensystem in Kraft getreten.",
+    "url": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html",
+    "zeit": "2027-01-01T21:18+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html"
+     }
+    ]
+   },
    {
     "id": "061474fe0e35",
     "titel": "Wenn der Markt schneller ist als der Tarif: Das Pricing-Problem der Versicherer",
@@ -59,23 +75,41 @@
       "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-31/mark-klein-wechselt-die-branche/"
      }
     ]
-   },
-   {
-    "id": "d2441b409bac",
-    "titel": "Elementarschäden: Verbraucherschützer fordern Konzept für staatliche Rückversicherung",
-    "teaser": "Um 25 bis 35 Prozent verteuerte sich die Rückdeckung gegen Naturkatastrophen in Europa Anfang 2023.",
-    "url": "https://www.cash-online.de/a/elementarschaeden-verbraucherschuetzer-fordern-konzept-fuer-staatliche-rueckversicherung-734519/",
-    "zeit": "2027-01-01T07:59+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Cash.",
-      "url": "https://www.cash-online.de/a/elementarschaeden-verbraucherschuetzer-fordern-konzept-fuer-staatliche-rueckversicherung-734519/"
-     }
-    ]
    }
   ],
   "warnung": [
+   {
+    "id": "f89767b40441",
+    "titel": "Brandenburg: Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
+    "teaser": "Mehrere Landtage in Deutschland sind möglicherweise von einem mutmaßlichen Cyberangriff auf den Dienstleister Glomas betroffen.",
+    "url": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html",
+    "zeit": "2027-01-01T21:18+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html"
+     }
+    ]
+   },
+   {
+    "id": "8e0e03ce3b2e",
+    "titel": "Cyberangriff auf französische Ausweisbehörde",
+    "teaser": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
+    "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html",
+    "zeit": "2027-01-01T15:16+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "heise Security",
+      "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
+     }
+    ]
+   },
    {
     "id": "57905966a721",
     "titel": "Frankreich: Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
@@ -91,60 +125,46 @@
       "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html"
      }
     ]
-   },
-   {
-    "id": "a63b6578f52d",
-    "titel": "KI-gestützte Cyberattacken: Welle von Hackerangriffen in Frankreich und Italien",
-    "teaser": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
-    "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html"
-     }
-    ]
-   },
-   {
-    "id": "5ed7d9b0f391",
-    "titel": "Finanzwirtschaft: KI-gestützte Hackerangriffe: Bundesregierung sieht Banken bei Cybersicherheit in der Pflicht",
-    "teaser": "Ungeachtet der KI-gestützten Hackerangriffe auf Banken sieht die Bundesregierung derzeit keine Notwendigkeit, ihre Sicherheitswarnungen ⁠zu verschärfen.",
-    "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html"
-     }
-    ]
    }
   ],
   "politik": [
    {
-    "id": "2520bf2aeaba",
-    "titel": "Nach US-Angriff: Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht",
-    "teaser": "Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.",
-    "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
+    "id": "8d36e1967526",
+    "titel": "Nach US-Angriff: Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
+    "teaser": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
+    "url": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-100.html",
+    "zeit": "2027-01-01T21:18+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-100.html"
+      "url": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-100.html"
      },
      {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-faz-19444916.html"
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/US-Geheimdienst-China-und-Russland-helfen-Kuba-beim-Drohnenbau-id31694360.html"
+     }
+    ]
+   },
+   {
+    "id": "606662f370c0",
+    "titel": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+    "teaser": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen.",
+    "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+    "zeit": "2027-01-01T15:20+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html"
      },
      {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-cia-grund-angriff-li.3603183"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/kalifornisches-gericht-bremst-newsom-bei-umwandlung-von-todesstrafen-aus-100.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Gericht-kippt-Gavin-Newsoms-Umwandlung-von-Hunderten-Todesurteilen-id31693550.html"
      }
     ]
    },
@@ -169,24 +189,6 @@
       "url": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html"
      }
     ]
-   },
-   {
-    "id": "26360959bbf6",
-    "titel": "USA unter Trump: Gericht kippt Umwandlung Hunderter Todesurteile in Haftstrafen",
-    "teaser": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kalifornisches-gericht-kippt-umwandlung-hunderter-todesurteile-in-haftstrafen-faz-19444916.html",
-    "zeit": "2027-01-01T10:01+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kalifornisches-gericht-kippt-umwandlung-hunderter-todesurteile-in-haftstrafen-faz-19444916.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Gericht-kippt-Gavin-Newsoms-Umwandlung-von-Hunderten-Todesurteilen-id31693550.html"
-     }
-    ]
    }
   ],
   "wirtschaft": [
@@ -196,7 +198,9 @@
     "teaser": "In China rufen die deutschen Autohersteller BMW und Mercedes-Benz insgesamt mehr als 772.000 Fahrzeuge wegen möglicher Sicherheitsmängel zurück.",
     "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
     "zeit": "2027-01-01T11:28+00:00",
-    "themen": [],
+    "themen": [
+     "Rückruf"
+    ],
     "quellen": [
      {
       "name": "Deutschlandfunk",
@@ -209,35 +213,67 @@
     ]
    },
    {
-    "id": "b96f4ac7eb44",
-    "titel": "Kapitalismus unter Trump: Jetzt wird’s persönlich",
-    "teaser": "Huang, Musk, Amodei: Die neue Tech-Ökonomie dreht sich nicht um Unternehmen, sondern um eine Handvoll Tech-Bros. Willkommen im Trump’schen Kapitalismus.",
-    "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983",
-    "zeit": "2027-01-01T11:08+00:00",
+    "id": "6cb1029ccfb0",
+    "titel": "Neue Gesetze und Regeln in Europa: Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
+    "teaser": "In einigen europäischen Ländern sind zum Jahresbeginn neue Gesetze und Regeln in Kraft getreten.",
+    "url": "https://www.deutschlandfunk.de/gesetz-fuer-rauchfreie-generation-in-grossbritannien-in-kraft-getreten-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/gesetz-fuer-rauchfreie-generation-in-grossbritannien-in-kraft-getreten-100.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Grossbritannien-fuehrt-neues-Tabak-Verkaufsverbot-ein-id31693869.html"
      }
     ]
    },
    {
-    "id": "f477d473a39f",
-    "titel": "EU verbietet LNG-Import: Flüssiggas darf nun nicht mehr aus Russland kommen",
-    "teaser": "Noch immer kauft Europa russisches Erdgas. Mit LNG ist nun nach fast fünf Jahren Krieg in der Ukraine Schluss. Die wichtigsten Fragen und Antworten.",
-    "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html",
-    "zeit": "2027-01-01T11:31+00:00",
+    "id": "5672cac02a96",
+    "titel": "Nach Auslaufen des \"Tankrabatts\": Preise für Benzin und Diesel gestiegen",
+    "teaser": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen.",
+    "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+    "zeit": "2027-01-01T11:09+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html"
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "9d9bbbb44e62",
+    "titel": "Gas und Strom: Das kommt 2027 auf Haushalte zu",
+    "teaser": "Fast alle befragten Grundversorger in Niedersachsen heben die Gaspreise an. Auch Strom kostet meist mehr, trotz Steuersenkung.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/gas-und-strom-das-kommt-2027-auf-haushalte-zu,energiepreise-128.html",
+    "zeit": "2027-01-01T11:42+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/gas-und-strom-das-kommt-2027-auf-haushalte-zu,energiepreise-128.html"
+     }
+    ]
+   },
+   {
+    "id": "d38ebf67fc71",
+    "titel": "Hannover: Unterwegs mit der Stadtreinigung in Linden",
+    "teaser": "Raketenreste, Flaschen und Verpackungen – nach der Silvesternacht ist für die Stadtreinigung am Neujahrsmorgen viel zu tun.",
+    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/Hallo-Niedersachsen,hallonds-12672.html",
+    "zeit": "2027-01-01T18:50+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/Hallo-Niedersachsen,hallonds-12672.html"
+     }
+    ]
+   },
    {
     "id": "cee605599ff6",
     "titel": "Das Silvesterfeuerwerk in Hannover",
@@ -251,66 +287,34 @@
       "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/das-silvesterfeuerwerk-in-hannover,silvesterfeuerwerk-102.html"
      }
     ]
-   },
-   {
-    "id": "7932416e4970",
-    "titel": "Gesellschaft: Silvester-Proteste von Jugendlichen - Streit unter Initiatoren \"Gen Z regelt\"",
-    "teaser": "Die für mehrere Städte geplanten Jugendproteste am heutigen Silvesterabend sind unterschiedlich stark angelaufen.",
-    "url": "https://www.deutschlandfunk.de/silvester-proteste-von-jugendlichen-streit-unter-initiatoren-gen-z-regelt-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/silvester-proteste-von-jugendlichen-streit-unter-initiatoren-gen-z-regelt-100.html"
-     },
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/gen-z-regelt-demonstriert-zu-silvester-in-hannover,genz-326.html"
-     }
-    ]
-   },
-   {
-    "id": "c1df0e78f8b7",
-    "titel": "Silvester-Bilanz: Feuerwehr und Rettungsdienst mit Böllern beworfen",
-    "teaser": "Feuerwerkskörper flogen auch auf Polizisten. Es gab zahlreiche Verletzte. Ein Überblick über Vorfälle rund um die Silvesternacht.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/silvester-bilanz-feuerwehr-und-rettungsdienst-mit-boellern-beworfen,silvester-434.html",
-    "zeit": "2027-01-01T11:23+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/silvester-bilanz-feuerwehr-und-rettungsdienst-mit-boellern-beworfen,silvester-434.html"
-     }
-    ]
    }
   ],
   "allgemein": [
    {
-    "id": "7f09ce724058",
-    "titel": "Jahreswechsel: Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
-    "teaser": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
-    "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
-    "zeit": "2027-01-01T11:28+00:00",
+    "id": "3a0f275fb53e",
+    "titel": "Spekulationen über neuen US-Angriff: Großbritannien zieht diplomatisches Personal aus dem Iran ab",
+    "teaser": "Das britische Außenministerium zieht vorübergehend diplomatisches Personal aus dem Iran ab.",
+    "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html",
+    "zeit": "2027-01-01T21:18+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html"
+      "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html"
      }
     ]
    },
    {
-    "id": "8c2c0ca70728",
-    "titel": "Zollstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-    "teaser": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
-    "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
-    "zeit": "2027-01-01T11:28+00:00",
+    "id": "7f1cdf8f6481",
+    "titel": "Jahreswechsel: Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+    "teaser": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
+    "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+    "zeit": "2027-01-01T21:18+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html"
+      "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html"
      }
     ]
    },
@@ -411,6 +415,22 @@
     ]
    },
    {
+    "id": "74d0a21f0614",
+    "titel": "Ruhestand: Mütterrente III in Kraft, Beginn für Frühstartrente und Altersvorsorgedepot",
+    "teaser": "Zum Jahresbeginn sind gleich mehrere Neuerungen im Rentensystem in Kraft getreten.",
+    "url": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html",
+    "zeit": "2027-01-01T21:18+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html"
+     }
+    ]
+   },
+   {
     "id": "406773b8f53a",
     "titel": "„War vielleicht ein Fehler“: Allianz-Chef Oliver Bäte spricht über verpasste Tech-Chancen, Nvidia-Turbulenzen und KI",
     "teaser": "Wer in das Anlageportfolio der Allianz blickt, sucht nach den großen Überfliegern der Technologiebranche meist vergeblich.",
@@ -492,20 +512,6 @@
     ]
    },
    {
-    "id": "1caa28313b65",
-    "titel": "Rückversicherungsdaten: Studie: Schäden von über 136 Milliarden US-Dollar durch zehn teuerste klimabedingte Katastrophen - Schäden in Deutschland werden sich erhöhen",
-    "teaser": "Allein die zehn teuersten klimabedingten Katastrophen haben im zu Ende gehenden Jahr laut einer Studie Schäden von mehr als 136 Milliarden US-Dollar verursacht.",
-    "url": "https://www.deutschlandfunk.de/studie-schaeden-von-ueber-136-milliarden-us-dollar-durch-zehn-teuerste-klimabedingte-katastrophen-sc-100.html",
-    "zeit": "2026-12-29T19:52+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/studie-schaeden-von-ueber-136-milliarden-us-dollar-durch-zehn-teuerste-klimabedingte-katastrophen-sc-100.html"
-     }
-    ]
-   },
-   {
     "id": "a8fc74669738",
     "titel": "BaFin-Aufsicht über Pensionskassen: Entwurf zu neuen Meldepflichten",
     "teaser": "Die BaFin hat einen Entwurf zur Anhörung gestellt: Kleine Versicherungsunternehmen und Pensionskassen sollen die quantitativen Teile ihrer Kapitalanlageberichte ab 2027 …",
@@ -539,6 +545,38 @@
    }
   ],
   "warnung": [
+   {
+    "id": "f89767b40441",
+    "titel": "Brandenburg: Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
+    "teaser": "Mehrere Landtage in Deutschland sind möglicherweise von einem mutmaßlichen Cyberangriff auf den Dienstleister Glomas betroffen.",
+    "url": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html",
+    "zeit": "2027-01-01T21:18+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html"
+     }
+    ]
+   },
+   {
+    "id": "8e0e03ce3b2e",
+    "titel": "Cyberangriff auf französische Ausweisbehörde",
+    "teaser": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
+    "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html",
+    "zeit": "2027-01-01T15:16+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "heise Security",
+      "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
+     }
+    ]
+   },
    {
     "id": "57905966a721",
     "titel": "Frankreich: Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
@@ -602,38 +640,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
      }
     ]
-   },
-   {
-    "id": "458da2bbe13d",
-    "titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
-    "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
-    "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html",
-    "zeit": "2026-12-30T13:42+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html"
-     }
-    ]
-   },
-   {
-    "id": "1e7b08eca37a",
-    "titel": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
-    "teaser": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
-    "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
-    "zeit": "2026-12-29T17:00+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"
-     }
-    ]
    }
   ],
   "politik": [
@@ -664,6 +670,32 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/projekte/artikel/politik/kuba-trump-drohnen-e067019/"
+     }
+    ]
+   },
+   {
+    "id": "70c2fc6a9424",
+    "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
+    "teaser": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft.",
+    "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+    "zeit": "2026-12-31T09:39+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html"
      }
     ]
    },
@@ -712,32 +744,6 @@
      {
       "name": "FAZ",
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html"
-     }
-    ]
-   },
-   {
-    "id": "632b984a2c04",
-    "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-    "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-    "zeit": "2026-12-29T07:58+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bsw-schlaegt-frueheren-generalinspekteur-kujat-fuer-bundespraesidentenamt-vor-102.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/BSW-nominiert-frueheren-Bundeswehr-General-Harald-Kujat-als-Bundespraesident-id31686031.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
      }
     ]
    },
@@ -797,7 +803,9 @@
     "teaser": "In China rufen die deutschen Autohersteller BMW und Mercedes-Benz insgesamt mehr als 772.000 Fahrzeuge wegen möglicher Sicherheitsmängel zurück.",
     "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
     "zeit": "2027-01-01T11:28+00:00",
-    "themen": [],
+    "themen": [
+     "Rückruf"
+    ],
     "quellen": [
      {
       "name": "Deutschlandfunk",
@@ -806,6 +814,24 @@
      {
       "name": "FAZ",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html"
+     }
+    ]
+   },
+   {
+    "id": "6cb1029ccfb0",
+    "titel": "Neue Gesetze und Regeln in Europa: Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
+    "teaser": "In einigen europäischen Ländern sind zum Jahresbeginn neue Gesetze und Regeln in Kraft getreten.",
+    "url": "https://www.deutschlandfunk.de/gesetz-fuer-rauchfreie-generation-in-grossbritannien-in-kraft-getreten-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/gesetz-fuer-rauchfreie-generation-in-grossbritannien-in-kraft-getreten-100.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Grossbritannien-fuehrt-neues-Tabak-Verkaufsverbot-ein-id31693869.html"
      }
     ]
    },
@@ -846,20 +872,6 @@
     ]
    },
    {
-    "id": "b96f4ac7eb44",
-    "titel": "Kapitalismus unter Trump: Jetzt wird’s persönlich",
-    "teaser": "Huang, Musk, Amodei: Die neue Tech-Ökonomie dreht sich nicht um Unternehmen, sondern um eine Handvoll Tech-Bros. Willkommen im Trump’schen Kapitalismus.",
-    "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983",
-    "zeit": "2027-01-01T11:08+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983"
-     }
-    ]
-   },
-   {
     "id": "f477d473a39f",
     "titel": "EU verbietet LNG-Import: Flüssiggas darf nun nicht mehr aus Russland kommen",
     "teaser": "Noch immer kauft Europa russisches Erdgas. Mit LNG ist nun nach fast fünf Jahren Krieg in der Ukraine Schluss. Die wichtigsten Fragen und Antworten.",
@@ -874,25 +886,43 @@
     ]
    },
    {
-    "id": "d019b59a0cb8",
-    "titel": "Handelsstreit: China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
-    "teaser": "Im Handelsstreit mit den USA hat China Gegenmaßnahmen angekündigt.",
-    "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
-    "zeit": "2027-01-01T11:28+00:00",
+    "id": "b96f4ac7eb44",
+    "titel": "Kapitalismus unter Trump: Jetzt wird’s persönlich",
+    "teaser": "Huang, Musk, Amodei: Die neue Tech-Ökonomie dreht sich nicht um Unternehmen, sondern um eine Handvoll Tech-Bros. Willkommen im Trump’schen Kapitalismus.",
+    "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983",
+    "zeit": "2027-01-01T11:08+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html"
-     },
-     {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/china-usa-handelsstreit-autos-li.3603612"
+      "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "9ba9601b5973",
+    "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
+    "teaser": "Polizei, Feuerwehr und Kliniken steht die einsatzstärkste Nacht des Jahres bevor. Sie müssen sich auch vor Angriffen schützen.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html",
+    "zeit": "2026-12-31T08:23+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/angriffe-auf-einsatzkraefte-nrw-innenminister-reul-spricht-von-silvester-heckenschuetzen-102.html"
+     },
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+     }
+    ]
+   },
    {
     "id": "3fb856e33468",
     "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
@@ -968,24 +998,6 @@
     ]
    },
    {
-    "id": "9ba9601b5973",
-    "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
-    "teaser": "Polizei, Feuerwehr und Kliniken steht die einsatzstärkste Nacht des Jahres bevor. Sie müssen sich auch vor Angriffen schützen.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html",
-    "zeit": "2026-12-31T08:23+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html"
-     },
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
-     }
-    ]
-   },
-   {
     "id": "26be28a5d0d1",
     "titel": "S-Bahn Hannover: Streckensperrungen wieder aufgehoben",
     "teaser": "Nach mehreren Notarzteinsätzen fahren die Züge wieder auf den regulären Strecken. Die Ersatzbusse werden eingestellt.",
@@ -1002,30 +1014,30 @@
   ],
   "allgemein": [
    {
-    "id": "7f09ce724058",
-    "titel": "Jahreswechsel: Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
-    "teaser": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
-    "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
-    "zeit": "2027-01-01T11:28+00:00",
+    "id": "3a0f275fb53e",
+    "titel": "Spekulationen über neuen US-Angriff: Großbritannien zieht diplomatisches Personal aus dem Iran ab",
+    "teaser": "Das britische Außenministerium zieht vorübergehend diplomatisches Personal aus dem Iran ab.",
+    "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html",
+    "zeit": "2027-01-01T21:18+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html"
+      "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html"
      }
     ]
    },
    {
-    "id": "8c2c0ca70728",
-    "titel": "Zollstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
-    "teaser": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
-    "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
-    "zeit": "2027-01-01T11:28+00:00",
+    "id": "7f1cdf8f6481",
+    "titel": "Jahreswechsel: Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+    "teaser": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
+    "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+    "zeit": "2027-01-01T21:18+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html"
+      "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html"
      }
     ]
    },
@@ -1044,30 +1056,16 @@
     ]
    },
    {
-    "id": "ff169eea1298",
-    "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
-    "teaser": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
-    "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
-    "zeit": "2026-12-31T10:56+00:00",
+    "id": "8c2c0ca70728",
+    "titel": "Zollstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+    "teaser": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
+    "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
-     }
-    ]
-   },
-   {
-    "id": "7e4fd97087ff",
-    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
-    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
-    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
+      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html"
      }
     ]
    },
@@ -1082,6 +1080,20 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html"
+     }
+    ]
+   },
+   {
+    "id": "574896ab2d06",
+    "titel": "Kraftstoffe: Der Tankrabatt läuft aus, in einer Woche folgt der \"Spritpreisdeckel\"",
+    "teaser": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.",
+    "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html"
      }
     ]
    }
