@@ -1,7 +1,51 @@
 {
- "stand": "2026-12-31T21:04+00:00",
+ "stand": "2027-01-01T11:46+00:00",
  "tag": {
   "versicherung": [
+   {
+    "id": "061474fe0e35",
+    "titel": "Wenn der Markt schneller ist als der Tarif: Das Pricing-Problem der Versicherer",
+    "teaser": "Was passiert, wenn sich Märkte, Schadenbilder und Wettbewerb schneller verändern als die Pricing-Prozesse der Versicherer?",
+    "url": "https://www.cash-online.de/a/wenn-der-markt-schneller-ist-als-der-tarif-das-pricing-problem-der-versicherer-734512/",
+    "zeit": "2027-01-01T08:51+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/wenn-der-markt-schneller-ist-als-der-tarif-das-pricing-problem-der-versicherer-734512/"
+     }
+    ]
+   },
+   {
+    "id": "c34a8f163fb0",
+    "titel": "Geldanlage: Schritt für Schritt zum Altersvorsorgedepot",
+    "teaser": "Das neue Fördersystem bringt eine Menge Chancen für fast alle Sparer in Deutschland.",
+    "url": "https://www.sueddeutsche.de/wirtschaft/altersvorsorgedepot-geldanlage-riester-rente-altersvorsorge-rente-li.3592928",
+    "zeit": "2027-01-01T08:29+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/altersvorsorgedepot-geldanlage-riester-rente-altersvorsorge-rente-li.3592928"
+     }
+    ]
+   },
+   {
+    "id": "b55114d279af",
+    "titel": "Atradius-Umfrage: 69 Prozent der Firmen erwarten 2027 noch mehr Insolvenzen",
+    "teaser": "Nur 17 Prozent der Unternehmen glauben für 2027 an einen nachhaltigen Aufschwung, die meisten rechnen mit noch mehr Insolvenzen.",
+    "url": "https://www.cash-online.de/a/atradius-umfrage-69-prozent-der-firmen-erwarten-2027-noch-mehr-insolvenzen-734524/",
+    "zeit": "2027-01-01T08:05+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/atradius-umfrage-69-prozent-der-firmen-erwarten-2027-noch-mehr-insolvenzen-734524/"
+     }
+    ]
+   },
    {
     "id": "91f622496c66",
     "titel": "Mark Klein wechselt die Branche",
@@ -17,64 +61,16 @@
     ]
    },
    {
-    "id": "93d4d56efa82",
-    "titel": "Einbruchsserie in Offenbach: Allianz, Debeka und Huk-Coburg zahlen – nur die Ammerländer blockt ab",
-    "teaser": "Nach einer Einbruchsserie in Offenbach, bei der acht Wohnungen ausgeräumt wurden, steht ein Familienvater vor dem finanziellen Ruin.",
-    "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-31/einbruchsserie-in-offenbach-allianz-debeka-und-huk-coburg-zahlen-nur-die-ammerlaender-blockt-ab/",
-    "zeit": "2026-12-31T06:47+00:00",
+    "id": "d2441b409bac",
+    "titel": "Elementarschäden: Verbraucherschützer fordern Konzept für staatliche Rückversicherung",
+    "teaser": "Um 25 bis 35 Prozent verteuerte sich die Rückdeckung gegen Naturkatastrophen in Europa Anfang 2023.",
+    "url": "https://www.cash-online.de/a/elementarschaeden-verbraucherschuetzer-fordern-konzept-fuer-staatliche-rueckversicherung-734519/",
+    "zeit": "2027-01-01T07:59+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-31/einbruchsserie-in-offenbach-allianz-debeka-und-huk-coburg-zahlen-nur-die-ammerlaender-blockt-ab/"
-     }
-    ]
-   },
-   {
-    "id": "5bcb565198e3",
-    "titel": "Ammerländer-Vorstand: „KI soll nicht beeindrucken, sondern entlasten“",
-    "teaser": "Christian Buschkotte ist Vorstand der Ammerländer Versicherung.",
-    "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/",
-    "zeit": "2026-12-30T07:29+00:00",
-    "themen": [
-     "IT & KI"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungsbote",
-      "url": "https://www.versicherungsbote.de/id/4953758/Ammerlaender-Vorstand-KI-soll-nicht-beeindrucken-sondern-entlasten/"
-     }
-    ]
-   },
-   {
-    "id": "291d9e54a4f5",
-    "titel": "Altersvorsorgedepot-Rechner: So hoch ist die Förderung ab 2027",
-    "teaser": "Ab Januar 2027 fördert der Staat das neue Altersvorsorgedepot für Aktienfonds, ETFs und Anleihen mit bis zu 540 Euro pro Jahr.",
-    "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/",
-    "zeit": "2026-12-30T08:08+00:00",
-    "themen": [
-     "Leben & Vorsorge"
-    ],
-    "quellen": [
-     {
       "name": "Cash.",
-      "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/"
-     }
-    ]
-   },
-   {
-    "id": "bf7c5069306a",
-    "titel": "HanseMerkur erhöht die Gesamtverzinsung",
-    "teaser": "Die HanseMerkur hebt die Gesamtverzinsung ihrer Rentenversicherungen für 2027 von 2,1 auf 3,1 Prozent an.",
-    "url": "https://www.versicherungsbote.de/id/4955450/HanseMerkur-erhoeht-die-Gesamtverzinsung/",
-    "zeit": "2026-12-30T06:11+00:00",
-    "themen": [
-     "Leben & Vorsorge"
-    ],
-    "quellen": [
-     {
-      "name": "Versicherungsbote",
-      "url": "https://www.versicherungsbote.de/id/4955450/HanseMerkur-erhoeht-die-Gesamtverzinsung/"
+      "url": "https://www.cash-online.de/a/elementarschaeden-verbraucherschuetzer-fordern-konzept-fuer-staatliche-rueckversicherung-734519/"
      }
     ]
    }
@@ -131,28 +127,6 @@
   ],
   "politik": [
    {
-    "id": "70c2fc6a9424",
-    "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
-    "teaser": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft.",
-    "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-    "zeit": "2026-12-31T09:39+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html"
-     }
-    ]
-   },
-   {
     "id": "2520bf2aeaba",
     "titel": "Nach US-Angriff: Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht",
     "teaser": "Die Begründung der US-Regierung für den Angriff auf Kuba wird laut Medienberichten vom Auslandsgeheimdienst CIA in Frage gestellt.",
@@ -175,73 +149,109 @@
     ]
    },
    {
-    "id": "c4b5f3ae2022",
-    "titel": "Ukraine-Krieg: Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
-    "teaser": "Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.",
-    "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
+    "id": "17e737b34a9e",
+    "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+    "teaser": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten.",
+    "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+    "zeit": "2027-01-01T08:26+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-100.html"
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
      },
      {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/eu-verbot-von-fluessigerdgas-importen-aus-russland-in-kraft-getreten-102.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html"
+     }
+    ]
+   },
+   {
+    "id": "26360959bbf6",
+    "titel": "USA unter Trump: Gericht kippt Umwandlung Hunderter Todesurteile in Haftstrafen",
+    "teaser": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kalifornisches-gericht-kippt-umwandlung-hunderter-todesurteile-in-haftstrafen-faz-19444916.html",
+    "zeit": "2027-01-01T10:01+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kalifornisches-gericht-kippt-umwandlung-hunderter-todesurteile-in-haftstrafen-faz-19444916.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Gericht-kippt-Gavin-Newsoms-Umwandlung-von-Hunderten-Todesurteilen-id31693550.html"
      }
     ]
    }
   ],
   "wirtschaft": [
    {
-    "id": "a794c8dd15f5",
-    "titel": "Bis mindestens 2042: USA verbieten offenbar chinesische Autos – übt Peking Vergeltung?",
-    "teaser": "Die Trump-Regierung sperrt chinesische Autos wohl bis mindestens 2042 vom US-Markt aus. Die USA verweisen auf die nationale Sicherheit und Arbeitsplätze.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html",
-    "zeit": "2026-12-31T09:25+00:00",
+    "id": "9ee7c0e4f65d",
+    "titel": "Mögliche Sicherheitsmängel: BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+    "teaser": "In China rufen die deutschen Autohersteller BMW und Mercedes-Benz insgesamt mehr als 772.000 Fahrzeuge wegen möglicher Sicherheitsmängel zurück.",
+    "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html"
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html"
      },
      {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html"
+     }
+    ]
+   },
+   {
+    "id": "b96f4ac7eb44",
+    "titel": "Kapitalismus unter Trump: Jetzt wird’s persönlich",
+    "teaser": "Huang, Musk, Amodei: Die neue Tech-Ökonomie dreht sich nicht um Unternehmen, sondern um eine Handvoll Tech-Bros. Willkommen im Trump’schen Kapitalismus.",
+    "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983",
+    "zeit": "2027-01-01T11:08+00:00",
+    "themen": [],
+    "quellen": [
+     {
       "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-autos-trump-li.3603183"
+      "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983"
      }
     ]
    },
    {
-    "id": "08e8f824b2b7",
-    "titel": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
-    "teaser": "Im Oktober verliert die Ukraine plötzlich Zugriff auf Starlink. Das Satelliteninternet von SpaceX ist über das Land im Kampf gegen Russland überlebenswichtig.",
-    "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
-    "zeit": "2026-12-31T18:13+00:00",
+    "id": "f477d473a39f",
+    "titel": "EU verbietet LNG-Import: Flüssiggas darf nun nicht mehr aus Russland kommen",
+    "teaser": "Noch immer kauft Europa russisches Erdgas. Mit LNG ist nun nach fast fünf Jahren Krieg in der Ukraine Schluss. Die wichtigsten Fragen und Antworten.",
+    "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html",
+    "zeit": "2027-01-01T11:31+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html"
-     }
-    ]
-   },
-   {
-    "id": "819fb428e4df",
-    "titel": "Live-Daten von der Zapfsäule: Das bringt der Jahreswechsel bei Benzin und Diesel",
-    "teaser": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen.",
-    "url": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
-    "zeit": "2026-12-31T12:41+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html"
+      "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html"
      }
     ]
    }
   ],
   "hannover": [
+   {
+    "id": "cee605599ff6",
+    "titel": "Das Silvesterfeuerwerk in Hannover",
+    "teaser": "Drohnenbilder vom Maschsee zeigen frabenprächtige Impressionen des Feuerwerks in Hannover zum Jahreswechsel 2026/2027.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/das-silvesterfeuerwerk-in-hannover,silvesterfeuerwerk-102.html",
+    "zeit": "2027-01-01T11:26+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR Niedersachsen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/das-silvesterfeuerwerk-in-hannover,silvesterfeuerwerk-102.html"
+     }
+    ]
+   },
    {
     "id": "7932416e4970",
     "titel": "Gesellschaft: Silvester-Proteste von Jugendlichen - Streit unter Initiatoren \"Gen Z regelt\"",
@@ -261,82 +271,60 @@
     ]
    },
    {
-    "id": "9ba9601b5973",
-    "titel": "Feuer, Verletzungen, Angriffe: Einsatzkräfte rüsten sich für Silvester",
-    "teaser": "Polizei, Feuerwehr und Kliniken steht die einsatzstärkste Nacht des Jahres bevor. Sie müssen sich auch vor Angriffen schützen.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html",
-    "zeit": "2026-12-31T08:23+00:00",
+    "id": "c1df0e78f8b7",
+    "titel": "Silvester-Bilanz: Feuerwehr und Rettungsdienst mit Böllern beworfen",
+    "teaser": "Feuerwerkskörper flogen auch auf Polizisten. Es gab zahlreiche Verletzte. Ein Überblick über Vorfälle rund um die Silvesternacht.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/silvester-bilanz-feuerwehr-und-rettungsdienst-mit-boellern-beworfen,silvester-434.html",
+    "zeit": "2027-01-01T11:23+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/feuer-verletzungen-angriffe-einsatzkraefte-ruesten-sich-fuer-silvester,silvester-418.html"
-     },
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
-     }
-    ]
-   },
-   {
-    "id": "3fb856e33468",
-    "titel": "Pokémon und Co.: Sammelkarten bringen in Hannover Leute neu zusammen",
-    "teaser": "Früher ein Schulhof-Spiel, heute begeistern Trading Cards generationsübergreifend. Teils sind die Karten ein Vermögen wert.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-zusammen,sammelkarten-112.html",
-    "zeit": "2026-12-30T09:14+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-zusammen,sammelkarten-112.html"
-     },
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/neu_anders_machen/pokemon-und-co-wertvolle-sammelkarten-bringen-leute-neu-zusammen,sammelkarten-112.html"
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/silvester-bilanz-feuerwehr-und-rettungsdienst-mit-boellern-beworfen,silvester-434.html"
      }
     ]
    }
   ],
   "allgemein": [
    {
-    "id": "ebc0fe931435",
-    "titel": "Ukraine-Krieg: US-Experten: Kaum Geländegewinne für Russland 2026",
-    "teaser": "In seinem Krieg gegen die Ukraine hat Russland laut US-Experten in diesem Jahr nur geringe Geländegewinne erzielt.",
-    "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
+    "id": "7f09ce724058",
+    "titel": "Jahreswechsel: Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
+    "teaser": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
+    "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html"
+      "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html"
      }
     ]
    },
    {
-    "id": "5f544ff32df3",
-    "titel": "Zum Jahreswechsel: Austritt der USA aus Unesco wird wirksam",
-    "teaser": "Mit dem Jahreswechsel wird der Austritt der USA aus der Unesco wirksam.",
-    "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
+    "id": "8c2c0ca70728",
+    "titel": "Zollstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+    "teaser": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
+    "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html"
+      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html"
      }
     ]
    },
    {
-    "id": "ff169eea1298",
-    "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
-    "teaser": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
-    "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
-    "zeit": "2026-12-31T10:56+00:00",
+    "id": "834b861f3a34",
+    "titel": "Gazastreifen: Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
+    "teaser": "Bei israelischen Angriffen im Gazastreifen sind mindestens zehn Menschen getötet worden.",
+    "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
+      "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html"
      }
     ]
    }
@@ -534,18 +522,18 @@
     ]
    },
    {
-    "id": "baa11ddfc11d",
-    "titel": "US-Schläge gegen Kuba: Versicherungsrisiken steigen, Bonität der Branche kaum gefährdet",
-    "teaser": "Die Militärschläge der USA gegen Kuba verschärfen die geopolitische Nervosität in der Karibik.",
-    "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-28/us-schlaege-gegen-kuba-versicherungsrisiken-steigen-bonitaet-der-branche-kaum-gefaehrdet/",
-    "zeit": "2026-12-28T20:00+00:00",
+    "id": "c34a8f163fb0",
+    "titel": "Geldanlage: Schritt für Schritt zum Altersvorsorgedepot",
+    "teaser": "Das neue Fördersystem bringt eine Menge Chancen für fast alle Sparer in Deutschland.",
+    "url": "https://www.sueddeutsche.de/wirtschaft/altersvorsorgedepot-geldanlage-riester-rente-altersvorsorge-rente-li.3592928",
+    "zeit": "2027-01-01T08:29+00:00",
     "themen": [
-     "Markt & Zahlen"
+     "Leben & Vorsorge"
     ],
     "quellen": [
      {
-      "name": "Versicherungswirtschaft heute",
-      "url": "https://versicherungswirtschaft-heute.de/schlaglicht/2026-12-28/us-schlaege-gegen-kuba-versicherungsrisiken-steigen-bonitaet-der-branche-kaum-gefaehrdet/"
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/altersvorsorgedepot-geldanlage-riester-rente-altersvorsorge-rente-li.3592928"
      }
     ]
    }
@@ -600,6 +588,22 @@
     ]
    },
    {
+    "id": "91f68c90723f",
+    "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
+    "teaser": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\".",
+    "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+    "zeit": "2026-12-30T15:52+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
+     }
+    ]
+   },
+   {
     "id": "458da2bbe13d",
     "titel": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
     "teaser": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
@@ -628,22 +632,6 @@
      {
       "name": "heise Security",
       "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"
-     }
-    ]
-   },
-   {
-    "id": "3a523f456229",
-    "titel": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-    "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
-    "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
-    "zeit": "2026-12-28T18:39+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "heise Security",
-      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html"
      }
     ]
    }
@@ -676,58 +664,6 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/projekte/artikel/politik/kuba-trump-drohnen-e067019/"
-     }
-    ]
-   },
-   {
-    "id": "d226e2c427a3",
-    "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-    "teaser": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg.",
-    "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-    "zeit": "2026-12-30T11:08+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/raketenabwehr-tuerkei-russische-s-400-luftabwehrsysteme-haben-das-land-verlassen-li.3602954"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ausland/tuerkei-gibt-raketenabwehrsystem-s-400-ab-weg-frei-fuer-f-35-kauf-aus-usa-accg-201815477.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html"
-     }
-    ]
-   },
-   {
-    "id": "632b984a2c04",
-    "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-    "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-    "zeit": "2026-12-29T07:58+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bsw-schlaegt-frueheren-generalinspekteur-kujat-fuer-bundespraesidentenamt-vor-102.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/BSW-nominiert-frueheren-Bundeswehr-General-Harald-Kujat-als-Bundespraesident-id31686031.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
      }
     ]
    },
@@ -780,6 +716,32 @@
     ]
    },
    {
+    "id": "632b984a2c04",
+    "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+    "teaser": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat.",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
+    "zeit": "2026-12-29T07:58+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/bsw-schlaegt-frueheren-generalinspekteur-kujat-fuer-bundespraesidentenamt-vor-102.html"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/BSW-nominiert-frueheren-Bundeswehr-General-Harald-Kujat-als-Bundespraesident-id31686031.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/steinmeier-nachfolge-bsw-will-ex-general-kujat-als-bundespraesidenten-li.3602592"
+     }
+    ]
+   },
+   {
     "id": "4102622c4317",
     "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
     "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
@@ -800,9 +762,53 @@
       "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
      }
     ]
+   },
+   {
+    "id": "3048c0c702fc",
+    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+    "zeit": "2026-12-29T12:03+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
+     }
+    ]
    }
   ],
   "wirtschaft": [
+   {
+    "id": "9ee7c0e4f65d",
+    "titel": "Mögliche Sicherheitsmängel: BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+    "teaser": "In China rufen die deutschen Autohersteller BMW und Mercedes-Benz insgesamt mehr als 772.000 Fahrzeuge wegen möglicher Sicherheitsmängel zurück.",
+    "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html"
+     }
+    ]
+   },
    {
     "id": "beec857cbb81",
     "titel": "Kraftstoffe: Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
@@ -818,24 +824,6 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-li.3602819"
-     }
-    ]
-   },
-   {
-    "id": "a794c8dd15f5",
-    "titel": "Bis mindestens 2042: USA verbieten offenbar chinesische Autos – übt Peking Vergeltung?",
-    "teaser": "Die Trump-Regierung sperrt chinesische Autos wohl bis mindestens 2042 vom US-Markt aus. Die USA verweisen auf die nationale Sicherheit und Arbeitsplätze.",
-    "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html",
-    "zeit": "2026-12-31T09:25+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/trump-unterzeichnet-verbot-chinesischer-autos-in-den-usa-bis-2042-accg-201817428.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-autos-trump-li.3603183"
      }
     ]
    },
@@ -858,48 +846,48 @@
     ]
    },
    {
-    "id": "6d1bd0631433",
-    "titel": "Spritpreisdeckel: Reiche dämpft Erwartungen an Preissenkungen",
-    "teaser": "Bundeswirtschaftsministerin Reiche warnt vor falschen Erwartungen an den ab Anfang Januar greifenden Spritpreisdeckel.",
-    "url": "https://www.deutschlandfunk.de/reiche-daempft-erwartungen-an-preissenkungen-100.html",
-    "zeit": "2026-12-30T11:10+00:00",
+    "id": "b96f4ac7eb44",
+    "titel": "Kapitalismus unter Trump: Jetzt wird’s persönlich",
+    "teaser": "Huang, Musk, Amodei: Die neue Tech-Ökonomie dreht sich nicht um Unternehmen, sondern um eine Handvoll Tech-Bros. Willkommen im Trump’schen Kapitalismus.",
+    "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983",
+    "zeit": "2027-01-01T11:08+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983"
+     }
+    ]
+   },
+   {
+    "id": "f477d473a39f",
+    "titel": "EU verbietet LNG-Import: Flüssiggas darf nun nicht mehr aus Russland kommen",
+    "teaser": "Noch immer kauft Europa russisches Erdgas. Mit LNG ist nun nach fast fünf Jahren Krieg in der Ukraine Schluss. Die wichtigsten Fragen und Antworten.",
+    "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html",
+    "zeit": "2027-01-01T11:31+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html"
+     }
+    ]
+   },
+   {
+    "id": "d019b59a0cb8",
+    "titel": "Handelsstreit: China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
+    "teaser": "Im Handelsstreit mit den USA hat China Gegenmaßnahmen angekündigt.",
+    "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/reiche-daempft-erwartungen-an-preissenkungen-100.html"
+      "url": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html"
      },
      {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/spritpreisdeckel-katharina-reiche-warnt-vor-zu-grossen-erwartungen-accg-201815725.html"
-     }
-    ]
-   },
-   {
-    "id": "08e8f824b2b7",
-    "titel": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
-    "teaser": "Im Oktober verliert die Ukraine plötzlich Zugriff auf Starlink. Das Satelliteninternet von SpaceX ist über das Land im Kampf gegen Russland überlebenswichtig.",
-    "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
-    "zeit": "2026-12-31T18:13+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html"
-     }
-    ]
-   },
-   {
-    "id": "35d40775b976",
-    "titel": "Keine Hinweise auf Diebstahl: Anthropic vereitelt Angriff auf KI-Systeme",
-    "teaser": "Erst Google, jetzt Anthropic: Der KI-Konzern soll Eindringversuche in seine Systeme entdeckt haben, gerade noch rechtzeitig.",
-    "url": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html",
-    "zeit": "2026-12-31T01:21+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html"
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/china-usa-handelsstreit-autos-li.3603612"
      }
     ]
    }
@@ -1014,30 +1002,44 @@
   ],
   "allgemein": [
    {
-    "id": "ebc0fe931435",
-    "titel": "Ukraine-Krieg: US-Experten: Kaum Geländegewinne für Russland 2026",
-    "teaser": "In seinem Krieg gegen die Ukraine hat Russland laut US-Experten in diesem Jahr nur geringe Geländegewinne erzielt.",
-    "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
+    "id": "7f09ce724058",
+    "titel": "Jahreswechsel: Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
+    "teaser": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
+    "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html"
+      "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html"
      }
     ]
    },
    {
-    "id": "5f544ff32df3",
-    "titel": "Zum Jahreswechsel: Austritt der USA aus Unesco wird wirksam",
-    "teaser": "Mit dem Jahreswechsel wird der Austritt der USA aus der Unesco wirksam.",
-    "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
+    "id": "8c2c0ca70728",
+    "titel": "Zollstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+    "teaser": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
+    "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html"
+      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html"
+     }
+    ]
+   },
+   {
+    "id": "834b861f3a34",
+    "titel": "Gazastreifen: Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
+    "teaser": "Bei israelischen Angriffen im Gazastreifen sind mindestens zehn Menschen getötet worden.",
+    "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+    "zeit": "2027-01-01T11:28+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html"
      }
     ]
    },
@@ -1056,44 +1058,30 @@
     ]
    },
    {
-    "id": "2045fb77d9c5",
-    "titel": "Saudi-Arabien: Huthi-Miliz meldet Angriffe auf Energieanlagen in Saudi-Arabien",
-    "teaser": "Die vom Iran unterstützte Huthi-Miliz im Jemen hat nach eigenen Angaben Energiespeicheranlagen im Nachbarland Saudi-Arabien angegriffen.",
-    "url": "https://www.deutschlandfunk.de/huthi-miliz-meldet-angriffe-auf-energieanlagen-in-saudi-arabien-100.html",
-    "zeit": "2026-12-30T11:10+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/huthi-miliz-meldet-angriffe-auf-energieanlagen-in-saudi-arabien-100.html"
-     }
-    ]
-   },
-   {
-    "id": "2e780bb452e1",
-    "titel": "Türkei: Mindestens 23 Tote bei Reisebusunglück",
-    "teaser": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
-    "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
-    "zeit": "2026-12-31T10:56+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html"
-     }
-    ]
-   },
-   {
-    "id": "8915ced6db2e",
-    "titel": "Neujahrsansprache: Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
-    "teaser": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt.",
-    "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
+    "id": "7e4fd97087ff",
+    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
+    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
     "zeit": "2026-12-30T22:43+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html"
+      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
+     }
+    ]
+   },
+   {
+    "id": "1b899d6ce4e0",
+    "titel": "Wettbewerb: VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen",
+    "teaser": "China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.",
+    "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-104.html"
      }
     ]
    }
