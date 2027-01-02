@@ -1,7 +1,23 @@
 {
- "stand": "2027-01-01T21:29+00:00",
+ "stand": "2027-01-02T10:47+00:00",
  "tag": {
   "versicherung": [
+   {
+    "id": "e9dbf57ad4cb",
+    "titel": "Neues Altersvorsorgedepot: Baader Bank, Allianz und Trade Republic vorn",
+    "teaser": "Seit dem 1. Januar 2027 gibt es das Altersvorsorgedepot: ein staatlich gefördertes Wertpapierdepot ohne Beitragsgarantie.",
+    "url": "https://www.cash-online.de/a/neues-altersvorsorgedepot-baader-bank-allianz-und-trade-republic-vorn-734534/",
+    "zeit": "2027-01-02T09:32+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/neues-altersvorsorgedepot-baader-bank-allianz-und-trade-republic-vorn-734534/"
+     }
+    ]
+   },
    {
     "id": "74d0a21f0614",
     "titel": "Ruhestand: Mütterrente III in Kraft, Beginn für Frühstartrente und Altersvorsorgedepot",
@@ -15,20 +31,6 @@
      {
       "name": "Deutschlandfunk",
       "url": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html"
-     }
-    ]
-   },
-   {
-    "id": "061474fe0e35",
-    "titel": "Wenn der Markt schneller ist als der Tarif: Das Pricing-Problem der Versicherer",
-    "teaser": "Was passiert, wenn sich Märkte, Schadenbilder und Wettbewerb schneller verändern als die Pricing-Prozesse der Versicherer?",
-    "url": "https://www.cash-online.de/a/wenn-der-markt-schneller-ist-als-der-tarif-das-pricing-problem-der-versicherer-734512/",
-    "zeit": "2027-01-01T08:51+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Cash.",
-      "url": "https://www.cash-online.de/a/wenn-der-markt-schneller-ist-als-der-tarif-das-pricing-problem-der-versicherer-734512/"
      }
     ]
    },
@@ -49,16 +51,16 @@
     ]
    },
    {
-    "id": "b55114d279af",
-    "titel": "Atradius-Umfrage: 69 Prozent der Firmen erwarten 2027 noch mehr Insolvenzen",
-    "teaser": "Nur 17 Prozent der Unternehmen glauben für 2027 an einen nachhaltigen Aufschwung, die meisten rechnen mit noch mehr Insolvenzen.",
-    "url": "https://www.cash-online.de/a/atradius-umfrage-69-prozent-der-firmen-erwarten-2027-noch-mehr-insolvenzen-734524/",
-    "zeit": "2027-01-01T08:05+00:00",
+    "id": "061474fe0e35",
+    "titel": "Wenn der Markt schneller ist als der Tarif: Das Pricing-Problem der Versicherer",
+    "teaser": "Was passiert, wenn sich Märkte, Schadenbilder und Wettbewerb schneller verändern als die Pricing-Prozesse der Versicherer?",
+    "url": "https://www.cash-online.de/a/wenn-der-markt-schneller-ist-als-der-tarif-das-pricing-problem-der-versicherer-734512/",
+    "zeit": "2027-01-01T08:51+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Cash.",
-      "url": "https://www.cash-online.de/a/atradius-umfrage-69-prozent-der-firmen-erwarten-2027-noch-mehr-insolvenzen-734524/"
+      "url": "https://www.cash-online.de/a/wenn-der-markt-schneller-ist-als-der-tarif-das-pricing-problem-der-versicherer-734512/"
      }
     ]
    },
@@ -78,6 +80,22 @@
    }
   ],
   "warnung": [
+   {
+    "id": "a70692764109",
+    "titel": "Digitales: Verfassungsschutz warnt vor Cyberangriffen \"in ungekanntem Ausmaß\"",
+    "teaser": "Das Bundesamt für Verfassungsschutz warnt einem Bericht zufolge vor größeren Cyberangriffen, die durch den Einsatz Künstlicher Intelligenz möglich werden.",
+    "url": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html",
+    "zeit": "2027-01-02T10:28+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html"
+     }
+    ]
+   },
    {
     "id": "f89767b40441",
     "titel": "Brandenburg: Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
@@ -109,25 +127,35 @@
       "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
      }
     ]
-   },
-   {
-    "id": "57905966a721",
-    "titel": "Frankreich: Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
-    "teaser": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
-    "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html",
-    "zeit": "2026-12-31T20:48+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html"
-     }
-    ]
    }
   ],
   "politik": [
+   {
+    "id": "c2e4a3dec1eb",
+    "titel": "USA und Israel greifen Iran an",
+    "teaser": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet.",
+    "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+    "zeit": "2027-01-02T08:24+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/gruenen-politiker-hofreiter-usa-und-israel-sind-nicht-in-der-lage-das-regime-zu-stuerzen-102.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Was-wollen-die-USA-und-Israel-im-Iran-erreichen-id31694493.html"
+     }
+    ]
+   },
    {
     "id": "8d36e1967526",
     "titel": "Nach US-Angriff: Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
@@ -167,28 +195,6 @@
       "url": "https://www.n-tv.de/politik/Gericht-kippt-Gavin-Newsoms-Umwandlung-von-Hunderten-Todesurteilen-id31693550.html"
      }
     ]
-   },
-   {
-    "id": "17e737b34a9e",
-    "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-    "teaser": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten.",
-    "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
-    "zeit": "2027-01-01T08:26+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/eu-verbot-von-fluessigerdgas-importen-aus-russland-in-kraft-getreten-102.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html"
-     }
-    ]
    }
   ],
   "wirtschaft": [
@@ -213,6 +219,24 @@
     ]
    },
    {
+    "id": "7c06c5276db9",
+    "titel": "Straße von Hormus wieder dicht?: Ölpreis schießt nach Angriffen auf Iran in die Höhe",
+    "teaser": "Spekulationen über bevorstehende Angriffe der USA und Israels treiben die Ölpreise in die Höhe.",
+    "url": "https://www.n-tv.de/wirtschaft/Oelpreis-schiesst-nach-Angriffen-auf-Iran-in-die-Hoehe-id31694652.html",
+    "zeit": "2027-01-02T06:08+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Oelpreis-schiesst-nach-Angriffen-auf-Iran-in-die-Hoehe-id31694652.html"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html"
+     }
+    ]
+   },
+   {
     "id": "6cb1029ccfb0",
     "titel": "Neue Gesetze und Regeln in Europa: Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
     "teaser": "In einigen europäischen Ländern sind zum Jahresbeginn neue Gesetze und Regeln in Kraft getreten.",
@@ -229,23 +253,23 @@
       "url": "https://www.n-tv.de/wirtschaft/Grossbritannien-fuehrt-neues-Tabak-Verkaufsverbot-ein-id31693869.html"
      }
     ]
-   },
-   {
-    "id": "5672cac02a96",
-    "titel": "Nach Auslaufen des \"Tankrabatts\": Preise für Benzin und Diesel gestiegen",
-    "teaser": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen.",
-    "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
-    "zeit": "2027-01-01T11:09+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
-     }
-    ]
    }
   ],
   "hannover": [
+   {
+    "id": "779332daa178",
+    "titel": "Mehr als 70 Jahre ein Paar: Irene und Ottokar Schulze",
+    "teaser": "Die beiden 96-Jährigen haben sich 1955 das erste Mal bei einem Polizeiball getroffen: \"Wie ein Paukenschlag\", sagt Irene.",
+    "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/eine-jahrhundertliebe-irene-und-ottokar-schulze,hallonds-12676.html",
+    "zeit": "2027-01-02T07:47+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "NDR",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/eine-jahrhundertliebe-irene-und-ottokar-schulze,hallonds-12676.html"
+     }
+    ]
+   },
    {
     "id": "9d9bbbb44e62",
     "titel": "Gas und Strom: Das kommt 2027 auf Haushalte zu",
@@ -263,7 +287,7 @@
    {
     "id": "d38ebf67fc71",
     "titel": "Hannover: Unterwegs mit der Stadtreinigung in Linden",
-    "teaser": "Raketenreste, Flaschen und Verpackungen – nach der Silvesternacht ist für die Stadtreinigung am Neujahrsmorgen viel zu tun.",
+    "teaser": "Raketenreste, Flaschen und Verpackungen - nach der Silvesternacht ist für die Stadtreinigung am Neujahrsmorgen viel zu tun.",
     "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/Hallo-Niedersachsen,hallonds-12672.html",
     "zeit": "2027-01-01T18:50+00:00",
     "themen": [],
@@ -273,34 +297,20 @@
       "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/Hallo-Niedersachsen,hallonds-12672.html"
      }
     ]
-   },
-   {
-    "id": "cee605599ff6",
-    "titel": "Das Silvesterfeuerwerk in Hannover",
-    "teaser": "Drohnenbilder vom Maschsee zeigen frabenprächtige Impressionen des Feuerwerks in Hannover zum Jahreswechsel 2026/2027.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/das-silvesterfeuerwerk-in-hannover,silvesterfeuerwerk-102.html",
-    "zeit": "2027-01-01T11:26+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "NDR Niedersachsen",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/das-silvesterfeuerwerk-in-hannover,silvesterfeuerwerk-102.html"
-     }
-    ]
    }
   ],
   "allgemein": [
    {
-    "id": "3a0f275fb53e",
-    "titel": "Spekulationen über neuen US-Angriff: Großbritannien zieht diplomatisches Personal aus dem Iran ab",
-    "teaser": "Das britische Außenministerium zieht vorübergehend diplomatisches Personal aus dem Iran ab.",
-    "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html",
-    "zeit": "2027-01-01T21:18+00:00",
+    "id": "8686e3cd6cc5",
+    "titel": "Nahost: US-israelische Großoffensive gegen den Iran - Staatsmedien melden mindestens 25 Tote",
+    "teaser": "Die USA und Israel haben eine erneute Großoffensive auf den Iran gestartet. Begründet werden die Angriffe mit einer anhaltenden atomaren Bedrohung durch den Iran.",
+    "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html",
+    "zeit": "2027-01-02T10:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html"
+      "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html"
      }
     ]
    },
@@ -319,16 +329,16 @@
     ]
    },
    {
-    "id": "834b861f3a34",
-    "titel": "Gazastreifen: Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
-    "teaser": "Bei israelischen Angriffen im Gazastreifen sind mindestens zehn Menschen getötet worden.",
-    "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+    "id": "8c2c0ca70728",
+    "titel": "Zollstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+    "teaser": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
+    "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
     "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html"
+      "url": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html"
      }
     ]
    }
@@ -447,6 +457,22 @@
     ]
    },
    {
+    "id": "e9dbf57ad4cb",
+    "titel": "Neues Altersvorsorgedepot: Baader Bank, Allianz und Trade Republic vorn",
+    "teaser": "Seit dem 1. Januar 2027 gibt es das Altersvorsorgedepot: ein staatlich gefördertes Wertpapierdepot ohne Beitragsgarantie.",
+    "url": "https://www.cash-online.de/a/neues-altersvorsorgedepot-baader-bank-allianz-und-trade-republic-vorn-734534/",
+    "zeit": "2027-01-02T09:32+00:00",
+    "themen": [
+     "Leben & Vorsorge"
+    ],
+    "quellen": [
+     {
+      "name": "Cash.",
+      "url": "https://www.cash-online.de/a/neues-altersvorsorgedepot-baader-bank-allianz-und-trade-republic-vorn-734534/"
+     }
+    ]
+   },
+   {
     "id": "3e3f93286c13",
     "titel": "Risikolebensversicherung: Diese zehn Versicherer gewinnen die meisten Verträge hinzu",
     "teaser": "Während das Neugeschäft mit Risikolebensversicherungen erheblich eingebrochen ist, gelingt es nur wenigen Gesellschaften, ihre Vertragsbestände auszubauen.",
@@ -480,22 +506,6 @@
     ]
    },
    {
-    "id": "291d9e54a4f5",
-    "titel": "Altersvorsorgedepot-Rechner: So hoch ist die Förderung ab 2027",
-    "teaser": "Ab Januar 2027 fördert der Staat das neue Altersvorsorgedepot für Aktienfonds, ETFs und Anleihen mit bis zu 540 Euro pro Jahr.",
-    "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/",
-    "zeit": "2026-12-30T08:08+00:00",
-    "themen": [
-     "Leben & Vorsorge"
-    ],
-    "quellen": [
-     {
-      "name": "Cash.",
-      "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/"
-     }
-    ]
-   },
-   {
     "id": "5bcb565198e3",
     "titel": "Ammerländer-Vorstand: „KI soll nicht beeindrucken, sondern entlasten“",
     "teaser": "Christian Buschkotte ist Vorstand der Ammerländer Versicherung.",
@@ -512,18 +522,18 @@
     ]
    },
    {
-    "id": "a8fc74669738",
-    "titel": "BaFin-Aufsicht über Pensionskassen: Entwurf zu neuen Meldepflichten",
-    "teaser": "Die BaFin hat einen Entwurf zur Anhörung gestellt: Kleine Versicherungsunternehmen und Pensionskassen sollen die quantitativen Teile ihrer Kapitalanlageberichte ab 2027 …",
-    "url": "https://www.cash-online.de/a/bafin-aufsicht-ueber-pensionskassen-entwurf-zu-neuen-meldepflichten-734425/",
-    "zeit": "2026-12-30T06:41+00:00",
+    "id": "291d9e54a4f5",
+    "titel": "Altersvorsorgedepot-Rechner: So hoch ist die Förderung ab 2027",
+    "teaser": "Ab Januar 2027 fördert der Staat das neue Altersvorsorgedepot für Aktienfonds, ETFs und Anleihen mit bis zu 540 Euro pro Jahr.",
+    "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/",
+    "zeit": "2026-12-30T08:08+00:00",
     "themen": [
-     "Regulierung"
+     "Leben & Vorsorge"
     ],
     "quellen": [
      {
       "name": "Cash.",
-      "url": "https://www.cash-online.de/a/bafin-aufsicht-ueber-pensionskassen-entwurf-zu-neuen-meldepflichten-734425/"
+      "url": "https://www.cash-online.de/a/altersvorsorgedepot-rechner-so-hoch-ist-die-foerderung-ab-2027-734463/"
      }
     ]
    },
@@ -545,6 +555,22 @@
    }
   ],
   "warnung": [
+   {
+    "id": "a70692764109",
+    "titel": "Digitales: Verfassungsschutz warnt vor Cyberangriffen \"in ungekanntem Ausmaß\"",
+    "teaser": "Das Bundesamt für Verfassungsschutz warnt einem Bericht zufolge vor größeren Cyberangriffen, die durch den Einsatz Künstlicher Intelligenz möglich werden.",
+    "url": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html",
+    "zeit": "2027-01-02T10:28+00:00",
+    "themen": [
+     "Datenleck"
+    ],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html"
+     }
+    ]
+   },
    {
     "id": "f89767b40441",
     "titel": "Brandenburg: Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
@@ -624,22 +650,6 @@
       "url": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-102.html"
      }
     ]
-   },
-   {
-    "id": "91f68c90723f",
-    "titel": "Neue Welle von Cyberangriffen trifft Frankreich",
-    "teaser": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\".",
-    "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
-    "zeit": "2026-12-30T15:52+00:00",
-    "themen": [
-     "Datenleck"
-    ],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
-     }
-    ]
    }
   ],
   "politik": [
@@ -674,6 +684,32 @@
     ]
    },
    {
+    "id": "c2e4a3dec1eb",
+    "titel": "USA und Israel greifen Iran an",
+    "teaser": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet.",
+    "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+    "zeit": "2027-01-02T08:24+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+     },
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/gruenen-politiker-hofreiter-usa-und-israel-sind-nicht-in-der-lage-das-regime-zu-stuerzen-102.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806"
+     },
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/politik/Was-wollen-die-USA-und-Israel-im-Iran-erreichen-id31694493.html"
+     }
+    ]
+   },
+   {
     "id": "70c2fc6a9424",
     "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
     "teaser": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft.",
@@ -696,6 +732,28 @@
      {
       "name": "FAZ",
       "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html"
+     }
+    ]
+   },
+   {
+    "id": "c4b5f3ae2022",
+    "titel": "Ukraine-Krieg: Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
+    "teaser": "Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.",
+    "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-100.html",
+    "zeit": "2026-12-31T20:48+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-100.html"
+     },
+     {
+      "name": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521"
      }
     ]
    },
@@ -746,54 +804,6 @@
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html"
      }
     ]
-   },
-   {
-    "id": "4102622c4317",
-    "titel": "Ukraine-Krieg: Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-    "teaser": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
-    "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
-    "zeit": "2026-12-30T22:43+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
-     },
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html"
-     }
-    ]
-   },
-   {
-    "id": "3048c0c702fc",
-    "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-    "teaser": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung.",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-    "zeit": "2026-12-29T12:03+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html"
-     },
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-102.html"
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/bundestag-spd-will-geheime-kanzlerwahl-abschaffen-li.3602599"
-     },
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html"
-     }
-    ]
    }
   ],
   "wirtschaft": [
@@ -814,6 +824,24 @@
      {
       "name": "FAZ",
       "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html"
+     }
+    ]
+   },
+   {
+    "id": "7c06c5276db9",
+    "titel": "Straße von Hormus wieder dicht?: Ölpreis schießt nach Angriffen auf Iran in die Höhe",
+    "teaser": "Spekulationen über bevorstehende Angriffe der USA und Israels treiben die Ölpreise in die Höhe.",
+    "url": "https://www.n-tv.de/wirtschaft/Oelpreis-schiesst-nach-Angriffen-auf-Iran-in-die-Hoehe-id31694652.html",
+    "zeit": "2027-01-02T06:08+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Oelpreis-schiesst-nach-Angriffen-auf-Iran-in-die-Hoehe-id31694652.html"
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html"
      }
     ]
    },
@@ -854,38 +882,6 @@
     ]
    },
    {
-    "id": "c123e1cc89e2",
-    "titel": "Tankrabatt endet: Ansturm auf Tankstellen vor Neujahr",
-    "teaser": "Zum 1. Januar wird ein Preissprung für Benzin und Diesel erwartet. Im ganzen Land staut es sich nun an den Tankstellen.",
-    "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-tankstelle-li.3602819",
-    "zeit": "2026-12-30T12:22+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/wirtschaft/benzin-diesel-preise-2027-tankstellenverband-tankstelle-li.3602819"
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tankrabatt-endet-chaos-an-tankstellen-preissprung-erwartet-accg-201817885.html"
-     }
-    ]
-   },
-   {
-    "id": "f477d473a39f",
-    "titel": "EU verbietet LNG-Import: Flüssiggas darf nun nicht mehr aus Russland kommen",
-    "teaser": "Noch immer kauft Europa russisches Erdgas. Mit LNG ist nun nach fast fünf Jahren Krieg in der Ukraine Schluss. Die wichtigsten Fragen und Antworten.",
-    "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html",
-    "zeit": "2027-01-01T11:31+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "n-tv",
-      "url": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html"
-     }
-    ]
-   },
-   {
     "id": "b96f4ac7eb44",
     "titel": "Kapitalismus unter Trump: Jetzt wird’s persönlich",
     "teaser": "Huang, Musk, Amodei: Die neue Tech-Ökonomie dreht sich nicht um Unternehmen, sondern um eine Handvoll Tech-Bros. Willkommen im Trump’schen Kapitalismus.",
@@ -896,6 +892,20 @@
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/wirtschaft/kapitalismus-trump-tech-oligarchen-nvidia-elon-musk-li.3590983"
+     }
+    ]
+   },
+   {
+    "id": "08e8f824b2b7",
+    "titel": "Ukraine-Krieg im Weltall: Bericht: Russland drohte Musk mit Abschuss von Starlink-Satelliten",
+    "teaser": "Im Oktober verliert die Ukraine plötzlich Zugriff auf Starlink. Das Satelliteninternet von SpaceX ist über das Land im Kampf gegen Russland überlebenswichtig.",
+    "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html",
+    "zeit": "2026-12-31T18:13+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/Bericht-Russland-drohte-Musk-mit-Abschuss-von-Starlink-Satelliten-id31692420.html"
      }
     ]
    }
@@ -998,60 +1008,32 @@
     ]
    },
    {
-    "id": "26be28a5d0d1",
-    "titel": "S-Bahn Hannover: Streckensperrungen wieder aufgehoben",
-    "teaser": "Nach mehreren Notarzteinsätzen fahren die Züge wieder auf den regulären Strecken. Die Ersatzbusse werden eingestellt.",
-    "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/s-bahn-hannover-streckensperrungen-aufgehoben,sbahn-226.html",
-    "zeit": "2026-12-30T15:04+00:00",
+    "id": "ed40eaea8c72",
+    "titel": "Halbe Stelle, volle Bezahlung: CDU will Antworten von Ministerium",
+    "teaser": "Im Sozialministerium wurde eine SPD-Ratsfrau aus Hannover zwei Jahre freigestellt. Die CDU sieht eine Verschwendung von Steuergeld.",
+    "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html",
+    "zeit": "2026-12-30T15:36+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "NDR",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/s-bahn-hannover-streckensperrungen-aufgehoben,sbahn-226.html"
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/halbe-stelle-volle-bezahlung-cdu-will-antworten-von-ministerium-niedersachsen,sozialministerium-114.html"
      }
     ]
    }
   ],
   "allgemein": [
    {
-    "id": "3a0f275fb53e",
-    "titel": "Spekulationen über neuen US-Angriff: Großbritannien zieht diplomatisches Personal aus dem Iran ab",
-    "teaser": "Das britische Außenministerium zieht vorübergehend diplomatisches Personal aus dem Iran ab.",
-    "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html",
-    "zeit": "2027-01-01T21:18+00:00",
+    "id": "8686e3cd6cc5",
+    "titel": "Nahost: US-israelische Großoffensive gegen den Iran - Staatsmedien melden mindestens 25 Tote",
+    "teaser": "Die USA und Israel haben eine erneute Großoffensive auf den Iran gestartet. Begründet werden die Angriffe mit einer anhaltenden atomaren Bedrohung durch den Iran.",
+    "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html",
+    "zeit": "2027-01-02T10:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/grossbritannien-zieht-diplomatisches-personal-aus-dem-iran-ab-102.html"
-     }
-    ]
-   },
-   {
-    "id": "7f1cdf8f6481",
-    "titel": "Jahreswechsel: Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
-    "teaser": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
-    "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
-    "zeit": "2027-01-01T21:18+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html"
-     }
-    ]
-   },
-   {
-    "id": "834b861f3a34",
-    "titel": "Gazastreifen: Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
-    "teaser": "Bei israelischen Angriffen im Gazastreifen sind mindestens zehn Menschen getötet worden.",
-    "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
-    "zeit": "2027-01-01T11:28+00:00",
-    "themen": [],
-    "quellen": [
-     {
-      "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html"
+      "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html"
      }
     ]
    },
@@ -1070,6 +1052,34 @@
     ]
    },
    {
+    "id": "ff169eea1298",
+    "titel": "Nach US-Angriff: Kuba: \"Kein formeller Dialog mit Washington\"",
+    "teaser": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
+    "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
+    "zeit": "2026-12-31T10:56+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html"
+     }
+    ]
+   },
+   {
+    "id": "7e4fd97087ff",
+    "titel": "Telefonat: Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
+    "teaser": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+    "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
+    "zeit": "2026-12-30T22:43+00:00",
+    "themen": [],
+    "quellen": [
+     {
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html"
+     }
+    ]
+   },
+   {
     "id": "1b899d6ce4e0",
     "titel": "Wettbewerb: VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen",
     "teaser": "China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.",
@@ -1084,16 +1094,16 @@
     ]
    },
    {
-    "id": "574896ab2d06",
-    "titel": "Kraftstoffe: Der Tankrabatt läuft aus, in einer Woche folgt der \"Spritpreisdeckel\"",
-    "teaser": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.",
-    "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
-    "zeit": "2026-12-31T10:56+00:00",
+    "id": "7f09ce724058",
+    "titel": "Jahreswechsel: Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
+    "teaser": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
+    "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
+    "zeit": "2027-01-01T11:28+00:00",
     "themen": [],
     "quellen": [
      {
       "name": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html"
+      "url": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html"
      }
     ]
    }
